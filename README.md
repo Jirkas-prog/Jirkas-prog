@@ -4,7 +4,7 @@
 
 Tools for personal devices, home automation and creative work. Use this directory to find source code, installation instructions and current releases.
 
-[Home Assistant add-ons](https://github.com/Jirkas-prog/home-assistant-addons) · [Jirka Store](https://github.com/Jirkas-prog/jirka-store) · [Downloads](https://github.com/Jirkas-prog/jirka-store/releases)
+[Home Assistant add-ons](https://github.com/Jirkas-prog/home-assistant-addons) · [PC programs](#desktop-and-windows) · [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) · [Jirka Store](https://github.com/Jirkas-prog/jirka-store)
 
 ---
 
@@ -27,8 +27,11 @@ The standalone `fastshare-play` repository preserves earlier development. New Fa
 
 ## Desktop and Windows
 
+[![Download WorkFlow Media for Windows](https://img.shields.io/badge/WorkFlow_Media-DOWNLOAD_FOR_WINDOWS-c4fa67?style=for-the-badge&logo=windows&logoColor=152731)](https://github.com/Jirkas-prog/workflow-media/releases/latest/download/WorkFlow-Media-Windows-x64.exe)
+
 | Project | Purpose | Links |
 | :--- | :--- | :--- |
+| **WorkFlow Media** | Rust desktop downloader for YouTube, FastShare and other services; media library, browser profiles, English/Czech UI and built-in light/dark themes | [Source and guide](https://github.com/Jirkas-prog/workflow-media) · [Windows EXE](https://github.com/Jirkas-prog/workflow-media/releases/latest/download/WorkFlow-Media-Windows-x64.exe) · [Setup Builder](https://github.com/Jirkas-prog/workflow-media/releases/latest/download/WorkFlow-Media-Setup-Builder-Windows-x64.exe) · [Small update helper](https://github.com/Jirkas-prog/workflow-media/releases/latest/download/WorkFlow-Media-Update-Windows-x64.exe) |
 | **Jirka Store** | App store and launcher with a shared application catalog | [Source](https://github.com/Jirkas-prog/jirka-store) · [Releases](https://github.com/Jirkas-prog/jirka-store/releases) |
 | **FreeCAD Fusion** | FreeCAD interface with a ribbon, model tree, timeline and CAD tools | [Documentation and compatibility](https://github.com/Jirkas-prog/freecad-fusion#readme) |
 
@@ -59,7 +62,7 @@ These are source snapshots. Each project's `VALIDATION.md` records the checks pe
 
 ## Linux
 
-This directory does not currently list separate, verified Linux releases. Available source code alone does not establish Linux support; consult the documentation for the individual project.
+**WorkFlow Media** includes a [Linux build guide](https://github.com/Jirkas-prog/workflow-media/blob/main/BUILD-LINUX.md), Rust source and automated Ubuntu build/tests. Linux users compile from source and install the documented desktop and media dependencies; the downloadable EXE files target Windows x64. See the project's [test coverage and desktop limitations](https://github.com/Jirkas-prog/workflow-media/blob/main/TESTING.md).
 
 ---
 
