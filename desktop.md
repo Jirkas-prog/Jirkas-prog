@@ -17,7 +17,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="store.md"><img src="assets/jirka-store.webp" width="460" alt="Jirka Store 2.1.0 on Windows, Dock view"></a><br><a href="store.md"><b>Jirka Store 2.1.0</b></a> · <sub>Windows, Linux, macOS</sub><p>Choose the Dock for large icons or the Workspace for a list with previews. Both views share your favorites.</p><a href="store.md">Choose your device</a> · <a href="https://github.com/Jirkas-prog/jirka-store/blob/main/catalog/desktop.json">Catalog JSON</a>
+<a href="store.md"><img src="assets/jirka-store.webp" width="460" alt="Jirka Store 2.2.0 on Windows, Dock view"></a><br><a href="store.md"><b>Jirka Store 2.2.0</b></a> · <sub>Windows, Linux, macOS</sub><p>Choose the Dock for large icons or the Workspace for a list with previews. Both views share your favorites.</p><a href="store.md">Choose your device</a> · <a href="https://github.com/Jirkas-prog/jirka-store/blob/main/catalog/desktop.json">Catalog JSON</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/freecad-fusion"><img src="assets/freecad-fusion.webp" width="460" alt="FreeCAD Fusion · Screenshot"></a><br><a href="https://github.com/Jirkas-prog/freecad-fusion"><b>FreeCAD Fusion</b></a> · <sub>Screenshot</sub><p>Add the FusionFlow ribbon, model tree and timeline to desktop FreeCAD.</p><a href="https://github.com/Jirkas-prog/freecad-fusion/releases/latest/download/FusionFlow-addon.zip">ZIP</a> · <a href="https://github.com/Jirkas-prog/freecad-fusion/releases">Releases</a>
