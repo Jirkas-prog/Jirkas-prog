@@ -36,7 +36,7 @@ Choose a category for previews and installation guides, or open a project direct
 | --- | --- |
 | [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) | Queue downloads and organize a local media library. Windows has a portable EXE. Linux builds from source. |
 | [CoolTakt](https://github.com/Jirkas-prog/workflow-teploty) | Adjust laptop performance as CPU and battery temperatures change. Windows preview. |
-| [Jirka Store](https://github.com/Jirkas-prog/jirka-store) | Browse the app catalog and launch installed programs. Windows and Android have separate packages. |
+| [Jirka Store](store.md) | An app catalog for Windows, Linux and macOS with Dock and Workspace views. |
 | [Immich Expander · Windows](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/windows) | Encode Immich videos on Windows 10 or 11 x64 using the GPU or CPU. |
 | [Immich Expander · Linux](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/linux) | Terminal encoder for x86-64 or ARM64 with NVENC, VA-API and software x264. |
 | [Immich Expander · macOS](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/macos) | Terminal encoder for Apple silicon and Intel Macs using libx264. |
@@ -51,7 +51,7 @@ Choose a category for previews and installation guides, or open a project direct
 | [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) | Install and launch twelve experimental creative apps on an Android tablet. |
 | [FreeCAD for Android](https://github.com/Jirkas-prog/freecad-android) | Model parts offline on an Android tablet with the experimental WebAssembly build of FreeCAD. |
 | [Termux Zephyr](https://github.com/Jirkas-prog/termux-zephyr-android) | Set up Termux, Ubuntu and a Zephyr development environment without rooting your phone. |
-| [Jirka Store for Android](https://github.com/Jirkas-prog/jirka-store/releases/tag/v1.0.0) | Browse the shared application catalog on an Android device. |
+| [Jirka Store for Android](store.md) | Browse and install apps on Android 9 or later, on phones and tablets. |
 | [Z-Lamp for Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Control Zigbee lights from your phone through the Z-Lamp gateway. |
 
 ## [ESP32 →](esp32.md)

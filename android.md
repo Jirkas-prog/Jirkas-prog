@@ -18,7 +18,7 @@
 <a href="https://github.com/Jirkas-prog/termux-zephyr-android"><img src="assets/termux-zephyr-android.webp" width="460" alt="Termux Zephyr · Illustration"></a><br><a href="https://github.com/Jirkas-prog/termux-zephyr-android"><b>Termux Zephyr</b></a> · <sub>Illustration</sub><p>Set up Termux, Ubuntu and a Zephyr development environment without rooting your phone.</p><a href="https://github.com/Jirkas-prog/termux-zephyr-android/releases/latest">Releases</a> · <a href="https://github.com/Jirkas-prog/termux-zephyr-android/releases/latest/download/zephyr-termux.apk">APK</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/jirka-store/releases/tag/v1.0.0"><img src="assets/store-android.webp" width="460" alt="Jirka Store for Android · Illustration"></a><br><a href="https://github.com/Jirkas-prog/jirka-store/releases/tag/v1.0.0"><b>Jirka Store for Android</b></a> · <sub>Illustration</sub><p>Browse the shared application catalog on an Android device.</p><a href="https://github.com/Jirkas-prog/jirka-store/releases/tag/v1.0.0">Android 1.0.0</a>
+<a href="store.md"><img src="assets/store-android.webp" width="460" alt="Jirka Store for Android · Illustration"></a><br><a href="store.md"><b>Jirka Store for Android</b></a> · <sub>Illustration</sub><p>Browse Android apps on a phone or tablet. Both devices use the same APK and require Android 9 or later.</p><a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.1/JirkaStore.apk">Download APK 1.0.1</a> · <a href="store.md">All devices</a>
 </td>
 </tr>
 <tr>

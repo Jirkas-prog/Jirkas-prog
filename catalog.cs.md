@@ -36,7 +36,7 @@ Vyber sekci s náhledy a instalací nebo přejdi přímo na projekt.
 | --- | --- |
 | [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) | Stahování médií s frontou a vlastní knihovnou. Pro Linux je k dispozici návod k sestavení. |
 | [CoolTakt](https://github.com/Jirkas-prog/workflow-teploty) | Sleduje teplotu procesoru a baterie a umožňuje nastavit podle nich výkon notebooku. |
-| [Jirka Store](https://github.com/Jirkas-prog/jirka-store) | Katalog aplikací a spouštěč pro dvě platformy s oddělenými vydáními. |
+| [Jirka Store](store.cs.md) | Katalog aplikací pro Windows, Linux a macOS. Vyber si Dok nebo Pracovní stůl. |
 | [Immich Expander · Windows](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/windows) | Klient pro Windows 10/11 x64. Pro převod videa využije podporovanou grafickou kartu nebo procesor. |
 | [Immich Expander · Linux](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/linux) | Terminálový klient pro Linux x86-64 a ARM64 s podporou NVENC, VA-API a softwarového x264. |
 | [Immich Expander · macOS](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/macos) | Terminálový klient pro Intel i Apple Silicon. Videa převádí na procesoru pomocí libx264. |
@@ -51,7 +51,7 @@ Vyber sekci s náhledy a instalací nebo přejdi přímo na projekt.
 | [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) | Instalátor a spouštěč dvanácti experimentálních editorů pro tablet. |
 | [FreeCAD pro Android](https://github.com/Jirkas-prog/freecad-android) | Offline CAD pro tablet. Prostředí FreeCADu běží přes WebAssembly. |
 | [Termux Zephyr](https://github.com/Jirkas-prog/termux-zephyr-android) | Průvodce připraví Termux, Ubuntu a vývoj pro Zephyr bez rootu. |
-| [Jirka Store pro Android](https://github.com/Jirkas-prog/jirka-store/releases/tag/v1.0.0) | Klient společného katalogu aplikací pro telefony a tablety. |
+| [Jirka Store pro Android](store.cs.md) | Aplikace pro telefony a tablety s Androidem 9 a novějším. |
 | [Z-Lamp pro Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Mobilní ovládání Zigbee světel přes bránu Z-Lamp. |
 
 ## [ESP32 →](esp32.cs.md)

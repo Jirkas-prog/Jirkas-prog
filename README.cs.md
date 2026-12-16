@@ -4,6 +4,8 @@
 
 Od domácí automatizace po telemetrii studentské formule. Vyber si, co tě zajímá. · [English](README.md)
 
+<a href="store.cs.md"><img src="assets/store-install-cs.webp" width="100%" alt="Nainstalovat Jirka Store"></a>
+
 <table>
 <tr>
 <td width="290" align="center" valign="top"><a name="home-assistant"></a><a href="home-assistant.cs.md"><img src="assets/ha.svg" width="40" height="40" alt=""><br><b>Home Assistant</b></a><br><sub>14 doplňků + archiv</sub></td>

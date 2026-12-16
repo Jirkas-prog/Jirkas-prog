@@ -4,6 +4,8 @@
 
 I build home automation tools, desktop and Android apps, and telemetry for a Formula Student car. · [Česky](README.cs.md)
 
+<a href="store.md"><img src="assets/store-install-en.webp" width="100%" alt="Install Jirka Store"></a>
+
 <table>
 <tr>
 <td width="290" align="center" valign="top"><a name="home-assistant"></a><a href="home-assistant.md"><img src="assets/ha.svg" width="40" height="40" alt=""><br><b>Home Assistant</b></a><br><sub>14 apps + legacy</sub></td>

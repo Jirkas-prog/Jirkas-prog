@@ -18,7 +18,7 @@
 <a href="https://github.com/Jirkas-prog/termux-zephyr-android"><img src="assets/termux-zephyr-android.webp" width="460" alt="Termux Zephyr · Ilustrační náhled"></a><br><a href="https://github.com/Jirkas-prog/termux-zephyr-android"><b>Termux Zephyr</b></a> · <sub>Ilustrační náhled</sub><p>Průvodce připraví Termux, Ubuntu a vývoj pro Zephyr bez rootu.</p><a href="https://github.com/Jirkas-prog/termux-zephyr-android/releases/latest">Vydání</a> · <a href="https://github.com/Jirkas-prog/termux-zephyr-android/releases/latest/download/zephyr-termux.apk">APK</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/jirka-store/releases/tag/v1.0.0"><img src="assets/store-android.webp" width="460" alt="Jirka Store pro Android · Ilustrační náhled"></a><br><a href="https://github.com/Jirkas-prog/jirka-store/releases/tag/v1.0.0"><b>Jirka Store pro Android</b></a> · <sub>Ilustrační náhled</sub><p>Klient společného katalogu aplikací pro telefony a tablety.</p><a href="https://github.com/Jirkas-prog/jirka-store/releases/tag/v1.0.0">Android 1.0.0</a>
+<a href="store.cs.md"><img src="assets/store-android.webp" width="460" alt="Jirka Store pro Android · Ilustrační náhled"></a><br><a href="store.cs.md"><b>Jirka Store pro Android</b></a> · <sub>Ilustrační náhled</sub><p>Procházej aplikace pro Android. Pro telefon i tablet s Androidem 9 a novějším stačí stejné APK.</p><a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.1/JirkaStore.apk">Stáhnout APK 1.0.1</a> · <a href="store.cs.md">Všechna zařízení</a>
 </td>
 </tr>
 <tr>

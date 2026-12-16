@@ -1,0 +1,47 @@
+[Profile](README.md) · [All projects](catalog.md) · [Česky](store.cs.md)
+
+# Install Jirka Store
+
+Choose your device. Windows and Android downloads start right away. For Linux and Mac, choose your processor next.
+
+<p align="center">
+<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v2.1.0/JirkaStore.exe"><img src="assets/store-windows-button.webp" width="145" alt="Download the EXE for Windows 10 and 11 x64"></a>
+<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.1/JirkaStore.apk"><img src="assets/store-android-button.webp" width="145" alt="Download the APK for an Android 9+ phone"></a>
+<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.1/JirkaStore.apk"><img src="assets/store-tablet-button.webp" width="145" alt="Download the APK for an Android 9+ tablet"></a>
+<a href="#linux"><img src="assets/store-linux-button.webp" width="145" alt="Linux · Choose a processor"></a>
+<a href="#mac"><img src="assets/store-mac-button.webp" width="145" alt="Mac · Choose a processor"></a>
+</p>
+
+**Windows 10 and 11** · Download [JirkaStore.exe](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.1.0/JirkaStore.exe) or the [ZIP with instructions](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.1.0/JirkaStore-Windows-2.1.0.zip). Close any older version and run the new file. Requires an x64 system.
+
+**Android 9 or later** · Phones and tablets use [the same APK 1.0.1](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.1/JirkaStore.apk). Open the file and confirm installation in Android. The mobile store only lists Android apps.
+
+## Linux
+
+**[Download for x64](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.1.0/JirkaStore-Linux-x64-2.1.0.tar.gz)** · **[Download for ARM64](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.1.0/JirkaStore-Linux-arm64-2.1.0.tar.gz)**
+
+Run `uname -m` to check your processor. Choose x64 for `x86_64` or ARM64 for `aarch64`. Extract the archive and run `./bin/JirkaStore` from the extracted directory.
+
+## Mac
+
+**[Download for Apple silicon](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.1.0/JirkaStore-macOS-arm64-2.1.0.zip)** · **[Download for Intel](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.1.0/JirkaStore-macOS-x64-2.1.0.zip)**
+
+Choose **About This Mac** from the Apple menu. Pick Apple silicon for an M-series chip, or Intel for an Intel processor. Unzip the file and open `Jirka Store.app`.
+
+> Both Mac builds use ad hoc signatures and have not been notarized by Apple. macOS may block them from opening.
+
+## First launch on desktop
+
+Choose **Dock** for large icons or **Workspace** for a list with previews. You can switch views in Settings at any time and keep your favorites.
+
+| [Dock](assets/jirka-store.webp) | [Workspace](assets/store-desk.webp) |
+| --- | --- |
+| [![Dock with pinned apps along the bottom](assets/jirka-store.webp)](assets/jirka-store.webp) | [![Workspace showing the app list and details side by side](assets/store-desk.webp)](assets/store-desk.webp) |
+
+[Preview the first-launch screen](assets/store-welcome.webp)
+
+### Verification for version 2.1.0
+
+We ran the app on Windows x64 and Linux x64 under WSL. For Linux ARM64 and both Mac builds, we checked the archives without running the app.
+
+[Desktop SHA-256 checksums](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.1.0/SHA256SUMS.txt) · [Android APK checksum](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.1/SHA256SUMS.txt) · [Catalog JSON](https://github.com/Jirkas-prog/jirka-store/blob/main/catalog/desktop.json) · [Source code](https://github.com/Jirkas-prog/jirka-store) · [All releases](https://github.com/Jirkas-prog/jirka-store/releases)
