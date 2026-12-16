@@ -1,69 +1,49 @@
-# Jirkas-prog
+![Ještěd · Liberec](assets/jested.webp)
 
-**Home Assistant · Desktop apps · Android · ESP32**
+# Hi, I’m Jirka!
 
-Tools for personal devices, home automation and creative work. Use this directory to find source code, installation instructions and current releases.
+I build home automation tools, desktop and Android apps, and telemetry for a Formula Student car. · [Česky](README.cs.md)
 
-[Home Assistant add-ons](https://github.com/Jirkas-prog/home-assistant-addons) · [PC programs](#desktop-and-windows) · [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) · [Jirka Store](https://github.com/Jirkas-prog/jirka-store)
+<table>
+<tr>
+<td width="290" valign="middle"><a name="home-assistant"></a><a href="home-assistant.md"><img src="assets/ha.svg" width="40" height="40" alt="" align="left"><b>Home Assistant</b></a><br><sub>14 apps + legacy</sub></td>
+<td width="290" valign="middle"><a name="desktop-and-windows"></a><a href="desktop.md"><img src="assets/pc.svg" width="40" height="40" alt="" align="left"><b>Desktop</b></a><br><sub>Windows, Linux, macOS</sub></td>
+<td width="290" valign="middle"><a name="android"></a><a href="android.md"><img src="assets/android.svg" width="40" height="40" alt="" align="left"><b>Android</b></a><br><sub>Phones and tablets</sub></td>
+</tr>
+<tr>
+<td width="290" valign="middle"><a name="esp32"></a><a href="esp32.md"><img src="assets/esp.svg" width="40" height="40" alt="" align="left"><b>ESP32</b></a><br><sub>7 devices</sub></td>
+<td width="290" valign="middle"><a name="design-and-cad"></a><a href="creative.md"><img src="assets/create.svg" width="40" height="40" alt="" align="left"><b>Design &amp; CAD</b></a><br><sub>Craft and FreeCAD</sub></td>
+<td width="290" valign="middle"><a name="telemetry"></a><a href="telemetry.md"><img src="assets/lab.svg" width="40" height="40" alt="" align="left"><b>Telemetry</b></a><br><sub>GNSS and Formula Student</sub></td>
+</tr>
+</table>
 
----
+## Featured projects
 
-## Home Assistant
+[Full catalog →](catalog.md) · [Home Assistant apps](https://github.com/Jirkas-prog/home-assistant-addons#readme) · [Immich desktop clients](https://github.com/Jirkas-prog/immich-expander-clients)
 
-The shared repository for add-on installation and updates:
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/workflow-media"><img src="assets/workflow-media.webp" width="460" alt="WorkFlow Media · Illustration"></a><br><a href="https://github.com/Jirkas-prog/workflow-media"><b>WorkFlow Media</b></a> · <sub>Illustration</sub><p>Queue downloads and organize a local media library. Windows has a portable EXE. Linux builds from source.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/esp-desk-buddy"><img src="assets/esp-desk-buddy.webp" width="460" alt="ESP Desk Buddy · Illustration"></a><br><a href="https://github.com/Jirkas-prog/esp-desk-buddy"><b>ESP Desk Buddy</b></a> · <sub>Illustration</sub><p>A round AMOLED desk companion with animated eyes, a clock, touch controls and Home Assistant Assist.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/home-assistant-addons/tree/main/oleaf"><img src="assets/oleaf.webp" width="460" alt="O-Leaf · App with sample data"></a><br><a href="https://github.com/Jirkas-prog/home-assistant-addons/tree/main/oleaf"><b>O-Leaf</b></a> · <sub>App with sample data</sub><p>Write LaTeX, compile with XeLaTeX and preview the PDF side by side. Works offline after setup.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/artcraft_android"><img src="assets/artcraft_android.webp" width="460" alt="Craft Hub · Illustration"></a><br><a href="https://github.com/Jirkas-prog/artcraft_android"><b>Craft Hub</b></a> · <sub>Illustration</sub><p>Install and launch twelve experimental creative apps on an Android tablet.</p>
+</td>
+</tr>
+</table>
 
-```text
-https://github.com/Jirkas-prog/home-assistant-addons
-```
+### Quick links
 
-Add this address to the repository list in the Home Assistant add-on store. Each application's directory contains its documentation and requirements.
+[Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons) · [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) · [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) · [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) · [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) · [Formula Student](https://github.com/Jirkas-prog/formula-telemetrie)
 
-| Project | Get started |
-| :--- | :--- |
-| **Home Assistant Add-ons** | [Add-on directory and installation](https://github.com/Jirkas-prog/home-assistant-addons#readme) |
-| **FastShare Play** | [Current source in the shared repository](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/fastshare_play) |
+<a name="linux"></a>
 
-The standalone `fastshare-play` repository preserves earlier development. New FastShare Play updates are published in the shared repository above.
-
-## Desktop and Windows
-
-[![Download WorkFlow Media for Windows](https://img.shields.io/badge/WorkFlow_Media-DOWNLOAD_FOR_WINDOWS-c4fa67?style=for-the-badge&logo=windows&logoColor=152731)](https://github.com/Jirkas-prog/workflow-media/releases/latest/download/WorkFlow-Media-Windows-x64.exe)
-
-| Project | Purpose | Links |
-| :--- | :--- | :--- |
-| **WorkFlow Media** | Rust desktop downloader for YouTube, FastShare and other services; media library, browser profiles, English/Czech UI and built-in light/dark themes | [Source and guide](https://github.com/Jirkas-prog/workflow-media) · [Windows EXE](https://github.com/Jirkas-prog/workflow-media/releases/latest/download/WorkFlow-Media-Windows-x64.exe) · [Setup Builder](https://github.com/Jirkas-prog/workflow-media/releases/latest/download/WorkFlow-Media-Setup-Builder-Windows-x64.exe) · [Small update helper](https://github.com/Jirkas-prog/workflow-media/releases/latest/download/WorkFlow-Media-Update-Windows-x64.exe) |
-| **Jirka Store** | App store and launcher with a shared application catalog | [Source](https://github.com/Jirkas-prog/jirka-store) · [Releases](https://github.com/Jirkas-prog/jirka-store/releases) |
-| **FreeCAD Fusion** | FreeCAD interface with a ribbon, model tree, timeline and CAD tools | [Documentation and compatibility](https://github.com/Jirkas-prog/freecad-fusion#readme) |
-
-## Android
-
-| Project | Purpose |
-| :--- | :--- |
-| [**ArtCraft**](https://github.com/Jirkas-prog/artcraft_android) | Applications for Android phones and tablets |
-| [**FreeCAD Android**](https://github.com/Jirkas-prog/freecad-android) | Experimental offline CAD with WebAssembly and the FusionFlow interface |
-| [**Termux Zephyr**](https://github.com/Jirkas-prog/termux-zephyr-android) | An Android project based on Termux |
-| [**Jirka Store**](https://github.com/Jirkas-prog/jirka-store) | Android client for the shared application catalog |
-
-## ESP32
-
-Source code, build configuration and tests for individual devices:
-
-| Project | Purpose |
-| :--- | :--- |
-| [**Z-Lamp**](https://github.com/Jirkas-prog/z-lamp) | Zigbee lights, a Wi-Fi/BLE gateway and an Android client |
-| [**IRrem**](https://github.com/Jirkas-prog/irrem) | Infrared remote control, MQTT and Home Assistant |
-| [**ESP Termostat**](https://github.com/Jirkas-prog/esp-termostat) | An experimental pair of connected thermostat units |
-| [**ESP Termostat Solo**](https://github.com/Jirkas-prog/esp-termostat-solo) | A standalone controller with temperature probes, web UI and MQTT |
-| [**ESP Christmas Lights**](https://github.com/Jirkas-prog/esp-christmas-lights) | LED string control, dimming, effects and schedules |
-| [**ESP LoRa Chat**](https://github.com/Jirkas-prog/esp-lora-chat) | Local chat and data transfer between two radio nodes |
-| [**ESP Desk Buddy**](https://github.com/Jirkas-prog/esp-desk-buddy) | A desktop companion with animated eyes and Home Assistant Assist |
-
-These are source snapshots. Each project's `VALIDATION.md` records the checks performed and their limits. Configure personal settings locally. These imports do not provide new binary releases.
-
-## Linux
-
-**WorkFlow Media** includes a [Linux build guide](https://github.com/Jirkas-prog/workflow-media/blob/main/BUILD-LINUX.md), Rust source and automated Ubuntu build/tests. Linux users compile from source and install the documented desktop and media dependencies; the downloadable EXE files target Windows x64. See the project's [test coverage and desktop limitations](https://github.com/Jirkas-prog/workflow-media/blob/main/TESTING.md).
-
----
-
-**Before installing:** check the platform, version and requirements in the project's documentation. A source snapshot and a released installation package may represent different stages of development.
+[Build WorkFlow Media on Linux](https://github.com/Jirkas-prog/workflow-media/blob/main/BUILD-LINUX.md) · [Immich Expander · Linux](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/linux) · [Project locations](moves.md)

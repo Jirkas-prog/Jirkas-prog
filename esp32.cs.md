@@ -1,0 +1,41 @@
+[Profil](README.cs.md) · [Všechny projekty](catalog.cs.md) · [English](esp32.md)
+
+# ESP32
+
+Každé zařízení má vlastní kód, popis zprovoznění a rozsah testů. Před sestavením ověř verzi desky a zapojení.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/z-lamp"><img src="assets/z-lamp.webp" width="460" alt="Z-Lamp · Rozhraní s ukázkovými daty"></a><br><a href="https://github.com/Jirkas-prog/z-lamp"><b>Z-Lamp</b></a> · <sub>Rozhraní s ukázkovými daty</sub><p>Koordinátor Zigbee světel, brána Wi-Fi/BLE a klient pro Android.</p><a href="https://github.com/Jirkas-prog/z-lamp/tree/main/android">Klient pro Android</a> · <a href="https://github.com/Jirkas-prog/z-lamp/blob/main/VALIDATION.md">Rozsah ověření</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/esp-desk-buddy"><img src="assets/esp-desk-buddy.webp" width="460" alt="ESP Desk Buddy · Ilustrační náhled"></a><br><a href="https://github.com/Jirkas-prog/esp-desk-buddy"><b>ESP Desk Buddy</b></a> · <sub>Ilustrační náhled</sub><p>Kulatý dotykový displej s animovanýma očima, hodinami, BLE a hlasovým ovládáním přes Assist.</p><a href="https://github.com/Jirkas-prog/esp-desk-buddy/blob/main/VALIDATION.md">Rozsah ověření</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/irrem"><img src="assets/irrem.webp" width="460" alt="IRrem · Rozhraní s ukázkovými daty"></a><br><a href="https://github.com/Jirkas-prog/irrem"><b>IRrem</b></a> · <sub>Rozhraní s ukázkovými daty</sub><p>Infračervený ovladač s virtuálními tlačítky, Wi-Fi a MQTT.</p><a href="https://github.com/Jirkas-prog/irrem/blob/main/VALIDATION.md">Rozsah ověření</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/esp-christmas-lights"><img src="assets/esp-christmas-lights.webp" width="460" alt="ESP Christmas Lights · Rozhraní s ukázkovými daty"></a><br><a href="https://github.com/Jirkas-prog/esp-christmas-lights"><b>ESP Christmas Lights</b></a> · <sub>Rozhraní s ukázkovými daty</sub><p>Ovládání světelného řetězu, efektů, jasu a časového plánu z webu a přes MQTT.</p><a href="https://github.com/Jirkas-prog/esp-christmas-lights/blob/main/VALIDATION.md">Rozsah ověření</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/esp-termostat"><img src="assets/esp-termostat.webp" width="460" alt="ESP Termostat · Ilustrační náhled"></a><br><a href="https://github.com/Jirkas-prog/esp-termostat"><b>ESP Termostat</b></a> · <sub>Ilustrační náhled</sub><p>Experimentální dvojice řídicích jednotek s vlastními teplotními sondami.</p><a href="https://github.com/Jirkas-prog/esp-termostat/blob/main/docs/ZAPOJENI.svg">Schéma</a> · <a href="https://github.com/Jirkas-prog/esp-termostat/blob/main/VALIDATION.md">Rozsah ověření</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/esp-termostat-solo"><img src="assets/esp-termostat-solo.webp" width="460" alt="ESP Termostat Solo · Rozhraní s ukázkovými daty"></a><br><a href="https://github.com/Jirkas-prog/esp-termostat-solo"><b>ESP Termostat Solo</b></a> · <sub>Rozhraní s ukázkovými daty</sub><p>Jediná deska TTGO T-Display se dvěma sondami, webovým přehledem a MQTT.</p><a href="https://github.com/Jirkas-prog/esp-termostat-solo/blob/main/docs/ZAPOJENI.svg">Schéma</a> · <a href="https://github.com/Jirkas-prog/esp-termostat-solo/blob/main/VALIDATION.md">Rozsah ověření</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/esp-lora-chat"><img src="assets/esp-lora-chat.webp" width="460" alt="ESP LoRa Chat · Rozhraní s ukázkovými daty"></a><br><a href="https://github.com/Jirkas-prog/esp-lora-chat"><b>ESP LoRa Chat</b></a> · <sub>Rozhraní s ukázkovými daty</sub><p>Dvě rádiové stanice posílají zprávy a soubory bez internetu.</p><a href="https://github.com/Jirkas-prog/esp-lora-chat/blob/main/VALIDATION.md">Rozsah ověření</a>
+</td>
+</tr>
+</table>
+
+---
+
+[Home Assistant](home-assistant.cs.md) · [Počítače](desktop.cs.md) · [Android](android.cs.md) · [ESP32](esp32.cs.md) · [Grafika a CAD](creative.cs.md) · [Telemetrie](telemetry.cs.md)

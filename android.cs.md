@@ -1,0 +1,33 @@
+[Profil](README.cs.md) · [Všechny projekty](catalog.cs.md) · [English](android.md)
+
+# Android
+
+[Prohlédnout všech dvanáct editorů Craft →](creative.cs.md#craft)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/artcraft_android"><img src="assets/artcraft_android.webp" width="460" alt="Craft Hub · Ilustrační náhled"></a><br><a href="https://github.com/Jirkas-prog/artcraft_android"><b>Craft Hub</b></a> · <sub>Ilustrační náhled</sub><p>Instalátor a spouštěč dvanácti experimentálních editorů pro tablet.</p><a href="https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/craft-hub-10002.apk">Stáhnout Craft Hub</a> · <a href="creative.cs.md#craft">Všech 12 editorů</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/freecad-android"><img src="assets/freecad-android.webp" width="460" alt="FreeCAD pro Android · Snímek z aplikace"></a><br><a href="https://github.com/Jirkas-prog/freecad-android"><b>FreeCAD pro Android</b></a> · <sub>Snímek z aplikace</sub><p>Offline CAD pro tablet. Prostředí FreeCADu běží přes WebAssembly.</p><a href="https://github.com/Jirkas-prog/freecad-android/releases/tag/v0.1.0-alpha.2">Vydání</a> · <a href="https://github.com/Jirkas-prog/freecad-android/releases/download/v0.1.0-alpha.2/FreeCAD-FusionFlow.apk">APK</a> · <a href="https://github.com/Jirkas-prog/freecad-android/blob/main/docs/README.cs.md">Český návod</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/termux-zephyr-android"><img src="assets/termux-zephyr-android.webp" width="460" alt="Termux Zephyr · Ilustrační náhled"></a><br><a href="https://github.com/Jirkas-prog/termux-zephyr-android"><b>Termux Zephyr</b></a> · <sub>Ilustrační náhled</sub><p>Průvodce připraví Termux, Ubuntu a vývoj pro Zephyr bez rootu.</p><a href="https://github.com/Jirkas-prog/termux-zephyr-android/releases/latest">Vydání</a> · <a href="https://github.com/Jirkas-prog/termux-zephyr-android/releases/latest/download/zephyr-termux.apk">APK</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/jirka-store/releases/tag/v1.0.0"><img src="assets/store-android.webp" width="460" alt="Jirka Store pro Android · Ilustrační náhled"></a><br><a href="https://github.com/Jirkas-prog/jirka-store/releases/tag/v1.0.0"><b>Jirka Store pro Android</b></a> · <sub>Ilustrační náhled</sub><p>Klient společného katalogu aplikací pro telefony a tablety.</p><a href="https://github.com/Jirkas-prog/jirka-store/releases/tag/v1.0.0">Android 1.0.0</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/z-lamp/tree/main/android"><img src="assets/lamp-android.webp" width="460" alt="Z-Lamp pro Android · Ilustrační náhled"></a><br><a href="https://github.com/Jirkas-prog/z-lamp/tree/main/android"><b>Z-Lamp pro Android</b></a> · <sub>Ilustrační náhled</sub><p>Mobilní ovládání Zigbee světel přes bránu Z-Lamp.</p><a href="https://github.com/Jirkas-prog/z-lamp/tree/main/android">Zdroj klienta</a>
+</td>
+</tr>
+</table>
+
+---
+
+[Home Assistant](home-assistant.cs.md) · [Počítače](desktop.cs.md) · [Android](android.cs.md) · [ESP32](esp32.cs.md) · [Grafika a CAD](creative.cs.md) · [Telemetrie](telemetry.cs.md)

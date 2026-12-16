@@ -1,0 +1,91 @@
+[Profile](README.md) · [Česky](catalog.cs.md)
+
+# Project catalog
+
+Choose a category for previews and installation guides, or open a project directly.
+
+[Home Assistant](home-assistant.md) · [Desktop](desktop.md) · [Android](android.md) · [ESP32](esp32.md) · [Design & CAD](creative.md) · [Telemetry](telemetry.md)
+
+[Where did the projects move?](moves.md)
+
+## [Home Assistant →](home-assistant.md)
+
+[Installation buttons](https://github.com/Jirkas-prog/home-assistant-addons#readme)
+
+| Project | What it does |
+| --- | --- |
+| [O-Leaf](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/oleaf) | Write LaTeX, compile with XeLaTeX and preview the PDF side by side. Works offline after setup. |
+| [Fakturocel](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/fakturocel) | Prepare quotes and invoices, edit templates and export PDFs. |
+| [Knowledge Atlas](https://github.com/Jirkas-prog/home-assistant-addons/blob/main/docs/catalog/knowledge_atlas.md) | Connect Markdown notes, projects and tasks in a 2D or 3D map. |
+| [Knowledge Atlas Dev](https://github.com/Jirkas-prog/home-assistant-addons/blob/main/docs/catalog/knowledge_atlas_dev.md) | Try new features in the development channel with separate data. |
+| [FastShare Play](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/fastshare_play) | Queue FastShare downloads, browse a movie library and resume playback. |
+| [Immich Expander](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/video_tunnel) | Manage Immich video encoding jobs and pair computers to process them. |
+| [Czech This View Publisher](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/reality_twins) | Schedule Instagram posts from a photo queue and a Home Assistant calendar. |
+| [WorkFlow Timers](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/workflow_timers) | Schedule devices by day, date, sunrise or sunset. |
+| [Naučit domácnost](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/uceni_domacnosti) | Teach Assist custom lighting commands for each room. |
+| [MyBrowser](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/mybrowser) | Keep local dashboards, hosted pages and offline copies in the Home Assistant sidebar. |
+| [App Memory Manager](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/resource_limits) | Set and review memory and swap limits for individual apps. |
+| [Automatická oprava NTFS](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ntfs_auto_repair) | Check selected NTFS drives at startup or on demand. |
+| [AI přehled](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ai_prehled) | Check remaining AI quotas and token history across OmniRoute accounts. |
+| [Zephyr Lab](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/zephyr_lab) | Build Zephyr projects on a Raspberry Pi and run them in QEMU from a browser. |
+| [WorkFlow FastShare](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/workflow_fastshare) · legacy | Original download queue with email intake and MQTT. Use FastShare Play for new installations. |
+
+## [Desktop →](desktop.md)
+
+| Project | What it does |
+| --- | --- |
+| [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) | Queue downloads and organize a local media library. Windows has a portable EXE. Linux builds from source. |
+| [CoolTakt](https://github.com/Jirkas-prog/workflow-teploty) | Adjust laptop performance as CPU and battery temperatures change. Windows preview. |
+| [Jirka Store](https://github.com/Jirkas-prog/jirka-store) | Browse the app catalog and launch installed programs. Windows and Android have separate packages. |
+| [Immich Expander · Windows](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/windows) | Encode Immich videos on Windows 10 or 11 x64 using the GPU or CPU. |
+| [Immich Expander · Linux](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/linux) | Terminal encoder for x86-64 or ARM64 with NVENC, VA-API and software x264. |
+| [Immich Expander · macOS](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/macos) | Terminal encoder for Apple silicon and Intel Macs using libx264. |
+| [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) | Add the FusionFlow ribbon, model tree and timeline to desktop FreeCAD. |
+| [WorkFlow Media · Setup Builder](https://github.com/Jirkas-prog/workflow-media/blob/main/src/bin/workflow-setup.rs) | Create a custom WorkFlow Media installer for Windows. |
+| [WorkFlow Media · Update helper](https://github.com/Jirkas-prog/workflow-media/blob/main/src/bin/workflow-update.rs) | Update an existing WorkFlow Media installation on Windows. |
+
+## [Android →](android.md)
+
+| Project | What it does |
+| --- | --- |
+| [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) | Install and launch twelve experimental creative apps on an Android tablet. |
+| [FreeCAD for Android](https://github.com/Jirkas-prog/freecad-android) | Model parts offline on an Android tablet with the experimental WebAssembly build of FreeCAD. |
+| [Termux Zephyr](https://github.com/Jirkas-prog/termux-zephyr-android) | Set up Termux, Ubuntu and a Zephyr development environment without rooting your phone. |
+| [Jirka Store for Android](https://github.com/Jirkas-prog/jirka-store/releases/tag/v1.0.0) | Browse the shared application catalog on an Android device. |
+| [Z-Lamp for Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Control Zigbee lights from your phone through the Z-Lamp gateway. |
+
+## [ESP32 →](esp32.md)
+
+| Project | What it does |
+| --- | --- |
+| [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) | Control Zigbee lighting through an ESP32 coordinator, a Wi-Fi/BLE gateway and an Android app. |
+| [ESP Desk Buddy](https://github.com/Jirkas-prog/esp-desk-buddy) | A round AMOLED desk companion with animated eyes, a clock, touch controls and Home Assistant Assist. |
+| [IRrem](https://github.com/Jirkas-prog/irrem) | Control infrared devices from a web remote and connect them to MQTT. |
+| [ESP Christmas Lights](https://github.com/Jirkas-prog/esp-christmas-lights) | Set the brightness, effects and schedule of a two-wire LED string over Wi-Fi or MQTT. |
+| [ESP Termostat](https://github.com/Jirkas-prog/esp-termostat) | Two controllers compare temperatures from separate probes in this experimental thermostat. |
+| [ESP Termostat Solo](https://github.com/Jirkas-prog/esp-termostat-solo) | A stand-alone TTGO T-Display thermostat with two probes, a web dashboard and MQTT. |
+| [ESP LoRa Chat](https://github.com/Jirkas-prog/esp-lora-chat) | Send files and messages between two LoRa nodes without an internet connection. |
+
+## [Design & CAD →](creative.md)
+
+| Project | What it does |
+| --- | --- |
+| [CADCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/cadcraft-16779521.apk) · APK | Draft technical drawings and model parts in 2D and 3D. |
+| [DeckCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/deckcraft-16779265.apk) · APK | Create and present slide decks. |
+| [DesignCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/designcraft-16779521.apk) · APK | Lay out publications and multi-page documents. |
+| [EffectCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/effectcraft-16780289.apk) · APK | Create motion graphics and visual effects. |
+| [FilmCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/filmcraft-16779521.apk) · APK | Edit video clips on a timeline. |
+| [GridCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/gridcraft-16779265.apk) · APK | Build spreadsheets, calculate values and chart data. |
+| [LightCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/lightcraft-16779522.apk) · APK | Organize photographs and develop RAW images. |
+| [PdfCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/pdfcraft-16779522.apk) · APK | Read, annotate and edit PDF documents. |
+| [PhotoCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/photocraft-16779777.apk) · APK | Retouch photos and paint on layers. |
+| [SoundCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/soundcraft-16779521.apk) · APK | Record, edit and mix audio tracks. |
+| [VectorCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/vectorcraft-16780546.apk) · APK | Draw vector illustrations. |
+| [WordCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/wordcraft-16779265.apk) · APK | Write and format text documents. |
+
+## [Telemetry →](telemetry.md)
+
+| Project | What it does |
+| --- | --- |
+| [Formula Manager](https://github.com/Jirkas-prog/formula-telemetrie) | Review a Formula Student run, inspect GNSS measurements and reproduce the thesis results. |
+| [ESP32 IMU](https://github.com/Jirkas-prog/formula-telemetrie/tree/main/ESP32_IMU) | Record inertial measurements and compare sensor readings with plotted motion. |

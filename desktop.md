@@ -1,0 +1,63 @@
+[Profile](README.md) · [All projects](catalog.md) · [Česky](desktop.cs.md)
+
+# Desktop
+
+[Immich Expander downloads and pairing](https://github.com/Jirkas-prog/immich-expander-clients) · [WorkFlow Media on Linux](https://github.com/Jirkas-prog/workflow-media/blob/main/BUILD-LINUX.md)
+
+## Applications
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/workflow-media"><img src="assets/workflow-media.webp" width="460" alt="WorkFlow Media · Illustration"></a><br><a href="https://github.com/Jirkas-prog/workflow-media"><b>WorkFlow Media</b></a> · <sub>Illustration</sub><p>Queue downloads and organize a local media library. Windows has a portable EXE. Linux builds from source.</p><a href="https://github.com/Jirkas-prog/workflow-media/releases/latest/download/WorkFlow-Media-Windows-x64.exe">Windows EXE</a> · <a href="https://github.com/Jirkas-prog/workflow-media/blob/main/BUILD-LINUX.md">Build on Linux</a> · <a href="https://github.com/Jirkas-prog/workflow-media/releases/latest">Releases</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/workflow-teploty"><img src="assets/workflow-teploty.webp" width="460" alt="CoolTakt · Illustration"></a><br><a href="https://github.com/Jirkas-prog/workflow-teploty"><b>CoolTakt</b></a> · <sub>Illustration</sub><p>Adjust laptop performance as CPU and battery temperatures change. Windows preview.</p><a href="https://github.com/Jirkas-prog/workflow-teploty/releases/latest">Latest release</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/jirka-store"><img src="assets/jirka-store.webp" width="460" alt="Jirka Store · Illustration"></a><br><a href="https://github.com/Jirkas-prog/jirka-store"><b>Jirka Store</b></a> · <sub>Illustration</sub><p>Browse the app catalog and launch installed programs. Windows and Android have separate packages.</p><a href="https://github.com/Jirkas-prog/jirka-store/releases/tag/v1.1.0">Windows 1.1.0</a> · <a href="https://github.com/Jirkas-prog/jirka-store/releases/tag/v1.0.0">Android 1.0.0</a> · <a href="https://github.com/Jirkas-prog/jirka-store/blob/main/catalog/catalog.json">Catalog</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/freecad-fusion"><img src="assets/freecad-fusion.webp" width="460" alt="FreeCAD Fusion · Screenshot"></a><br><a href="https://github.com/Jirkas-prog/freecad-fusion"><b>FreeCAD Fusion</b></a> · <sub>Screenshot</sub><p>Add the FusionFlow ribbon, model tree and timeline to desktop FreeCAD.</p><a href="https://github.com/Jirkas-prog/freecad-fusion/releases/latest/download/FusionFlow-addon.zip">ZIP</a> · <a href="https://github.com/Jirkas-prog/freecad-fusion/releases">Releases</a>
+</td>
+</tr>
+</table>
+
+## Immich Expander
+
+[Server for Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/video_tunnel) · [Downloads and checksums](https://github.com/Jirkas-prog/immich-expander-clients)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/windows"><img src="assets/video_tunnel_windows.webp" width="460" alt="Immich Expander · Windows · Illustration"></a><br><a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/windows"><b>Immich Expander · Windows</b></a> · <sub>Illustration</sub><p>Encode Immich videos on Windows 10 or 11 x64 using the GPU or CPU.</p><a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/windows">Setup</a> · <a href="https://github.com/Jirkas-prog/home-assistant-addons/releases/download/immich-expander-desktop-v0.9.3/Immich-Expander-0.9.3-Windows-x64-Setup.exe">0.9.3 · EXE</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/linux"><img src="assets/video_tunnel_linux.webp" width="460" alt="Immich Expander · Linux · Illustration"></a><br><a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/linux"><b>Immich Expander · Linux</b></a> · <sub>Illustration</sub><p>Terminal encoder for x86-64 or ARM64 with NVENC, VA-API and software x264.</p><a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/linux">Setup</a> · <a href="https://github.com/Jirkas-prog/home-assistant-addons/releases/download/immich-expander-desktop-v0.9.3/Immich-Expander-0.9.3-Linux.zip">0.9.3 · ZIP</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/macos"><img src="assets/video_tunnel_macos.webp" width="460" alt="Immich Expander · macOS · Illustration"></a><br><a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/macos"><b>Immich Expander · macOS</b></a> · <sub>Illustration</sub><p>Terminal encoder for Apple silicon and Intel Macs using libx264.</p><a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/macos">Setup</a> · <a href="https://github.com/Jirkas-prog/home-assistant-addons/releases/download/immich-expander-desktop-v0.9.3/Immich-Expander-0.9.3-macOS.zip">0.9.3 · ZIP</a>
+</td>
+</tr>
+</table>
+
+## WorkFlow Media tools
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/workflow-media/blob/main/src/bin/workflow-setup.rs"><img src="assets/media-setup.webp" width="460" alt="WorkFlow Media · Setup Builder · Illustration"></a><br><a href="https://github.com/Jirkas-prog/workflow-media/blob/main/src/bin/workflow-setup.rs"><b>WorkFlow Media · Setup Builder</b></a> · <sub>Illustration</sub><p>Create a custom WorkFlow Media installer for Windows.</p><a href="https://github.com/Jirkas-prog/workflow-media/releases/latest/download/WorkFlow-Media-Setup-Builder-Windows-x64.exe">Windows EXE</a> · <a href="https://github.com/Jirkas-prog/workflow-media#readme">Project guide</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/workflow-media/blob/main/src/bin/workflow-update.rs"><img src="assets/media-updater.webp" width="460" alt="WorkFlow Media · Update helper · Illustration"></a><br><a href="https://github.com/Jirkas-prog/workflow-media/blob/main/src/bin/workflow-update.rs"><b>WorkFlow Media · Update helper</b></a> · <sub>Illustration</sub><p>Update an existing WorkFlow Media installation on Windows.</p><a href="https://github.com/Jirkas-prog/workflow-media/releases/latest/download/WorkFlow-Media-Update-Windows-x64.exe">Windows EXE</a> · <a href="https://github.com/Jirkas-prog/workflow-media/blob/main/UPDATE.md">Guide</a>
+</td>
+</tr>
+</table>
+
+---
+
+[Home Assistant](home-assistant.md) · [Desktop](desktop.md) · [Android](android.md) · [ESP32](esp32.md) · [Design & CAD](creative.md) · [Telemetry](telemetry.md)
