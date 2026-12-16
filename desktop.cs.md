@@ -17,7 +17,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="store.cs.md"><img src="assets/jirka-store.webp" width="460" alt="Jirka Store 2.2.0 ve Windows, vzhled Dok"></a><br><a href="store.cs.md"><b>Jirka Store 2.2.0</b></a> · <sub>Windows, Linux, macOS</sub><p>Vyber si Dok s velkými ikonami nebo Pracovní stůl se seznamem a náhledy. Oblíbené aplikace najdeš v obou.</p><a href="store.cs.md">Vybrat zařízení a stáhnout</a> · <a href="https://github.com/Jirkas-prog/jirka-store/blob/main/catalog/desktop.json">Katalog JSON</a>
+<a href="store.cs.md"><img src="assets/jirka-store.webp" width="460" alt="Jirka Store 2.3.0 ve Windows, vzhled Dok"></a><br><a href="store.cs.md"><b>Jirka Store 2.3.0</b></a> · <sub>Windows, Linux, macOS</sub><p>V češtině i angličtině si můžeš vybrat Dok s ikonami nebo Pracovní stůl se seznamem a náhledy. Oba vzhledy sdílejí oblíbené položky.</p><a href="store.cs.md">Vybrat zařízení a stáhnout</a> · <a href="https://github.com/Jirkas-prog/jirka-store/blob/main/catalog/desktop.json">Katalog JSON</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/freecad-fusion"><img src="assets/freecad-fusion.webp" width="460" alt="FreeCAD Fusion · Snímek z aplikace"></a><br><a href="https://github.com/Jirkas-prog/freecad-fusion"><b>FreeCAD Fusion</b></a> · <sub>Snímek z aplikace</sub><p>Rozšíření rozhraní FreeCADu o pás nástrojů, časovou osu a strom modelu.</p><a href="https://github.com/Jirkas-prog/freecad-fusion/releases/latest/download/FusionFlow-addon.zip">ZIP</a> · <a href="https://github.com/Jirkas-prog/freecad-fusion/releases">Přehled vydání</a> · <a href="https://github.com/Jirkas-prog/freecad-fusion/blob/main/docs/README.cs.md">Český návod</a>
