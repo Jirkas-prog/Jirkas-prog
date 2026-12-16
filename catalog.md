@@ -53,7 +53,7 @@ Choose a category for previews and installation guides, or open a project direct
 | [Termux Zephyr](https://github.com/Jirkas-prog/termux-zephyr-android) | Set up Termux, Ubuntu and a Zephyr development environment without rooting your phone. |
 | [Jirka Store for Android](store.md) | Browse and install apps on Android 9 or later, on phones and tablets. |
 | [Z-Lamp for Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Control Zigbee lights from your phone through the Z-Lamp gateway. |
-| [Rozcestník](https://github.com/Jirkas-prog/rozcestnik-android) | Launch apps from a honeycomb, an A–Z list or a grid. Drag favorites into order and open a view from a home screen widget. |
+| [Rozcestník](https://github.com/Jirkas-prog/rozcestnik-android) | Find an app by name or icon color. Choose a honeycomb with a color wheel, an A–Z list or a grid. Open any view from a home screen widget. |
 
 ## [ESP32 →](esp32.md)
 

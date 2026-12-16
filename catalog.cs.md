@@ -53,7 +53,7 @@ Vyber sekci s náhledy a instalací nebo přejdi přímo na projekt.
 | [Termux Zephyr](https://github.com/Jirkas-prog/termux-zephyr-android) | Průvodce připraví Termux, Ubuntu a vývoj pro Zephyr bez rootu. |
 | [Jirka Store pro Android](store.cs.md) | Aplikace pro telefony a tablety s Androidem 9 a novějším. |
 | [Z-Lamp pro Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Mobilní ovládání Zigbee světel přes bránu Z-Lamp. |
-| [Rozcestník](https://github.com/Jirkas-prog/rozcestnik-android) | Spouštěj aplikace z pláství, abecedního seznamu nebo dlaždic. Oblíbené si seřadíš tažením a widgetem otevřeš vybraný pohled. |
+| [Rozcestník](https://github.com/Jirkas-prog/rozcestnik-android) | Najdi aplikaci podle názvu nebo barvy ikony. Vyber si plástve s barevným kruhem, abecední seznam nebo dlaždice. Widgetem otevřeš vybraný pohled. |
 
 ## [ESP32 →](esp32.cs.md)
 
