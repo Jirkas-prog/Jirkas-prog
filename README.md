@@ -6,14 +6,14 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 
 <table>
 <tr>
-<td width="290" valign="middle"><a name="home-assistant"></a><a href="home-assistant.md"><img src="assets/ha.svg" width="40" height="40" alt="" align="left"><b>Home Assistant</b></a><br><sub>14 apps + legacy</sub></td>
-<td width="290" valign="middle"><a name="desktop-and-windows"></a><a href="desktop.md"><img src="assets/pc.svg" width="40" height="40" alt="" align="left"><b>Desktop</b></a><br><sub>Windows, Linux, macOS</sub></td>
-<td width="290" valign="middle"><a name="android"></a><a href="android.md"><img src="assets/android.svg" width="40" height="40" alt="" align="left"><b>Android</b></a><br><sub>Phones and tablets</sub></td>
+<td width="290" align="center" valign="top"><a name="home-assistant"></a><a href="home-assistant.md"><img src="assets/ha.svg" width="40" height="40" alt=""><br><b>Home Assistant</b></a><br><sub>14 apps + legacy</sub></td>
+<td width="290" align="center" valign="top"><a name="desktop-and-windows"></a><a href="desktop.md"><img src="assets/pc.svg" width="40" height="40" alt=""><br><b>Desktop</b></a><br><sub>Windows, Linux, macOS</sub></td>
+<td width="290" align="center" valign="top"><a name="android"></a><a href="android.md"><img src="assets/android.svg" width="40" height="40" alt=""><br><b>Android</b></a><br><sub>Phones and tablets</sub></td>
 </tr>
 <tr>
-<td width="290" valign="middle"><a name="esp32"></a><a href="esp32.md"><img src="assets/esp.svg" width="40" height="40" alt="" align="left"><b>ESP32</b></a><br><sub>7 devices</sub></td>
-<td width="290" valign="middle"><a name="design-and-cad"></a><a href="creative.md"><img src="assets/create.svg" width="40" height="40" alt="" align="left"><b>Design &amp; CAD</b></a><br><sub>Craft and FreeCAD</sub></td>
-<td width="290" valign="middle"><a name="telemetry"></a><a href="telemetry.md"><img src="assets/lab.svg" width="40" height="40" alt="" align="left"><b>Telemetry</b></a><br><sub>GNSS and Formula Student</sub></td>
+<td width="290" align="center" valign="top"><a name="esp32"></a><a href="esp32.md"><img src="assets/esp.svg" width="40" height="40" alt=""><br><b>ESP32</b></a><br><sub>7 devices</sub></td>
+<td width="290" align="center" valign="top"><a name="design-and-cad"></a><a href="creative.md"><img src="assets/create.svg" width="40" height="40" alt=""><br><b>Design &amp; CAD</b></a><br><sub>Craft and FreeCAD</sub></td>
+<td width="290" align="center" valign="top"><a name="telemetry"></a><a href="telemetry.md"><img src="assets/lab.svg" width="40" height="40" alt=""><br><b>Telemetry</b></a><br><sub>GNSS and Formula Student</sub></td>
 </tr>
 </table>
 

@@ -6,14 +6,14 @@ Od domácí automatizace po telemetrii studentské formule. Vyber si, co tě zaj
 
 <table>
 <tr>
-<td width="290" valign="middle"><a name="home-assistant"></a><a href="home-assistant.cs.md"><img src="assets/ha.svg" width="40" height="40" alt="" align="left"><b>Home Assistant</b></a><br><sub>14 doplňků + archiv</sub></td>
-<td width="290" valign="middle"><a name="desktop-and-windows"></a><a href="desktop.cs.md"><img src="assets/pc.svg" width="40" height="40" alt="" align="left"><b>Počítače</b></a><br><sub>Windows, Linux, macOS</sub></td>
-<td width="290" valign="middle"><a name="android"></a><a href="android.cs.md"><img src="assets/android.svg" width="40" height="40" alt="" align="left"><b>Android</b></a><br><sub>Telefony a tablety</sub></td>
+<td width="290" align="center" valign="top"><a name="home-assistant"></a><a href="home-assistant.cs.md"><img src="assets/ha.svg" width="40" height="40" alt=""><br><b>Home Assistant</b></a><br><sub>14 doplňků + archiv</sub></td>
+<td width="290" align="center" valign="top"><a name="desktop-and-windows"></a><a href="desktop.cs.md"><img src="assets/pc.svg" width="40" height="40" alt=""><br><b>Počítače</b></a><br><sub>Windows, Linux, macOS</sub></td>
+<td width="290" align="center" valign="top"><a name="android"></a><a href="android.cs.md"><img src="assets/android.svg" width="40" height="40" alt=""><br><b>Android</b></a><br><sub>Telefony a tablety</sub></td>
 </tr>
 <tr>
-<td width="290" valign="middle"><a name="esp32"></a><a href="esp32.cs.md"><img src="assets/esp.svg" width="40" height="40" alt="" align="left"><b>ESP32</b></a><br><sub>7 zařízení</sub></td>
-<td width="290" valign="middle"><a name="design-and-cad"></a><a href="creative.cs.md"><img src="assets/create.svg" width="40" height="40" alt="" align="left"><b>Grafika a CAD</b></a><br><sub>Craft a FreeCAD</sub></td>
-<td width="290" valign="middle"><a name="telemetry"></a><a href="telemetry.cs.md"><img src="assets/lab.svg" width="40" height="40" alt="" align="left"><b>Telemetrie</b></a><br><sub>GNSS a formule</sub></td>
+<td width="290" align="center" valign="top"><a name="esp32"></a><a href="esp32.cs.md"><img src="assets/esp.svg" width="40" height="40" alt=""><br><b>ESP32</b></a><br><sub>7 zařízení</sub></td>
+<td width="290" align="center" valign="top"><a name="design-and-cad"></a><a href="creative.cs.md"><img src="assets/create.svg" width="40" height="40" alt=""><br><b>Grafika a CAD</b></a><br><sub>Craft a FreeCAD</sub></td>
+<td width="290" align="center" valign="top"><a name="telemetry"></a><a href="telemetry.cs.md"><img src="assets/lab.svg" width="40" height="40" alt=""><br><b>Telemetrie</b></a><br><sub>GNSS a formule</sub></td>
 </tr>
 </table>
 
