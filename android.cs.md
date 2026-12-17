@@ -18,7 +18,7 @@
 <a href="https://github.com/Jirkas-prog/termux-zephyr-android"><img src="assets/termux-zephyr-android-1.0.3.cs.webp" width="460" alt="Termux Zephyr · Snímek z aplikace"></a><br><a href="https://github.com/Jirkas-prog/termux-zephyr-android"><b>Termux Zephyr</b></a> · <sub>Snímek z aplikace</sub><p>Průvodce připraví Termux, Ubuntu a Zephyr bez rootu. Na telefonu i tabletu si vybereš češtinu nebo angličtinu.</p><a href="https://github.com/Jirkas-prog/termux-zephyr-android/releases/tag/v1.0.3">Vydání 1.0.3</a> · <a href="https://github.com/Jirkas-prog/termux-zephyr-android/releases/download/v1.0.3/Zephyr-Termux-Android-1.0.3.apk">Stáhnout APK 1.0.3</a>
 </td>
 <td width="50%" valign="top">
-<a href="store.cs.md"><img src="assets/android-views.cs.jpg" width="460" alt="Jirka Store pro Android · Dok a Pracovní stůl"></a><br><a href="store.cs.md"><b>Jirka Store pro Android</b></a> · <sub>Android 9+</sub><p>Telefon i tablet používají stejné APK. Vyber si češtinu nebo angličtinu a přepínej mezi Dokem a Pracovním stolem.</p><a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.5/JirkaStore-Android-1.0.5.apk">Stáhnout APK 1.0.5</a> · <a href="store.cs.md">Všechna zařízení</a>
+<a href="store.cs.md"><img src="assets/android-views.cs.jpg" width="460" alt="Jirka Store pro Android · Dok a Pracovní stůl"></a><br><a href="store.cs.md"><b>Jirka Store pro Android</b></a> · <sub>Android 7.0+</sub><p>Telefon i tablet používají stejné APK. Vyber si češtinu nebo angličtinu a přepínej mezi Dokem a Pracovním stolem.</p><a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/JirkaStore-Android-1.0.6.apk">Stáhnout APK 1.0.6</a> · <a href="store.cs.md">Všechna zařízení</a>
 </td>
 </tr>
 <tr>

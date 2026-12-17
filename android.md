@@ -18,7 +18,7 @@
 <a href="https://github.com/Jirkas-prog/termux-zephyr-android"><img src="assets/termux-zephyr-android-1.0.3.webp" width="460" alt="Termux Zephyr · Screenshot"></a><br><a href="https://github.com/Jirkas-prog/termux-zephyr-android"><b>Termux Zephyr</b></a> · <sub>Screenshot</sub><p>Set up Termux, Ubuntu and Zephyr without root. The phone and tablet companion supports English and Czech.</p><a href="https://github.com/Jirkas-prog/termux-zephyr-android/releases/tag/v1.0.3">Release 1.0.3</a> · <a href="https://github.com/Jirkas-prog/termux-zephyr-android/releases/download/v1.0.3/Zephyr-Termux-Android-1.0.3.apk">Download APK 1.0.3</a>
 </td>
 <td width="50%" valign="top">
-<a href="store.md"><img src="assets/android-views.jpg" width="460" alt="Jirka Store for Android · Dock and Workspace"></a><br><a href="store.md"><b>Jirka Store for Android</b></a> · <sub>Android 9+</sub><p>Use one APK for phones and tablets. Choose English or Czech and switch between Dock and Workspace.</p><a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.5/JirkaStore-Android-1.0.5.apk">Download APK 1.0.5</a> · <a href="store.md">All devices</a>
+<a href="store.md"><img src="assets/android-views.jpg" width="460" alt="Jirka Store for Android · Dock and Workspace"></a><br><a href="store.md"><b>Jirka Store for Android</b></a> · <sub>Android 7.0+</sub><p>Use one APK for phones and tablets. Choose English or Czech and switch between Dock and Workspace.</p><a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/JirkaStore-Android-1.0.6.apk">Download APK 1.0.6</a> · <a href="store.md">All devices</a>
 </td>
 </tr>
 <tr>
