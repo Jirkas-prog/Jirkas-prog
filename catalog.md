@@ -63,8 +63,8 @@ Choose a category for previews and installation guides, or open a project direct
 | [ESP Desk Buddy](https://github.com/Jirkas-prog/esp-desk-buddy) | A round AMOLED desk companion with animated eyes, a clock, touch controls and Home Assistant Assist. |
 | [IRrem](https://github.com/Jirkas-prog/irrem) | Infrared remote with virtual buttons, Wi-Fi and MQTT. |
 | [ESP Christmas Lights](https://github.com/Jirkas-prog/esp-christmas-lights) | Set the brightness, effects and schedule of a two-wire LED string over Wi-Fi or MQTT. |
-| [ESP Termostat](https://github.com/Jirkas-prog/esp-termostat) | Two controllers compare temperatures from separate probes in this experimental thermostat. |
-| [ESP Termostat Solo](https://github.com/Jirkas-prog/esp-termostat-solo) | A stand-alone TTGO T-Display thermostat with two probes, a web dashboard and MQTT. |
+| [ESP Termostat](https://github.com/Jirkas-prog/esp-termostat) | Experimental pair of controllers with independent probes and a local Czech/English display. Source firmware; manual build required. |
+| [ESP Termostat Solo](https://github.com/Jirkas-prog/esp-termostat-solo) | One TTGO T-Display, two probes, web and MQTT; independent Czech/English choices for web and LCD. Source firmware; manual build required. |
 | [ESP LoRa Chat](https://github.com/Jirkas-prog/esp-lora-chat) | Send files and messages between two LoRa nodes without an internet connection. |
 
 ## [Design & CAD →](creative.md)

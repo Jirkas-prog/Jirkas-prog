@@ -63,8 +63,8 @@ Vyber sekci s náhledy a instalací nebo přejdi přímo na projekt.
 | [ESP Desk Buddy](https://github.com/Jirkas-prog/esp-desk-buddy) | Kulatý dotykový displej s animovanýma očima, hodinami, BLE a hlasovým ovládáním přes Assist. |
 | [IRrem](https://github.com/Jirkas-prog/irrem/blob/main/README.cs.md) | Infračervený ovladač s virtuálními tlačítky, Wi-Fi a MQTT. |
 | [ESP Christmas Lights](https://github.com/Jirkas-prog/esp-christmas-lights) | Ovládání světelného řetězu, efektů, jasu a časového plánu z webu a přes MQTT. |
-| [ESP Termostat](https://github.com/Jirkas-prog/esp-termostat) | Experimentální dvojice řídicích jednotek s vlastními teplotními sondami. |
-| [ESP Termostat Solo](https://github.com/Jirkas-prog/esp-termostat-solo) | Jediná deska TTGO T-Display se dvěma sondami, webovým přehledem a MQTT. |
+| [ESP Termostat](https://github.com/Jirkas-prog/esp-termostat/blob/main/README.cs.md) | Experimentální dvojice jednotek s vlastními sondami; místní čeština/angličtina pro displej. Zdrojový firmware, ruční sestavení. |
+| [ESP Termostat Solo](https://github.com/Jirkas-prog/esp-termostat-solo/blob/main/README.cs.md) | Jedna TTGO T-Display, dvě sondy, web a MQTT; nezávislá čeština/angličtina pro web a LCD. Zdrojový firmware, ruční sestavení. |
 | [ESP LoRa Chat](https://github.com/Jirkas-prog/esp-lora-chat) | Dvě rádiové stanice posílají zprávy a soubory bez internetu. |
 
 ## [Grafika a CAD →](creative.cs.md)
