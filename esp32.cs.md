@@ -15,7 +15,7 @@ Každé zařízení má vlastní kód, popis zprovoznění a rozsah testů. Pře
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/irrem"><img src="assets/irrem.webp" width="460" alt="IRrem · Rozhraní s ukázkovými daty"></a><br><a href="https://github.com/Jirkas-prog/irrem"><b>IRrem</b></a> · <sub>Rozhraní s ukázkovými daty</sub><p>Infračervený ovladač s virtuálními tlačítky, Wi-Fi a MQTT.</p><a href="https://github.com/Jirkas-prog/irrem/blob/main/VALIDATION.md">Rozsah ověření</a>
+<a href="https://github.com/Jirkas-prog/irrem"><img src="assets/irrem.webp" width="460" alt="IRrem · Rozhraní s ukázkovými daty"></a><br><a href="https://github.com/Jirkas-prog/irrem"><b>IRrem</b></a> · <sub>Rozhraní s ukázkovými daty</sub><p>Infračervený ovladač s virtuálními tlačítky, Wi-Fi a MQTT.</p><a href="https://github.com/Jirkas-prog/irrem/blob/main/README.cs.md#sestavení-a-nastavení">Sestavení a nastavení</a> · <a href="https://github.com/Jirkas-prog/irrem/blob/main/VALIDATION.md">Rozsah ověření</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/esp-christmas-lights"><img src="assets/esp-christmas-lights.webp" width="460" alt="ESP Christmas Lights · Rozhraní s ukázkovými daty"></a><br><a href="https://github.com/Jirkas-prog/esp-christmas-lights"><b>ESP Christmas Lights</b></a> · <sub>Rozhraní s ukázkovými daty</sub><p>Ovládání světelného řetězu, efektů, jasu a časového plánu z webu a přes MQTT.</p><a href="https://github.com/Jirkas-prog/esp-christmas-lights/blob/main/VALIDATION.md">Rozsah ověření</a>

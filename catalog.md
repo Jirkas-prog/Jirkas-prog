@@ -61,7 +61,7 @@ Choose a category for previews and installation guides, or open a project direct
 | --- | --- |
 | [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) | Control Zigbee lighting through an ESP32 coordinator, a Wi-Fi/BLE gateway and an Android app. |
 | [ESP Desk Buddy](https://github.com/Jirkas-prog/esp-desk-buddy) | A round AMOLED desk companion with animated eyes, a clock, touch controls and Home Assistant Assist. |
-| [IRrem](https://github.com/Jirkas-prog/irrem) | Control infrared devices from a web remote and connect them to MQTT. |
+| [IRrem](https://github.com/Jirkas-prog/irrem) | Infrared remote with virtual buttons, Wi-Fi and MQTT. |
 | [ESP Christmas Lights](https://github.com/Jirkas-prog/esp-christmas-lights) | Set the brightness, effects and schedule of a two-wire LED string over Wi-Fi or MQTT. |
 | [ESP Termostat](https://github.com/Jirkas-prog/esp-termostat) | Two controllers compare temperatures from separate probes in this experimental thermostat. |
 | [ESP Termostat Solo](https://github.com/Jirkas-prog/esp-termostat-solo) | A stand-alone TTGO T-Display thermostat with two probes, a web dashboard and MQTT. |

@@ -15,7 +15,7 @@ Each device has its own source, setup and validation notes. Check the board revi
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/irrem"><img src="assets/irrem.webp" width="460" alt="IRrem · App with sample data"></a><br><a href="https://github.com/Jirkas-prog/irrem"><b>IRrem</b></a> · <sub>App with sample data</sub><p>Control infrared devices from a web remote and connect them to MQTT.</p><a href="https://github.com/Jirkas-prog/irrem/blob/main/VALIDATION.md">Validation</a>
+<a href="https://github.com/Jirkas-prog/irrem"><img src="assets/irrem.webp" width="460" alt="IRrem · App with sample data"></a><br><a href="https://github.com/Jirkas-prog/irrem"><b>IRrem</b></a> · <sub>App with sample data</sub><p>Infrared remote with virtual buttons, Wi-Fi and MQTT.</p><a href="https://github.com/Jirkas-prog/irrem#build-and-configuration">Build and setup</a> · <a href="https://github.com/Jirkas-prog/irrem/blob/main/VALIDATION.md">Validation</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/esp-christmas-lights"><img src="assets/esp-christmas-lights.webp" width="460" alt="ESP Christmas Lights · App with sample data"></a><br><a href="https://github.com/Jirkas-prog/esp-christmas-lights"><b>ESP Christmas Lights</b></a> · <sub>App with sample data</sub><p>Set the brightness, effects and schedule of a two-wire LED string over Wi-Fi or MQTT.</p><a href="https://github.com/Jirkas-prog/esp-christmas-lights/blob/main/VALIDATION.md">Validation</a>
