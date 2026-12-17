@@ -52,14 +52,14 @@ Choose a category for previews and installation guides, or open a project direct
 | [FreeCAD for Android](https://github.com/Jirkas-prog/freecad-android) | Model parts offline on an Android tablet with the experimental WebAssembly build of FreeCAD. |
 | [Termux Zephyr](https://github.com/Jirkas-prog/termux-zephyr-android) | Set up Termux, Ubuntu and Zephyr without root. The phone and tablet companion supports English and Czech. |
 | [Jirka Store for Android](store.md) | Dock and Workspace on Android 9 and later. One APK for phones and tablets. |
-| [Z-Lamp for Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Control Zigbee lights from your phone through the Z-Lamp gateway. |
+| [Z-Lamp for Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Android 1.7.0, English/Czech, lights and automations over BLE; source distribution. |
 | [Rozcestník](https://github.com/Jirkas-prog/rozcestnik-android) | Find an app by name or icon color. Choose a honeycomb with a color wheel, an A–Z list or a grid. Open any view from a home screen widget. |
 
 ## [ESP32 →](esp32.md)
 
 | Project | What it does |
 | --- | --- |
-| [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) | Control Zigbee lighting through an ESP32 coordinator, a Wi-Fi/BLE gateway and an Android app. |
+| [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) | Zigbee coordinator 2.7.1, Wi-Fi/BLE gateway 2.11.0 and Android client. Web/display in English and Czech. |
 | [ESP Desk Buddy](https://github.com/Jirkas-prog/esp-desk-buddy) | A round AMOLED desk companion with animated eyes, a clock, touch controls and Home Assistant Assist. |
 | [IRrem](https://github.com/Jirkas-prog/irrem) | Infrared remote with virtual buttons, Wi-Fi and MQTT. |
 | [ESP Christmas Lights](https://github.com/Jirkas-prog/esp-christmas-lights) | Set the brightness, effects and schedule of a two-wire LED string over Wi-Fi or MQTT. |

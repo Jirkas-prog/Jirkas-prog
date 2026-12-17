@@ -7,7 +7,7 @@ Každé zařízení má vlastní kód, popis zprovoznění a rozsah testů. Pře
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/z-lamp"><img src="assets/z-lamp.webp" width="460" alt="Z-Lamp · Rozhraní s ukázkovými daty"></a><br><a href="https://github.com/Jirkas-prog/z-lamp"><b>Z-Lamp</b></a> · <sub>Rozhraní s ukázkovými daty</sub><p>Koordinátor Zigbee světel, brána Wi-Fi/BLE a klient pro Android.</p><a href="https://github.com/Jirkas-prog/z-lamp/tree/main/android">Klient pro Android</a> · <a href="https://github.com/Jirkas-prog/z-lamp/blob/main/VALIDATION.md">Rozsah ověření</a>
+<a href="https://github.com/Jirkas-prog/z-lamp"><img src="assets/z-lamp-gateway-2.11.0.webp" width="460" alt="Z-Lamp · Webové rozhraní · ukázková data"></a><br><a href="https://github.com/Jirkas-prog/z-lamp"><b>Z-Lamp</b></a> · <sub>Webové rozhraní · ukázková data</sub><p>Koordinátor Zigbee 2.7.1 a brána Wi-Fi/BLE 2.11.0. Web i displej ukládají vlastní volbu češtiny/angličtiny; Android je samostatný klient.</p><a href="https://github.com/Jirkas-prog/z-lamp/tree/main/android">Klient pro Android</a> · <a href="https://github.com/Jirkas-prog/z-lamp/blob/main/VALIDATION.md">Rozsah ověření</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/esp-desk-buddy"><img src="assets/esp-desk-buddy.webp" width="460" alt="ESP Desk Buddy · Ilustrační náhled"></a><br><a href="https://github.com/Jirkas-prog/esp-desk-buddy"><b>ESP Desk Buddy</b></a> · <sub>Ilustrační náhled</sub><p>Kulatý dotykový displej s animovanýma očima, hodinami, BLE a hlasovým ovládáním přes Assist.</p><a href="https://github.com/Jirkas-prog/esp-desk-buddy/blob/main/VALIDATION.md">Rozsah ověření</a>

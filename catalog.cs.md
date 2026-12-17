@@ -52,14 +52,14 @@ Vyber sekci s náhledy a instalací nebo přejdi přímo na projekt.
 | [FreeCAD pro Android](https://github.com/Jirkas-prog/freecad-android) | Offline CAD pro tablet. Prostředí FreeCADu běží přes WebAssembly. |
 | [Termux Zephyr](https://github.com/Jirkas-prog/termux-zephyr-android) | Průvodce připraví Termux, Ubuntu a Zephyr bez rootu. Na telefonu i tabletu si vybereš češtinu nebo angličtinu. |
 | [Jirka Store pro Android](store.cs.md) | Dok a Pracovní stůl pro telefon i tablet s Androidem 9 a novějším. Jedno APK pro obě zařízení. |
-| [Z-Lamp pro Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Mobilní ovládání Zigbee světel přes bránu Z-Lamp. |
+| [Z-Lamp pro Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Android 1.7.0, čeština/angličtina, světla a automatizace přes BLE; zdrojová distribuce. |
 | [Rozcestník](https://github.com/Jirkas-prog/rozcestnik-android) | Najdi aplikaci podle názvu nebo barvy ikony. Vyber si plástve s barevným kruhem, abecední seznam nebo dlaždice. Widgetem otevřeš vybraný pohled. |
 
 ## [ESP32 →](esp32.cs.md)
 
 | Projekt | K čemu slouží |
 | --- | --- |
-| [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) | Koordinátor Zigbee světel, brána Wi-Fi/BLE a klient pro Android. |
+| [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) | Koordinátor Zigbee 2.7.1, brána Wi-Fi/BLE 2.11.0 a klient pro Android. Web/displej česky a anglicky. |
 | [ESP Desk Buddy](https://github.com/Jirkas-prog/esp-desk-buddy) | Kulatý dotykový displej s animovanýma očima, hodinami, BLE a hlasovým ovládáním přes Assist. |
 | [IRrem](https://github.com/Jirkas-prog/irrem/blob/main/README.cs.md) | Infračervený ovladač s virtuálními tlačítky, Wi-Fi a MQTT. |
 | [ESP Christmas Lights](https://github.com/Jirkas-prog/esp-christmas-lights) | Ovládání světelného řetězu, efektů, jasu a časového plánu z webu a přes MQTT. |
