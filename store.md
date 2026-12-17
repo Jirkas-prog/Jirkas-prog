@@ -6,15 +6,15 @@ Choose your device. Windows and Android downloads start right away. For Linux an
 
 <p align="center">
 <a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore.exe"><img src="assets/store-windows-button.webp" width="145" alt="Download the EXE for Windows 10 and 11 x64"></a>
-<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.4/JirkaStore-Android-1.0.4.apk"><img src="assets/store-android-button.webp" width="145" alt="Download the APK for an Android 9+ phone"></a>
-<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.4/JirkaStore-Android-1.0.4.apk"><img src="assets/store-tablet-button.webp" width="145" alt="Download the APK for an Android 9+ tablet"></a>
+<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.5/JirkaStore-Android-1.0.5.apk"><img src="assets/store-android-button.webp" width="145" alt="Download the APK for an Android 9+ phone"></a>
+<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.5/JirkaStore-Android-1.0.5.apk"><img src="assets/store-tablet-button.webp" width="145" alt="Download the APK for an Android 9+ tablet"></a>
 <a href="#linux"><img src="assets/store-linux-button.webp" width="145" alt="Linux · Choose a processor"></a>
 <a href="#mac"><img src="assets/store-mac-button.webp" width="145" alt="Mac · Choose a processor"></a>
 </p>
 
 **Windows 10 and 11** · Download [JirkaStore.exe](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore.exe) or the [ZIP with instructions](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore-Windows-2.3.0.zip). Close any older version and run the new file. Requires an x64 system.
 
-**Android 9 or later** · Phones and tablets use [the same APK 1.0.4](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.4/JirkaStore-Android-1.0.4.apk). Open the file and confirm installation in Android. The mobile store only lists Android apps.
+**Android 9 or later** · Phones and tablets use [the same APK 1.0.5](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.5/JirkaStore-Android-1.0.5.apk). Open the file and confirm installation in Android. The mobile store only lists Android apps.
 
 ## Keeping the Store up to date
 
@@ -56,4 +56,4 @@ Look for the white shopping bag on a purple icon on your phone or tablet.
 
 ### Checksums and links
 
-[Desktop SHA-256 checksums](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/SHA256SUMS.txt) · [Android APK checksum](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.4/SHA256SUMS.txt) · [Catalog JSON](https://github.com/Jirkas-prog/jirka-store/blob/main/catalog/desktop.json) · [Source code](https://github.com/Jirkas-prog/jirka-store) · [All releases](https://github.com/Jirkas-prog/jirka-store/releases)
+[Desktop SHA-256 checksums](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/SHA256SUMS.txt) · [Android APK checksum](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.5/SHA256SUMS.txt) · [Catalog JSON](https://github.com/Jirkas-prog/jirka-store/blob/main/catalog/desktop.json) · [Source code](https://github.com/Jirkas-prog/jirka-store) · [All releases](https://github.com/Jirkas-prog/jirka-store/releases)
