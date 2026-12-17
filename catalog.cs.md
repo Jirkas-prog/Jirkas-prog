@@ -37,9 +37,9 @@ Vyber sekci s náhledy a instalací nebo přejdi přímo na projekt.
 | [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) | Stahování médií s frontou a vlastní knihovnou. Pro Linux je k dispozici návod k sestavení. |
 | [CoolTakt](https://github.com/Jirkas-prog/workflow-teploty) | Sleduje teplotu procesoru a baterie a umožňuje nastavit podle nich výkon notebooku. |
 | [Jirka Store](store.cs.md) | Katalog pro Windows, Linux a macOS. Dok i Pracovní stůl jsou v češtině i angličtině. |
-| [Immich Expander · Windows](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/windows) | Klient pro Windows 10/11 x64. Pro převod videa využije podporovanou grafickou kartu nebo procesor. |
-| [Immich Expander · Linux](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/linux) | Terminálový klient pro Linux x86-64 a ARM64 s podporou NVENC, VA-API a softwarového x264. |
-| [Immich Expander · macOS](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/macos) | Terminálový klient pro Intel i Apple Silicon. Videa převádí na procesoru pomocí libx264. |
+| [Immich Expander · Windows](https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md#windows) | Klient pro Windows 10/11 x64. Pro převod videa využije podporovanou grafickou kartu nebo procesor. |
+| [Immich Expander · Linux](https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md#linux) | Terminálový klient pro Linux x86-64 a ARM64 s podporou NVENC, VA-API a softwarového x264. |
+| [Immich Expander · macOS](https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md#macos) | Terminálový klient pro Intel i Apple Silicon. Videa převádí na procesoru pomocí libx264. |
 | [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) | Rozšíření rozhraní FreeCADu o pás nástrojů, časovou osu a strom modelu. |
 | [WorkFlow Media · Setup Builder](https://github.com/Jirkas-prog/workflow-media/blob/main/src/bin/workflow-setup.rs) | Průvodce pro vytvoření instalačního souboru WorkFlow Media pro Windows. |
 | [WorkFlow Media · Aktualizátor](https://github.com/Jirkas-prog/workflow-media/blob/main/src/bin/workflow-update.rs) | Malý pomocný program pro aktualizaci stávající instalace WorkFlow Media. |

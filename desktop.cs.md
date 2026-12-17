@@ -2,7 +2,7 @@
 
 # Počítače
 
-[Stažení a párování klientů Immich Expander](https://github.com/Jirkas-prog/immich-expander-clients) · [WorkFlow Media na Linuxu](https://github.com/Jirkas-prog/workflow-media/blob/main/BUILD-LINUX.md)
+[Stažení a párování klientů Immich Expander](https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md) · [WorkFlow Media na Linuxu](https://github.com/Jirkas-prog/workflow-media/blob/main/BUILD-LINUX.md)
 
 ## Aplikace
 
@@ -27,20 +27,20 @@
 
 ## Immich Expander
 
-[Server pro Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/video_tunnel) · [Stažení a kontrolní součty](https://github.com/Jirkas-prog/immich-expander-clients)
+[Server pro Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/video_tunnel) · [Stažení a kontrolní součty](https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md)
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/windows"><img src="assets/video_tunnel_windows.webp" width="460" alt="Immich Expander · Windows · Ilustrační náhled"></a><br><a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/windows"><b>Immich Expander · Windows</b></a> · <sub>Ilustrační náhled</sub><p>Klient pro Windows 10/11 x64. Pro převod videa využije podporovanou grafickou kartu nebo procesor.</p><a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/windows">Návod</a> · <a href="https://github.com/Jirkas-prog/immich-expander-clients/releases/download/immich-expander-desktop-v0.10.0/Immich-Expander-0.10.0-Windows-x64-Setup.exe">0.10.0 · EXE</a>
+<a href="https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md#windows"><img src="https://raw.githubusercontent.com/Jirkas-prog/immich-expander-clients/main/store/immich-windows/preview.jpg" width="460" alt="Immich Expander · Windows · Ukázková data"></a><br><a href="https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md#windows"><b>Immich Expander · Windows</b></a> · <sub>Ukázková data</sub><p>Klient pro Windows 10/11 x64. Pro převod videa využije podporovanou grafickou kartu nebo procesor.</p><a href="https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md#windows">Návod</a> · <a href="https://github.com/Jirkas-prog/immich-expander-clients/releases/download/immich-expander-desktop-v0.10.1/Immich-Expander-0.10.1-Windows-x64-Setup.exe">0.10.1 · EXE</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/linux"><img src="assets/video_tunnel_linux.webp" width="460" alt="Immich Expander · Linux · Ilustrační náhled"></a><br><a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/linux"><b>Immich Expander · Linux</b></a> · <sub>Ilustrační náhled</sub><p>Terminálový klient pro Linux x86-64 a ARM64 s podporou NVENC, VA-API a softwarového x264.</p><a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/linux">Návod</a> · <a href="https://github.com/Jirkas-prog/immich-expander-clients/releases/download/immich-expander-desktop-v0.10.0/Immich-Expander-0.10.0-Linux.zip">0.10.0 · ZIP</a>
+<a href="https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md#linux"><img src="https://raw.githubusercontent.com/Jirkas-prog/immich-expander-clients/main/store/immich-linux/preview.jpg" width="460" alt="Immich Expander · Linux · Ukázková data"></a><br><a href="https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md#linux"><b>Immich Expander · Linux</b></a> · <sub>Ukázková data</sub><p>Terminálový klient pro Linux x86-64 a ARM64 s podporou NVENC, VA-API a softwarového x264.</p><a href="https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md#linux">Návod</a> · <a href="https://github.com/Jirkas-prog/immich-expander-clients/releases/download/immich-expander-desktop-v0.10.1/Immich-Expander-0.10.1-Linux.zip">0.10.1 · ZIP</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/macos"><img src="assets/video_tunnel_macos.webp" width="460" alt="Immich Expander · macOS · Ilustrační náhled"></a><br><a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/macos"><b>Immich Expander · macOS</b></a> · <sub>Ilustrační náhled</sub><p>Terminálový klient pro Intel i Apple Silicon. Videa převádí na procesoru pomocí libx264.</p><a href="https://github.com/Jirkas-prog/immich-expander-clients/tree/main/macos">Návod</a> · <a href="https://github.com/Jirkas-prog/immich-expander-clients/releases/download/immich-expander-desktop-v0.10.0/Immich-Expander-0.10.0-macOS.zip">0.10.0 · ZIP</a>
+<a href="https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md#macos"><img src="https://raw.githubusercontent.com/Jirkas-prog/immich-expander-clients/main/store/immich-macos/preview.jpg" width="460" alt="Immich Expander · macOS · Ukázková data"></a><br><a href="https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md#macos"><b>Immich Expander · macOS</b></a> · <sub>Ukázková data</sub><p>Terminálový klient pro Intel i Apple Silicon. Videa převádí na procesoru pomocí libx264.</p><a href="https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md#macos">Návod</a> · <a href="https://github.com/Jirkas-prog/immich-expander-clients/releases/download/immich-expander-desktop-v0.10.1/Immich-Expander-0.10.1-macOS.zip">0.10.1 · ZIP</a>
 </td>
 </tr>
 </table>
