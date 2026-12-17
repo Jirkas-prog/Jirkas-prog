@@ -6,15 +6,15 @@ Vyber svoje zařízení. Pro Windows a Android začne stahování rovnou. U Linu
 
 <p align="center">
 <a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore.exe"><img src="assets/store-windows-button.webp" width="145" alt="Stáhnout EXE pro Windows 10 a 11 x64"></a>
-<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.3/JirkaStore-Android-1.0.3.apk"><img src="assets/store-android-button.webp" width="145" alt="Stáhnout APK pro telefon s Androidem 9+"></a>
-<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.3/JirkaStore-Android-1.0.3.apk"><img src="assets/store-tablet-button.webp" width="145" alt="Stáhnout APK pro tablet s Androidem 9+"></a>
+<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.4/JirkaStore-Android-1.0.4.apk"><img src="assets/store-android-button.webp" width="145" alt="Stáhnout APK pro telefon s Androidem 9+"></a>
+<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.4/JirkaStore-Android-1.0.4.apk"><img src="assets/store-tablet-button.webp" width="145" alt="Stáhnout APK pro tablet s Androidem 9+"></a>
 <a href="#linux"><img src="assets/store-linux-button.webp" width="145" alt="Linux · Vybrat procesor"></a>
 <a href="#mac"><img src="assets/store-mac-button.webp" width="145" alt="Mac · Vybrat procesor"></a>
 </p>
 
 **Windows 10 a 11** · Stáhni [JirkaStore.exe](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore.exe) nebo [ZIP s návodem](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore-Windows-2.3.0.zip). Zavři starší verzi a spusť nový soubor. Potřebuješ 64bitový systém x64.
 
-**Android 9 a novější** · Telefon i tablet používají [stejné APK 1.0.3](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.3/JirkaStore-Android-1.0.3.apk). Otevři stažený soubor a potvrď instalaci v Androidu. Mobilní obchod zobrazuje jen aplikace pro Android.
+**Android 9 a novější** · Telefon i tablet používají [stejné APK 1.0.4](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.4/JirkaStore-Android-1.0.4.apk). Otevři stažený soubor a potvrď instalaci v Androidu. Mobilní obchod zobrazuje jen aplikace pro Android.
 
 ## Aktualizace obchodu
 
@@ -56,4 +56,4 @@ V telefonu nebo tabletu hledej fialovou ikonu s bílou nákupní taškou.
 
 ### Kontrolní součty a odkazy
 
-[Kontrolní součty SHA-256 pro počítače](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/SHA256SUMS.txt) · [Kontrolní součet APK](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.3/SHA256SUMS.txt) · [Katalog JSON](https://github.com/Jirkas-prog/jirka-store/blob/main/catalog/desktop.json) · [Zdrojový kód](https://github.com/Jirkas-prog/jirka-store) · [Všechna vydání](https://github.com/Jirkas-prog/jirka-store/releases)
+[Kontrolní součty SHA-256 pro počítače](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/SHA256SUMS.txt) · [Kontrolní součet APK](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.4/SHA256SUMS.txt) · [Katalog JSON](https://github.com/Jirkas-prog/jirka-store/blob/main/catalog/desktop.json) · [Zdrojový kód](https://github.com/Jirkas-prog/jirka-store) · [Všechna vydání](https://github.com/Jirkas-prog/jirka-store/releases)
