@@ -50,7 +50,7 @@ Vyber sekci s náhledy a instalací nebo přejdi přímo na projekt.
 | --- | --- |
 | [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) | Instalátor a spouštěč dvanácti experimentálních editorů pro tablet. |
 | [FreeCAD pro Android](https://github.com/Jirkas-prog/freecad-android) | Offline CAD pro tablet. Prostředí FreeCADu běží přes WebAssembly. |
-| [Termux Zephyr](https://github.com/Jirkas-prog/termux-zephyr-android) | Průvodce připraví Termux, Ubuntu a vývoj pro Zephyr bez rootu. |
+| [Termux Zephyr](https://github.com/Jirkas-prog/termux-zephyr-android) | Průvodce připraví Termux, Ubuntu a Zephyr bez rootu. Na telefonu i tabletu si vybereš češtinu nebo angličtinu. |
 | [Jirka Store pro Android](store.cs.md) | Dok a Pracovní stůl pro telefon i tablet s Androidem 9 a novějším. Jedno APK pro obě zařízení. |
 | [Z-Lamp pro Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Mobilní ovládání Zigbee světel přes bránu Z-Lamp. |
 | [Rozcestník](https://github.com/Jirkas-prog/rozcestnik-android) | Najdi aplikaci podle názvu nebo barvy ikony. Vyber si plástve s barevným kruhem, abecední seznam nebo dlaždice. Widgetem otevřeš vybraný pohled. |
