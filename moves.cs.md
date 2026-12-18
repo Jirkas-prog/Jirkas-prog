@@ -4,6 +4,26 @@
 
 Old release links still work. The Home Assistant repository keeps its original address.
 
+## Renamed repositories
+
+These five projects moved on 18 December 2026. Existing links redirect to the new repositories. Installed apps keep their IDs, settings and update channels.
+
+| Former repository | Current project |
+| --- | --- |
+| `esp-termostat` | [ESP Thermostat](https://github.com/Jirkas-prog/esp-thermostat) |
+| `esp-termostat-solo` | [ESP Thermostat Solo](https://github.com/Jirkas-prog/esp-thermostat-solo) |
+| `formula-telemetrie` | [Formula Student telemetry](https://github.com/Jirkas-prog/formula-telemetry) |
+| `rozcestnik-android` | [App Launcher for Android](https://github.com/Jirkas-prog/app-launcher-android) |
+| `workflow-teploty` | [CoolTakt](https://github.com/Jirkas-prog/workflow-thermal-control) |
+
+If you maintain a local clone, run `git remote -v` in the project directory. To update an HTTPS remote named `origin`, copy the new project URL above and use it in the following command. This example updates the App Launcher clone.
+
+```sh
+git remote set-url origin https://github.com/Jirkas-prog/app-launcher-android.git
+```
+
+## Projects that moved between repositories
+
 | Original location | Current project |
 | --- | --- |
 | [video_tunnel_windows](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/video_tunnel_windows) | [immich-expander-clients/windows](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/windows) |
