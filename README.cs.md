@@ -8,7 +8,7 @@ Od domácí automatizace po telemetrii studentské formule. Vyber si, co tě zaj
 
 <table>
 <tr>
-<td width="290" align="center" valign="top"><a name="home-assistant"></a><a href="home-assistant.cs.md"><img src="assets/ha.svg" width="40" height="40" alt=""><br><b>Home Assistant</b></a><br><sub>14 doplňků + archiv</sub></td>
+<td width="290" align="center" valign="top"><a name="home-assistant"></a><a href="home-assistant.cs.md"><img src="assets/ha.svg" width="40" height="40" alt=""><br><b>Home Assistant</b></a><br><sub>15 doplňků + archiv</sub></td>
 <td width="290" align="center" valign="top"><a name="desktop-and-windows"></a><a href="desktop.cs.md"><img src="assets/pc.svg" width="40" height="40" alt=""><br><b>Počítače</b></a><br><sub>Windows, Linux, macOS</sub></td>
 <td width="290" align="center" valign="top"><a name="android"></a><a href="android.cs.md"><img src="assets/android.svg" width="40" height="40" alt=""><br><b>Android</b></a><br><sub>Telefony a tablety</sub></td>
 </tr>

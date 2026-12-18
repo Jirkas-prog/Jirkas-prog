@@ -75,6 +75,9 @@ Add the repository once, then open the illustrated store to select an app. If yo
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ntfs_auto_repair"><img src="assets/ntfs_auto_repair.webp" width="460" alt="Automatická oprava NTFS · App with sample data"></a><br><a href="https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ntfs_auto_repair"><b>Automatická oprava NTFS</b></a> · <sub>App with sample data</sub><p>Check selected NTFS drives at startup or on demand.</p><a href="https://my.home-assistant.io/redirect/supervisor_app/?app=2d715885_ntfs_auto_repair&amp;repository_url=https%3A%2F%2Fgithub.com%2FJirkas-prog%2Fhome-assistant-addons"><img width="154" alt="Open Automatická oprava NTFS" src="https://my.home-assistant.io/badges/supervisor_app.svg"></a> &nbsp; <a href="https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ntfs_auto_repair">Details</a>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ha_restic"><img src="assets/restic-backup.webp" width="460" alt="Restic Backup · Drive backups in Home Assistant"></a><br><a href="https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ha_restic"><b>Restic Backup</b></a> · <sub>v0.3.0 beta · App with sample data</sub><p>Schedule full Home Assistant backups. Use Restic to back up files from any number of mounted drives and restore earlier versions. The app keeps up to 7 daily and 4 weekly snapshots as space allows.</p><a href="https://my.home-assistant.io/redirect/supervisor_app/?app=2d715885_ha_restic&amp;repository_url=https%3A%2F%2Fgithub.com%2FJirkas-prog%2Fhome-assistant-addons"><img width="154" alt="Open Restic Backup" src="https://my.home-assistant.io/badges/supervisor_app.svg"></a> &nbsp; <a href="https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ha_restic">Details</a>
+</td>
 </tr>
 </table>
 

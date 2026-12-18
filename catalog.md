@@ -26,6 +26,7 @@ Choose a category for previews and installation guides, or open a project direct
 | [MyBrowser](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/mybrowser) | Keep local dashboards, hosted pages and offline copies in the Home Assistant sidebar. |
 | [App Memory Manager](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/resource_limits) | Set and review memory and swap limits for individual apps. |
 | [Automatická oprava NTFS](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ntfs_auto_repair) | Check selected NTFS drives at startup or on demand. |
+| [Restic Backup](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ha_restic) | Back up Home Assistant in full and restore earlier file versions from mounted drives with Restic. |
 | [AI přehled](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ai_prehled) | Check remaining AI quotas and token history across OmniRoute accounts. |
 | [Zephyr Lab](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/zephyr_lab) | Build Zephyr projects on a Raspberry Pi and run them in QEMU from a browser. |
 | [WorkFlow FastShare](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/workflow_fastshare) · legacy | Original download queue with email intake and MQTT. Use FastShare Play for new installations. |

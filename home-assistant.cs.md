@@ -75,6 +75,9 @@ Přidej repozitář jen jednou a v obrázkovém katalogu otevři vybraný dopln�
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ntfs_auto_repair"><img src="assets/ntfs_auto_repair.webp" width="460" alt="Automatická oprava NTFS · Rozhraní s ukázkovými daty"></a><br><a href="https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ntfs_auto_repair"><b>Automatická oprava NTFS</b></a> · <sub>Rozhraní s ukázkovými daty</sub><p>Kontrola a oprava vybraných USB disků s NTFS při spuštění nebo na vyžádání.</p><a href="https://my.home-assistant.io/redirect/supervisor_app/?app=2d715885_ntfs_auto_repair&amp;repository_url=https%3A%2F%2Fgithub.com%2FJirkas-prog%2Fhome-assistant-addons"><img width="154" alt="Otevřít Automatická oprava NTFS" src="https://my.home-assistant.io/badges/supervisor_app.svg"></a> &nbsp; <a href="https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ntfs_auto_repair">Detail</a>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ha_restic"><img src="assets/restic-backup.webp" width="460" alt="Restic Backup · Zálohování disků v Home Assistantu"></a><br><a href="https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ha_restic"><b>Restic Backup</b></a> · <sub>v0.3.0 beta · Rozhraní s ukázkovými daty</sub><p>Naplánuj úplné zálohy Home Assistantu. Restic zálohuje soubory z libovolného počtu připojených disků a umožní obnovit starší verze. Podle volného místa uchová až 7 denních a 4 týdenní snímky.</p><a href="https://my.home-assistant.io/redirect/supervisor_app/?app=2d715885_ha_restic&amp;repository_url=https%3A%2F%2Fgithub.com%2FJirkas-prog%2Fhome-assistant-addons"><img width="154" alt="Otevřít Restic Backup" src="https://my.home-assistant.io/badges/supervisor_app.svg"></a> &nbsp; <a href="https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ha_restic">Detail</a>
+</td>
 </tr>
 </table>
 

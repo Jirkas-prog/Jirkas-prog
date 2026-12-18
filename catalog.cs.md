@@ -26,6 +26,7 @@ Vyber sekci s náhledy a instalací nebo přejdi přímo na projekt.
 | [MyBrowser](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/mybrowser) | Připnuté stránky zařízení, vlastní weby a offline kopie v panelu Home Assistantu. |
 | [App Memory Manager](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/resource_limits) | Nastavení a kontrola limitů RAM a swapu pro jednotlivé aplikace Home Assistantu. |
 | [Automatická oprava NTFS](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ntfs_auto_repair) | Kontrola a oprava vybraných USB disků s NTFS při spuštění nebo na vyžádání. |
+| [Restic Backup](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ha_restic) | Úplné zálohy Home Assistantu a obnova starších verzí souborů z připojených disků pomocí Resticu. |
 | [AI přehled](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ai_prehled) | Zbývající kvóty AI modelů, účty OmniRoute a historie spotřeby tokenů. |
 | [Zephyr Lab](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/zephyr_lab) | Editor pro Zephyr OS v prohlížeči, sestavení na Raspberry Pi a spuštění v QEMU. |
 | [WorkFlow FastShare](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/workflow_fastshare) · starší verze | Fronta stahování z FastShare s příjmem odkazů e-mailem, webovým přehrávačem a MQTT. |
