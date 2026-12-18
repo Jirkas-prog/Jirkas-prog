@@ -1,4 +1,4 @@
-[Profile](README.md) · [All projects](catalog.md) · [Česky](creative.cs.md)
+[Profile](README.md) · [All projects](catalog.md)
 
 # Design & CAD
 

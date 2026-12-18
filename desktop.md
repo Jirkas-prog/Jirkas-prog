@@ -1,4 +1,4 @@
-[Profile](README.md) · [All projects](catalog.md) · [Česky](desktop.cs.md)
+[Profile](README.md) · [All projects](catalog.md)
 
 # Desktop
 
@@ -12,7 +12,7 @@
 <a href="https://github.com/Jirkas-prog/workflow-media"><img src="assets/workflow-media.webp" width="460" alt="WorkFlow Media · Illustration"></a><br><a href="https://github.com/Jirkas-prog/workflow-media"><b>WorkFlow Media</b></a> · <sub>Illustration</sub><p>Queue downloads and organize a local media library. Windows has a portable EXE. Linux builds from source.</p><a href="https://github.com/Jirkas-prog/workflow-media/releases/latest/download/WorkFlow-Media-Windows-x64.exe">Windows EXE</a> · <a href="https://github.com/Jirkas-prog/workflow-media/blob/main/BUILD-LINUX.md">Build on Linux</a> · <a href="https://github.com/Jirkas-prog/workflow-media/releases/latest">Releases</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/workflow-teploty"><img src="assets/workflow-teploty.webp" width="460" alt="CoolTakt · Illustration"></a><br><a href="https://github.com/Jirkas-prog/workflow-teploty"><b>CoolTakt</b></a> · <sub>Illustration</sub><p>Adjust laptop performance as CPU and battery temperatures change. Windows preview.</p><a href="https://github.com/Jirkas-prog/workflow-teploty/releases/latest">Latest release</a>
+<a href="https://github.com/Jirkas-prog/workflow-thermal-control"><img src="assets/workflow-teploty.webp" width="460" alt="CoolTakt · Illustration"></a><br><a href="https://github.com/Jirkas-prog/workflow-thermal-control"><b>CoolTakt</b></a> · <sub>Illustration</sub><p>Adjust laptop performance as CPU and battery temperatures change. Windows preview.</p><a href="https://github.com/Jirkas-prog/workflow-thermal-control/releases/latest">Latest release</a>
 </td>
 </tr>
 <tr>

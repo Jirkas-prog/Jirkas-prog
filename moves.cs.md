@@ -1,10 +1,10 @@
-[Profil](README.cs.md) · [Všechny projekty](catalog.cs.md) · [English](moves.md)
+[Profile](README.md) · [All projects](catalog.md)
 
-# Mapa přesunů
+# Project locations
 
-Původní odkazy na stažení zůstávají funkční. Instalační adresa repozitáře Home Assistantu se nemění.
+Old release links still work. The Home Assistant repository keeps its original address.
 
-| Původní umístění | Aktuální projekt |
+| Original location | Current project |
 | --- | --- |
 | [video_tunnel_windows](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/video_tunnel_windows) | [immich-expander-clients/windows](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/windows) |
 | [video_tunnel_linux](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/video_tunnel_linux) | [immich-expander-clients/linux](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/linux) |
@@ -15,14 +15,14 @@ Původní odkazy na stažení zůstávají funkční. Instalační adresa repozi
 
 ## O-Leaf
 
-Příloha bakalářské práce zůstala zachovaná. Místní instalace O-Leaf má vlastní úložiště. Před přechodem exportuj projekty a zálohuj sdílené dokumenty. [Postup přechodu](https://github.com/Jirkas-prog/home-assistant-addons/blob/main/docs/catalog/oleaf-cs.md)
+The thesis archive stays intact. A local O-Leaf installation uses separate storage. Export your projects and back up shared documents before switching. [Migration guide](https://github.com/Jirkas-prog/home-assistant-addons/blob/main/oleaf/DOCS.md#existing-installations)
 
 ## FastShare Play
 
-Pro novou instalaci stačí FastShare Play. Původní WorkFlow FastShare lze ponechat, dokud v Play nezkontroluješ frontu a nastavení. [Postup přechodu](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/fastshare_play#downloads-and-migration)
+For new installations choose FastShare Play. Existing WorkFlow FastShare users can keep the original app until their queue and settings have been verified in Play. [Migration guide](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/fastshare_play#downloads-and-migration)
 
 ## Immich Expander
 
-[Klienti pro Windows, Linux a macOS](https://github.com/Jirkas-prog/immich-expander-clients) · [Původní balíčky 0.9.3 a kontrolní součty](https://github.com/Jirkas-prog/home-assistant-addons/releases/tag/immich-expander-desktop-v0.9.3)
+[Clients for Windows, Linux and macOS](https://github.com/Jirkas-prog/immich-expander-clients) · [Original 0.9.3 downloads and checksums](https://github.com/Jirkas-prog/home-assistant-addons/releases/tag/immich-expander-desktop-v0.9.3)
 
-[Home Assistant](home-assistant.cs.md) · [Počítače](desktop.cs.md) · [Android](android.cs.md) · [ESP32](esp32.cs.md) · [Grafika a CAD](creative.cs.md) · [Telemetrie](telemetry.cs.md)
+[Home Assistant](home-assistant.md) · [Desktop](desktop.md) · [Android](android.md) · [ESP32](esp32.md) · [Design & CAD](creative.md) · [Telemetry](telemetry.md)

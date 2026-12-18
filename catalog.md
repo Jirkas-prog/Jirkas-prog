@@ -1,4 +1,4 @@
-[Profile](README.md) · [Česky](catalog.cs.md)
+[Profile](README.md)
 
 # Project catalog
 
@@ -22,12 +22,12 @@ Choose a category for previews and installation guides, or open a project direct
 | [Immich Expander](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/video_tunnel) | Manage Immich video encoding jobs and pair computers to process them. |
 | [Czech This View Publisher](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/reality_twins) | Schedule Instagram posts from a photo queue and a Home Assistant calendar. |
 | [WorkFlow Timers](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/workflow_timers) | Schedule devices by day, date, sunrise or sunset. |
-| [Naučit domácnost](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/uceni_domacnosti) | Teach Assist custom lighting commands for each room. |
+| [Teach Your Home](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/uceni_domacnosti) | Teach Assist custom lighting commands for each room. |
 | [MyBrowser](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/mybrowser) | Keep local dashboards, hosted pages and offline copies in the Home Assistant sidebar. |
 | [App Memory Manager](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/resource_limits) | Set and review memory and swap limits for individual apps. |
-| [Automatická oprava NTFS](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ntfs_auto_repair) | Check selected NTFS drives at startup or on demand. |
+| [Automatic NTFS Repair](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ntfs_auto_repair) | Check selected NTFS drives at startup or on demand. |
 | [Restic Backup](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ha_restic) | Back up Home Assistant in full and restore earlier file versions from mounted drives with Restic. |
-| [AI přehled](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ai_prehled) | Check remaining AI quotas and token history across OmniRoute accounts. |
+| [AI Overview](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ai_prehled) | Check remaining AI quotas and token history across OmniRoute accounts. |
 | [Zephyr Lab](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/zephyr_lab) | Build Zephyr projects on a Raspberry Pi and run them in QEMU from a browser. |
 | [WorkFlow FastShare](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/workflow_fastshare) · legacy | Original download queue with email intake and MQTT. Use FastShare Play for new installations. |
 
@@ -36,7 +36,7 @@ Choose a category for previews and installation guides, or open a project direct
 | Project | What it does |
 | --- | --- |
 | [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) | Queue downloads and organize a local media library. Windows has a portable EXE. Linux builds from source. |
-| [CoolTakt](https://github.com/Jirkas-prog/workflow-teploty) | Adjust laptop performance as CPU and battery temperatures change. Windows preview. |
+| [CoolTakt](https://github.com/Jirkas-prog/workflow-thermal-control) | Adjust laptop performance as CPU and battery temperatures change. Windows preview. |
 | [Jirka Store](store.md) | Browse apps on Windows, Linux and macOS. Dock and Workspace are available in English and Czech. |
 | [Immich Expander · Windows](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/windows) | Encode Immich videos on Windows 10 or 11 x64 using the GPU or CPU. |
 | [Immich Expander · Linux](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/linux) | Terminal encoder for x86-64 or ARM64 with NVENC, VA-API and software x264. |
@@ -54,7 +54,7 @@ Choose a category for previews and installation guides, or open a project direct
 | [Termux Zephyr](https://github.com/Jirkas-prog/termux-zephyr-android) | Set up Termux, Ubuntu and Zephyr without root. The phone and tablet companion supports English and Czech. |
 | [Jirka Store for Android](store.md) | Dock and Workspace on Android 7.0 and later. One APK for phones and tablets. |
 | [Z-Lamp for Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Android 1.7.0, English/Czech, lights and automations over BLE; source distribution. |
-| [Rozcestník](https://github.com/Jirkas-prog/rozcestnik-android) | Find an app by name or icon color. Choose a honeycomb with a color wheel, an A–Z list or a grid. Open any view from a home screen widget. |
+| [App Launcher](https://github.com/Jirkas-prog/app-launcher-android) | Find an app by name or icon color. Choose a honeycomb with a color wheel, an A–Z list or a grid. Open any view from a home screen widget. |
 
 ## [ESP32 →](esp32.md)
 
@@ -64,8 +64,8 @@ Choose a category for previews and installation guides, or open a project direct
 | [ESP Desk Buddy](https://github.com/Jirkas-prog/esp-desk-buddy) | A round AMOLED desk companion with animated eyes, a clock, touch controls and Home Assistant Assist. |
 | [IRrem](https://github.com/Jirkas-prog/irrem) | Infrared remote with virtual buttons, Wi-Fi and MQTT. |
 | [ESP Christmas Lights](https://github.com/Jirkas-prog/esp-christmas-lights) | Set the brightness, effects and schedule of a two-wire LED string over Wi-Fi or MQTT. |
-| [ESP Termostat](https://github.com/Jirkas-prog/esp-termostat) | Experimental pair of controllers with independent probes and a local Czech/English display. Source firmware; manual build required. |
-| [ESP Termostat Solo](https://github.com/Jirkas-prog/esp-termostat-solo) | One TTGO T-Display, two probes, web and MQTT; independent Czech/English choices for web and LCD. Source firmware; manual build required. |
+| [ESP Thermostat](https://github.com/Jirkas-prog/esp-thermostat) | Experimental pair of controllers with independent probes and a local Czech/English display. Source firmware; manual build required. |
+| [ESP Thermostat Solo](https://github.com/Jirkas-prog/esp-thermostat-solo) | One TTGO T-Display, two probes, web and MQTT; independent Czech/English choices for web and LCD. Source firmware; manual build required. |
 | [ESP LoRa Chat](https://github.com/Jirkas-prog/esp-lora-chat) | Send files and messages between two LoRa nodes without an internet connection. |
 
 ## [Design & CAD →](creative.md)
@@ -89,5 +89,5 @@ Choose a category for previews and installation guides, or open a project direct
 
 | Project | What it does |
 | --- | --- |
-| [Formula Manager](https://github.com/Jirkas-prog/formula-telemetrie) | Review a Formula Student run, inspect GNSS measurements and reproduce the thesis results. |
-| [ESP32 IMU](https://github.com/Jirkas-prog/formula-telemetrie/tree/main/ESP32_IMU) | Record inertial measurements and compare sensor readings with plotted motion. |
+| [Formula Manager](https://github.com/Jirkas-prog/formula-telemetry) | Review a Formula Student run, inspect GNSS measurements and reproduce the thesis results. |
+| [ESP32 IMU](https://github.com/Jirkas-prog/formula-telemetry/tree/main/ESP32_IMU) | Record inertial measurements and compare sensor readings with plotted motion. |

@@ -1,4 +1,4 @@
-[Profile](README.md) · [All projects](catalog.md) · [Česky](moves.cs.md)
+[Profile](README.md) · [All projects](catalog.md)
 
 # Project locations
 

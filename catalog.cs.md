@@ -1,93 +1,93 @@
-[Profil](README.cs.md) · [English](catalog.md)
+[Profile](README.md)
 
-# Katalog projektů
+# Project catalog
 
-Vyber sekci s náhledy a instalací nebo přejdi přímo na projekt.
+Choose a category for previews and installation guides, or open a project directly.
 
-[Home Assistant](home-assistant.cs.md) · [Počítače](desktop.cs.md) · [Android](android.cs.md) · [ESP32](esp32.cs.md) · [Grafika a CAD](creative.cs.md) · [Telemetrie](telemetry.cs.md)
+[Home Assistant](home-assistant.md) · [Desktop](desktop.md) · [Android](android.md) · [ESP32](esp32.md) · [Design & CAD](creative.md) · [Telemetry](telemetry.md)
 
-[Kam se projekty přesunuly?](moves.cs.md)
+[Where did the projects move?](moves.md)
 
-## [Home Assistant →](home-assistant.cs.md)
+## [Home Assistant →](home-assistant.md)
 
-[Instalační tlačítka](https://github.com/Jirkas-prog/home-assistant-addons#readme)
+[Installation buttons](https://github.com/Jirkas-prog/home-assistant-addons#readme)
 
-| Projekt | K čemu slouží |
+| Project | What it does |
 | --- | --- |
-| [O-Leaf](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/oleaf) | Editor LaTeXu s kompilací přes XeLaTeX, náhledem PDF a importem projektů ze ZIPu. Po instalaci funguje offline. |
-| [Fakturocel](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/fakturocel) | Tvorba faktur a nabídek s editorem šablon, exportem do PDF a šifrovanými zálohami. |
-| [Knowledge Atlas](https://github.com/Jirkas-prog/home-assistant-addons/blob/main/docs/catalog/knowledge_atlas.md) | Poznámky v Markdownu, úkoly a projekty propojené ve 2D nebo 3D mapě. |
-| [Knowledge Atlas Dev](https://github.com/Jirkas-prog/home-assistant-addons/blob/main/docs/catalog/knowledge_atlas_dev.md) | Vývojová verze Knowledge Atlasu pro zkoušení nových funkcí s oddělenými daty. |
-| [FastShare Play](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/fastshare_play) | Stahování z FastShare, filmová knihovna s náhledy a pokračování v přehrávání. |
-| [Immich Expander](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/video_tunnel) | Převod videí z Immichu na připojených počítačích a správa fronty úloh. |
-| [Czech This View Publisher](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/reality_twins) | Plánování příspěvků na Instagram z fronty fotek podle událostí v kalendáři. |
-| [WorkFlow Timers](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/workflow_timers) | Časové plány pro zařízení podle dnů, konkrétního data nebo východu a západu slunce. |
-| [Naučit domácnost](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/uceni_domacnosti) | Vlastní hlasové povely pro osvětlení místností přes Assist, včetně zálohování. |
-| [MyBrowser](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/mybrowser) | Připnuté stránky zařízení, vlastní weby a offline kopie v panelu Home Assistantu. |
-| [App Memory Manager](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/resource_limits) | Nastavení a kontrola limitů RAM a swapu pro jednotlivé aplikace Home Assistantu. |
-| [Automatická oprava NTFS](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ntfs_auto_repair) | Kontrola a oprava vybraných USB disků s NTFS při spuštění nebo na vyžádání. |
-| [Restic Backup](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ha_restic) | Úplné zálohy Home Assistantu a obnova starších verzí souborů z připojených disků pomocí Resticu. |
-| [AI přehled](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ai_prehled) | Zbývající kvóty AI modelů, účty OmniRoute a historie spotřeby tokenů. |
-| [Zephyr Lab](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/zephyr_lab) | Editor pro Zephyr OS v prohlížeči, sestavení na Raspberry Pi a spuštění v QEMU. |
-| [WorkFlow FastShare](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/workflow_fastshare) · starší verze | Fronta stahování z FastShare s příjmem odkazů e-mailem, webovým přehrávačem a MQTT. |
+| [O-Leaf](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/oleaf) | Write LaTeX, compile with XeLaTeX and preview the PDF side by side. Works offline after setup. |
+| [Fakturocel](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/fakturocel) | Prepare quotes and invoices, edit templates and export PDFs. |
+| [Knowledge Atlas](https://github.com/Jirkas-prog/home-assistant-addons/blob/main/docs/catalog/knowledge_atlas.md) | Connect Markdown notes, projects and tasks in a 2D or 3D map. |
+| [Knowledge Atlas Dev](https://github.com/Jirkas-prog/home-assistant-addons/blob/main/docs/catalog/knowledge_atlas_dev.md) | Try new features in the development channel with separate data. |
+| [FastShare Play](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/fastshare_play) | Queue FastShare downloads, browse a movie library and resume playback. |
+| [Immich Expander](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/video_tunnel) | Manage Immich video encoding jobs and pair computers to process them. |
+| [Czech This View Publisher](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/reality_twins) | Schedule Instagram posts from a photo queue and a Home Assistant calendar. |
+| [WorkFlow Timers](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/workflow_timers) | Schedule devices by day, date, sunrise or sunset. |
+| [Teach Your Home](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/uceni_domacnosti) | Teach Assist custom lighting commands for each room. |
+| [MyBrowser](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/mybrowser) | Keep local dashboards, hosted pages and offline copies in the Home Assistant sidebar. |
+| [App Memory Manager](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/resource_limits) | Set and review memory and swap limits for individual apps. |
+| [Automatic NTFS Repair](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ntfs_auto_repair) | Check selected NTFS drives at startup or on demand. |
+| [Restic Backup](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ha_restic) | Back up Home Assistant in full and restore earlier file versions from mounted drives with Restic. |
+| [AI Overview](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/ai_prehled) | Check remaining AI quotas and token history across OmniRoute accounts. |
+| [Zephyr Lab](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/zephyr_lab) | Build Zephyr projects on a Raspberry Pi and run them in QEMU from a browser. |
+| [WorkFlow FastShare](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/workflow_fastshare) · legacy | Original download queue with email intake and MQTT. Use FastShare Play for new installations. |
 
-## [Počítače →](desktop.cs.md)
+## [Desktop →](desktop.md)
 
-| Projekt | K čemu slouží |
+| Project | What it does |
 | --- | --- |
-| [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) | Stahování médií s frontou a vlastní knihovnou. Pro Linux je k dispozici návod k sestavení. |
-| [CoolTakt](https://github.com/Jirkas-prog/workflow-teploty) | Sleduje teplotu procesoru a baterie a umožňuje nastavit podle nich výkon notebooku. |
-| [Jirka Store](store.cs.md) | Katalog pro Windows, Linux a macOS. Dok i Pracovní stůl jsou v češtině i angličtině. |
-| [Immich Expander · Windows](https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md#windows) | Klient pro Windows 10/11 x64. Pro převod videa využije podporovanou grafickou kartu nebo procesor. |
-| [Immich Expander · Linux](https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md#linux) | Terminálový klient pro Linux x86-64 a ARM64 s podporou NVENC, VA-API a softwarového x264. |
-| [Immich Expander · macOS](https://github.com/Jirkas-prog/immich-expander-clients/blob/main/README.cs.md#macos) | Terminálový klient pro Intel i Apple Silicon. Videa převádí na procesoru pomocí libx264. |
-| [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) | Rozšíření rozhraní FreeCADu o pás nástrojů, časovou osu a strom modelu. |
-| [WorkFlow Media · Setup Builder](https://github.com/Jirkas-prog/workflow-media/blob/main/src/bin/workflow-setup.rs) | Průvodce pro vytvoření instalačního souboru WorkFlow Media pro Windows. |
-| [WorkFlow Media · Aktualizátor](https://github.com/Jirkas-prog/workflow-media/blob/main/src/bin/workflow-update.rs) | Malý pomocný program pro aktualizaci stávající instalace WorkFlow Media. |
+| [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) | Queue downloads and organize a local media library. Windows has a portable EXE. Linux builds from source. |
+| [CoolTakt](https://github.com/Jirkas-prog/workflow-thermal-control) | Adjust laptop performance as CPU and battery temperatures change. Windows preview. |
+| [Jirka Store](store.md) | Browse apps on Windows, Linux and macOS. Dock and Workspace are available in English and Czech. |
+| [Immich Expander · Windows](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/windows) | Encode Immich videos on Windows 10 or 11 x64 using the GPU or CPU. |
+| [Immich Expander · Linux](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/linux) | Terminal encoder for x86-64 or ARM64 with NVENC, VA-API and software x264. |
+| [Immich Expander · macOS](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/macos) | Terminal encoder for Apple silicon and Intel Macs using libx264. |
+| [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) | Add the FusionFlow ribbon, model tree and timeline to desktop FreeCAD. |
+| [WorkFlow Media · Setup Builder](https://github.com/Jirkas-prog/workflow-media/blob/main/src/bin/workflow-setup.rs) | Create a custom WorkFlow Media installer for Windows. |
+| [WorkFlow Media · Update helper](https://github.com/Jirkas-prog/workflow-media/blob/main/src/bin/workflow-update.rs) | Update an existing WorkFlow Media installation on Windows. |
 
-## [Android →](android.cs.md)
+## [Android →](android.md)
 
-| Projekt | K čemu slouží |
+| Project | What it does |
 | --- | --- |
-| [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) | Instalátor a spouštěč dvanácti experimentálních editorů pro tablet. |
-| [FreeCAD pro Android](https://github.com/Jirkas-prog/freecad-android) | Offline CAD pro tablet. Prostředí FreeCADu běží přes WebAssembly. |
-| [Termux Zephyr](https://github.com/Jirkas-prog/termux-zephyr-android) | Průvodce připraví Termux, Ubuntu a Zephyr bez rootu. Na telefonu i tabletu si vybereš češtinu nebo angličtinu. |
-| [Jirka Store pro Android](store.cs.md) | Dok a Pracovní stůl pro telefon i tablet s Androidem 7.0 a novějším. Jedno APK pro obě zařízení. |
-| [Z-Lamp pro Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Android 1.7.0, čeština/angličtina, světla a automatizace přes BLE; zdrojová distribuce. |
-| [Rozcestník](https://github.com/Jirkas-prog/rozcestnik-android) | Najdi aplikaci podle názvu nebo barvy ikony. Vyber si plástve s barevným kruhem, abecední seznam nebo dlaždice. Widgetem otevřeš vybraný pohled. |
+| [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) | Install and launch twelve experimental creative apps on an Android tablet. |
+| [FreeCAD for Android](https://github.com/Jirkas-prog/freecad-android) | Model parts offline on an Android tablet with the experimental WebAssembly build of FreeCAD. |
+| [Termux Zephyr](https://github.com/Jirkas-prog/termux-zephyr-android) | Set up Termux, Ubuntu and Zephyr without root. The phone and tablet companion supports English and Czech. |
+| [Jirka Store for Android](store.md) | Dock and Workspace on Android 7.0 and later. One APK for phones and tablets. |
+| [Z-Lamp for Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Android 1.7.0, English/Czech, lights and automations over BLE; source distribution. |
+| [App Launcher](https://github.com/Jirkas-prog/app-launcher-android) | Find an app by name or icon color. Choose a honeycomb with a color wheel, an A–Z list or a grid. Open any view from a home screen widget. |
 
-## [ESP32 →](esp32.cs.md)
+## [ESP32 →](esp32.md)
 
-| Projekt | K čemu slouží |
+| Project | What it does |
 | --- | --- |
-| [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) | Koordinátor Zigbee 2.7.1, brána Wi-Fi/BLE 2.11.0 a klient pro Android. Web/displej česky a anglicky. |
-| [ESP Desk Buddy](https://github.com/Jirkas-prog/esp-desk-buddy) | Kulatý dotykový displej s animovanýma očima, hodinami, BLE a hlasovým ovládáním přes Assist. |
-| [IRrem](https://github.com/Jirkas-prog/irrem/blob/main/README.cs.md) | Infračervený ovladač s virtuálními tlačítky, Wi-Fi a MQTT. |
-| [ESP Christmas Lights](https://github.com/Jirkas-prog/esp-christmas-lights) | Ovládání světelného řetězu, efektů, jasu a časového plánu z webu a přes MQTT. |
-| [ESP Termostat](https://github.com/Jirkas-prog/esp-termostat/blob/main/README.cs.md) | Experimentální dvojice jednotek s vlastními sondami; místní čeština/angličtina pro displej. Zdrojový firmware, ruční sestavení. |
-| [ESP Termostat Solo](https://github.com/Jirkas-prog/esp-termostat-solo/blob/main/README.cs.md) | Jedna TTGO T-Display, dvě sondy, web a MQTT; nezávislá čeština/angličtina pro web a LCD. Zdrojový firmware, ruční sestavení. |
-| [ESP LoRa Chat](https://github.com/Jirkas-prog/esp-lora-chat) | Dvě rádiové stanice posílají zprávy a soubory bez internetu. |
+| [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) | Zigbee coordinator 2.7.1, Wi-Fi/BLE gateway 2.11.0 and Android client. Web/display in English and Czech. |
+| [ESP Desk Buddy](https://github.com/Jirkas-prog/esp-desk-buddy) | A round AMOLED desk companion with animated eyes, a clock, touch controls and Home Assistant Assist. |
+| [IRrem](https://github.com/Jirkas-prog/irrem) | Infrared remote with virtual buttons, Wi-Fi and MQTT. |
+| [ESP Christmas Lights](https://github.com/Jirkas-prog/esp-christmas-lights) | Set the brightness, effects and schedule of a two-wire LED string over Wi-Fi or MQTT. |
+| [ESP Thermostat](https://github.com/Jirkas-prog/esp-thermostat) | Experimental pair of controllers with independent probes and a local Czech/English display. Source firmware; manual build required. |
+| [ESP Thermostat Solo](https://github.com/Jirkas-prog/esp-thermostat-solo) | One TTGO T-Display, two probes, web and MQTT; independent Czech/English choices for web and LCD. Source firmware; manual build required. |
+| [ESP LoRa Chat](https://github.com/Jirkas-prog/esp-lora-chat) | Send files and messages between two LoRa nodes without an internet connection. |
 
-## [Grafika a CAD →](creative.cs.md)
+## [Design & CAD →](creative.md)
 
-| Projekt | K čemu slouží |
+| Project | What it does |
 | --- | --- |
-| [CADCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/cadcraft-16779521.apk) · APK | Návrhy a technické kreslení ve 2D i 3D. |
-| [DeckCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/deckcraft-16779265.apk) · APK | Tvorba a přehrávání prezentací. |
-| [DesignCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/designcraft-16779521.apk) · APK | Sazba, publikace a vícestránkové návrhy. |
-| [EffectCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/effectcraft-16780289.apk) · APK | Pohyblivá grafika a vizuální efekty. |
-| [FilmCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/filmcraft-16779521.apk) · APK | Střih videa a práce s časovou osou. |
-| [GridCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/gridcraft-16779265.apk) · APK | Tabulky, výpočty a práce s daty. |
-| [LightCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/lightcraft-16779522.apk) · APK | Úpravy RAW fotografií a fotografická knihovna. |
-| [PdfCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/pdfcraft-16779522.apk) · APK | Čtení a úpravy PDF dokumentů. |
-| [PhotoCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/photocraft-16779777.apk) · APK | Úpravy fotografií, malování a vrstvy. |
-| [SoundCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/soundcraft-16779521.apk) · APK | Nahrávání, střih a mixování zvuku. |
-| [VectorCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/vectorcraft-16780546.apk) · APK | Vektorová grafika a ilustrace. |
-| [WordCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/wordcraft-16779265.apk) · APK | Textové dokumenty a jejich formátování. |
+| [CADCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/cadcraft-16779521.apk) · APK | Draft technical drawings and model parts in 2D and 3D. |
+| [DeckCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/deckcraft-16779265.apk) · APK | Create and present slide decks. |
+| [DesignCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/designcraft-16779521.apk) · APK | Lay out publications and multi-page documents. |
+| [EffectCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/effectcraft-16780289.apk) · APK | Create motion graphics and visual effects. |
+| [FilmCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/filmcraft-16779521.apk) · APK | Edit video clips on a timeline. |
+| [GridCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/gridcraft-16779265.apk) · APK | Build spreadsheets, calculate values and chart data. |
+| [LightCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/lightcraft-16779522.apk) · APK | Organize photographs and develop RAW images. |
+| [PdfCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/pdfcraft-16779522.apk) · APK | Read, annotate and edit PDF documents. |
+| [PhotoCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/photocraft-16779777.apk) · APK | Retouch photos and paint on layers. |
+| [SoundCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/soundcraft-16779521.apk) · APK | Record, edit and mix audio tracks. |
+| [VectorCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/vectorcraft-16780546.apk) · APK | Draw vector illustrations. |
+| [WordCraft](https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/wordcraft-16779265.apk) · APK | Write and format text documents. |
 
-## [Telemetrie →](telemetry.cs.md)
+## [Telemetry →](telemetry.md)
 
-| Projekt | K čemu slouží |
+| Project | What it does |
 | --- | --- |
-| [Formula Manager](https://github.com/Jirkas-prog/formula-telemetrie) | Záznam a vyhodnocení jízdy studentské formule, dokumentace a podklady bakalářské práce na TUL. |
-| [ESP32 IMU](https://github.com/Jirkas-prog/formula-telemetrie/tree/main/ESP32_IMU) | Experiment s inerciálními senzory. Záznam pohybu, grafy a data pro porovnání měření. |
+| [Formula Manager](https://github.com/Jirkas-prog/formula-telemetry) | Review a Formula Student run, inspect GNSS measurements and reproduce the thesis results. |
+| [ESP32 IMU](https://github.com/Jirkas-prog/formula-telemetry/tree/main/ESP32_IMU) | Record inertial measurements and compare sensor readings with plotted motion. |

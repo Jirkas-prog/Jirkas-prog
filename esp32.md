@@ -1,4 +1,4 @@
-[Profile](README.md) · [All projects](catalog.md) · [Česky](esp32.cs.md)
+[Profile](README.md) · [All projects](catalog.md)
 
 # ESP32
 
@@ -23,10 +23,10 @@ Each device has its own source, setup and validation notes. Check the board revi
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/esp-termostat"><img src="https://raw.githubusercontent.com/Jirkas-prog/esp-termostat/main/store/esp-termostat/preview-0.1.1.jpg" width="460" alt="ESP Termostat · Simulation with synthetic data"></a><br><a href="https://github.com/Jirkas-prog/esp-termostat"><b>ESP Termostat</b></a> · <sub>0.1.1 · Simulation with synthetic data</sub><p>Experimental pair of controllers with independent probes and a local Czech/English display. Source firmware; manual build required.</p><a href="https://github.com/Jirkas-prog/esp-termostat#build-and-setup">Build and setup</a> · <a href="https://github.com/Jirkas-prog/esp-termostat/blob/main/docs/ZAPOJENI.svg">Wiring</a> · <a href="https://github.com/Jirkas-prog/esp-termostat/blob/main/VALIDATION.md">Validation</a>
+<a href="https://github.com/Jirkas-prog/esp-thermostat"><img src="https://raw.githubusercontent.com/Jirkas-prog/esp-thermostat/main/store/esp-termostat/preview-0.1.1.jpg" width="460" alt="ESP Thermostat · Simulation with synthetic data"></a><br><a href="https://github.com/Jirkas-prog/esp-thermostat"><b>ESP Thermostat</b></a> · <sub>0.1.1 · Simulation with synthetic data</sub><p>Experimental pair of controllers with independent probes and a local Czech/English display. Source firmware; manual build required.</p><a href="https://github.com/Jirkas-prog/esp-thermostat#build-and-setup">Build and setup</a> · <a href="https://github.com/Jirkas-prog/esp-thermostat/blob/main/docs/ZAPOJENI.svg">Wiring</a> · <a href="https://github.com/Jirkas-prog/esp-thermostat/blob/main/VALIDATION.md">Validation</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/esp-termostat-solo"><img src="https://raw.githubusercontent.com/Jirkas-prog/esp-termostat-solo/main/store/esp-termostat-solo/preview-0.8.8.jpg" width="460" alt="ESP Termostat Solo · Simulation with synthetic data"></a><br><a href="https://github.com/Jirkas-prog/esp-termostat-solo"><b>ESP Termostat Solo</b></a> · <sub>0.8.8 · Simulation with synthetic data</sub><p>One TTGO T-Display, two probes, web and MQTT; independent Czech/English choices for web and LCD. Source firmware; manual build required.</p><a href="https://github.com/Jirkas-prog/esp-termostat-solo#build-and-setup">Build and setup</a> · <a href="https://github.com/Jirkas-prog/esp-termostat-solo/blob/main/docs/ZAPOJENI.svg">Wiring</a> · <a href="https://github.com/Jirkas-prog/esp-termostat-solo/blob/main/VALIDATION.md">Validation</a>
+<a href="https://github.com/Jirkas-prog/esp-thermostat-solo"><img src="https://raw.githubusercontent.com/Jirkas-prog/esp-thermostat-solo/main/store/esp-termostat-solo/preview-0.8.8.jpg" width="460" alt="ESP Thermostat Solo · Simulation with synthetic data"></a><br><a href="https://github.com/Jirkas-prog/esp-thermostat-solo"><b>ESP Thermostat Solo</b></a> · <sub>0.8.8 · Simulation with synthetic data</sub><p>One TTGO T-Display, two probes, web and MQTT; independent Czech/English choices for web and LCD. Source firmware; manual build required.</p><a href="https://github.com/Jirkas-prog/esp-thermostat-solo#build-and-setup">Build and setup</a> · <a href="https://github.com/Jirkas-prog/esp-thermostat-solo/blob/main/docs/ZAPOJENI.svg">Wiring</a> · <a href="https://github.com/Jirkas-prog/esp-thermostat-solo/blob/main/VALIDATION.md">Validation</a>
 </td>
 </tr>
 <tr>

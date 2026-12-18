@@ -1,20 +1,20 @@
-[Profil](README.cs.md) · [Všechny projekty](catalog.cs.md) · [English](telemetry.md)
+[Profile](README.md) · [All projects](catalog.md)
 
-# Telemetrie
+# Telemetry
 
-Původní příloha bakalářské práce obsahuje software pro měření, zpracování GNSS a související experimenty. [Vydání k bakalářské práci](https://github.com/Jirkas-prog/formula-telemetrie/releases/tag/bp-2026-11-24)
+The original thesis archive includes the data collection software, GNSS processing notes and supporting experiments. [Thesis release](https://github.com/Jirkas-prog/formula-telemetry/releases/tag/bp-2026-11-24)
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/formula-telemetrie"><img src="assets/formula-telemetrie.webp" width="460" alt="Formula Manager · Rozhraní s ukázkovými daty"></a><br><a href="https://github.com/Jirkas-prog/formula-telemetrie"><b>Formula Manager</b></a> · <sub>Rozhraní s ukázkovými daty</sub><p>Záznam a vyhodnocení jízdy studentské formule, dokumentace a podklady bakalářské práce na TUL.</p><a href="https://github.com/Jirkas-prog/formula-telemetrie/blob/main/docs/instalace.md">Instalace</a> · <a href="https://github.com/Jirkas-prog/formula-telemetrie/blob/main/docs/technicka-zprava.md">Technická zpráva</a> · <a href="https://github.com/Jirkas-prog/formula-telemetrie/tree/main/Formula_Manager">Obsluha</a>
+<a href="https://github.com/Jirkas-prog/formula-telemetry"><img src="assets/formula-telemetrie.webp" width="460" alt="Formula Manager · App with sample data"></a><br><a href="https://github.com/Jirkas-prog/formula-telemetry"><b>Formula Manager</b></a> · <sub>App with sample data</sub><p>Review a Formula Student run, inspect GNSS measurements and reproduce the thesis results.</p><a href="https://github.com/Jirkas-prog/formula-telemetry/blob/main/docs/instalace.md">Setup</a> · <a href="https://github.com/Jirkas-prog/formula-telemetry/blob/main/docs/technicka-zprava.md">Technical report</a> · <a href="https://github.com/Jirkas-prog/formula-telemetry/tree/main/Formula_Manager">Formula Manager</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/formula-telemetrie/tree/main/ESP32_IMU"><img src="assets/imu.webp" width="460" alt="ESP32 IMU · Rozhraní s ukázkovými daty"></a><br><a href="https://github.com/Jirkas-prog/formula-telemetrie/tree/main/ESP32_IMU"><b>ESP32 IMU</b></a> · <sub>Rozhraní s ukázkovými daty</sub><p>Experiment s inerciálními senzory. Záznam pohybu, grafy a data pro porovnání měření.</p><a href="https://github.com/Jirkas-prog/formula-telemetrie/blob/main/docs/studie-a-imu.md">Studie a IMU</a>
+<a href="https://github.com/Jirkas-prog/formula-telemetry/tree/main/ESP32_IMU"><img src="assets/imu.webp" width="460" alt="ESP32 IMU · App with sample data"></a><br><a href="https://github.com/Jirkas-prog/formula-telemetry/tree/main/ESP32_IMU"><b>ESP32 IMU</b></a> · <sub>App with sample data</sub><p>Record inertial measurements and compare sensor readings with plotted motion.</p><a href="https://github.com/Jirkas-prog/formula-telemetry/blob/main/docs/studie-a-imu.md">IMU study</a>
 </td>
 </tr>
 </table>
 
 ---
 
-[Home Assistant](home-assistant.cs.md) · [Počítače](desktop.cs.md) · [Android](android.cs.md) · [ESP32](esp32.cs.md) · [Grafika a CAD](creative.cs.md) · [Telemetrie](telemetry.cs.md)
+[Home Assistant](home-assistant.md) · [Desktop](desktop.md) · [Android](android.md) · [ESP32](esp32.md) · [Design & CAD](creative.md) · [Telemetry](telemetry.md)

@@ -1,4 +1,4 @@
-[Profile](README.md) · [All projects](catalog.md) · [Česky](store.cs.md)
+[Profile](README.md) · [All projects](catalog.md)
 
 # Install Jirka Store
 
@@ -38,7 +38,7 @@ Choose **About This Mac** from the Apple menu. Pick Apple silicon for an M-serie
 
 ## Language and layout
 
-On desktop, phone or tablet, choose **English** or **Čeština** first. Then pick **Dock** for large icons or **Workspace** for an app list. After an upgrade, the Store asks for a language if you haven’t saved one yet. Change either choice in **Settings** without losing favorites.
+On desktop, phone or tablet, choose **English** or **Czech** first. Then pick **Dock** for large icons or **Workspace** for an app list. After an upgrade, the Store asks for a language if you haven’t saved one yet. Change either choice in **Settings** without losing favorites.
 
 ### On desktop
 

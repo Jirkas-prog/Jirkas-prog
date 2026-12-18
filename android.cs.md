@@ -1,36 +1,36 @@
-[Profil](README.cs.md) · [Všechny projekty](catalog.cs.md) · [English](android.md)
+[Profile](README.md) · [All projects](catalog.md)
 
 # Android
 
-[Prohlédnout všech dvanáct editorů Craft →](creative.cs.md#craft)
+[Browse all twelve Craft editors →](creative.md#craft)
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/artcraft_android"><img src="assets/artcraft_android.webp" width="460" alt="Craft Hub · Ilustrační náhled"></a><br><a href="https://github.com/Jirkas-prog/artcraft_android"><b>Craft Hub</b></a> · <sub>Ilustrační náhled</sub><p>Instalátor a spouštěč dvanácti experimentálních editorů pro tablet.</p><a href="https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/craft-hub-10002.apk">Stáhnout Craft Hub</a> · <a href="creative.cs.md#craft">Všech 12 editorů</a>
+<a href="https://github.com/Jirkas-prog/artcraft_android"><img src="assets/artcraft_android.webp" width="460" alt="Craft Hub · Illustration"></a><br><a href="https://github.com/Jirkas-prog/artcraft_android"><b>Craft Hub</b></a> · <sub>Illustration</sub><p>Install and launch twelve experimental creative apps on an Android tablet.</p><a href="https://raw.githubusercontent.com/Jirkas-prog/artcraft_android/main/apk/craft-hub-10002.apk">Craft Hub APK</a> · <a href="creative.md#craft">All 12 editors</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/freecad-android"><img src="assets/freecad-android.webp" width="460" alt="FreeCAD pro Android · Snímek z aplikace"></a><br><a href="https://github.com/Jirkas-prog/freecad-android"><b>FreeCAD pro Android</b></a> · <sub>Snímek z aplikace</sub><p>Offline CAD pro tablet. Prostředí FreeCADu běží přes WebAssembly.</p><a href="https://github.com/Jirkas-prog/freecad-android/releases/tag/v0.1.0-alpha.2">Vydání</a> · <a href="https://github.com/Jirkas-prog/freecad-android/releases/download/v0.1.0-alpha.2/FreeCAD-FusionFlow.apk">APK</a> · <a href="https://github.com/Jirkas-prog/freecad-android/blob/main/docs/README.cs.md">Český návod</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/termux-zephyr-android"><img src="assets/termux-zephyr-android-1.0.3.cs.webp" width="460" alt="Termux Zephyr · Snímek z aplikace"></a><br><a href="https://github.com/Jirkas-prog/termux-zephyr-android"><b>Termux Zephyr</b></a> · <sub>Snímek z aplikace</sub><p>Průvodce připraví Termux, Ubuntu a Zephyr bez rootu. Na telefonu i tabletu si vybereš češtinu nebo angličtinu.</p><a href="https://github.com/Jirkas-prog/termux-zephyr-android/releases/tag/v1.0.3">Vydání 1.0.3</a> · <a href="https://github.com/Jirkas-prog/termux-zephyr-android/releases/download/v1.0.3/Zephyr-Termux-Android-1.0.3.apk">Stáhnout APK 1.0.3</a>
-</td>
-<td width="50%" valign="top">
-<a href="store.cs.md"><img src="assets/android-views.cs.jpg" width="460" alt="Jirka Store pro Android · Dok a Pracovní stůl"></a><br><a href="store.cs.md"><b>Jirka Store pro Android</b></a> · <sub>Android 7.0+</sub><p>Telefon i tablet používají stejné APK. Vyber si češtinu nebo angličtinu a přepínej mezi Dokem a Pracovním stolem.</p><a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/JirkaStore-Android-1.0.6.apk">Stáhnout APK 1.0.6</a> · <a href="store.cs.md">Všechna zařízení</a>
+<a href="https://github.com/Jirkas-prog/freecad-android"><img src="assets/freecad-android.webp" width="460" alt="FreeCAD for Android · Screenshot"></a><br><a href="https://github.com/Jirkas-prog/freecad-android"><b>FreeCAD for Android</b></a> · <sub>Screenshot</sub><p>Model parts offline on an Android tablet with the experimental WebAssembly build of FreeCAD.</p><a href="https://github.com/Jirkas-prog/freecad-android/releases/tag/v0.1.0-alpha.2">Releases</a> · <a href="https://github.com/Jirkas-prog/freecad-android/releases/download/v0.1.0-alpha.2/FreeCAD-FusionFlow.apk">APK</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/z-lamp/tree/main/android"><img src="assets/z-lamp-android-1.7.0.webp" width="460" alt="Z-Lamp pro Android · Simulace aplikace · ukázková data"></a><br><a href="https://github.com/Jirkas-prog/z-lamp/tree/main/android"><b>Z-Lamp pro Android</b></a> · <sub>Simulace aplikace · ukázková data</sub><p>Android 1.7.0 pro telefony a tablety s uloženou volbou češtiny/angličtiny. Světla, scény, časovače a automatický příchod přes BLE. Zdrojová distribuce bez veřejného kanálu aktualizací APK.</p><a href="https://github.com/Jirkas-prog/z-lamp/tree/main/android">Zdroj klienta</a>
+<a href="https://github.com/Jirkas-prog/termux-zephyr-android"><img src="assets/termux-zephyr-android-1.0.3.webp" width="460" alt="Termux Zephyr · Screenshot"></a><br><a href="https://github.com/Jirkas-prog/termux-zephyr-android"><b>Termux Zephyr</b></a> · <sub>Screenshot</sub><p>Set up Termux, Ubuntu and Zephyr without root. The phone and tablet companion supports English and Czech.</p><a href="https://github.com/Jirkas-prog/termux-zephyr-android/releases/tag/v1.0.3">Release 1.0.3</a> · <a href="https://github.com/Jirkas-prog/termux-zephyr-android/releases/download/v1.0.3/Zephyr-Termux-Android-1.0.3.apk">Download APK 1.0.3</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/rozcestnik-android"><img src="assets/rozcestnik-android.webp" width="460" alt="Rozcestník · Snímek ukázky se smyšlenými aplikacemi"></a><br><a href="https://github.com/Jirkas-prog/rozcestnik-android"><b>Rozcestník</b></a> · <sub>Snímek ukázky se smyšlenými aplikacemi</sub><p>Najdi aplikaci podle názvu nebo barvy ikony. Vyber si plástve s barevným kruhem, abecední seznam nebo dlaždice. Widgetem otevřeš vybraný pohled.</p><a href="https://github.com/Jirkas-prog/rozcestnik-android/releases/download/v0.3.6/Rozcestnik-0.3.6.apk">Stáhnout APK 0.3.6</a> · <a href="https://github.com/Jirkas-prog/rozcestnik-android/releases/tag/v0.3.6">Vydání</a>
+<a href="store.md"><img src="assets/android-views.jpg" width="460" alt="Jirka Store for Android · Dock and Workspace"></a><br><a href="store.md"><b>Jirka Store for Android</b></a> · <sub>Android 7.0+</sub><p>Use one APK for phones and tablets. Choose English or Czech and switch between Dock and Workspace.</p><a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/JirkaStore-Android-1.0.6.apk">Download APK 1.0.6</a> · <a href="store.md">All devices</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/z-lamp/tree/main/android"><img src="assets/z-lamp-android-1.7.0.webp" width="460" alt="Z-Lamp for Android · Simulated app · sample data"></a><br><a href="https://github.com/Jirkas-prog/z-lamp/tree/main/android"><b>Z-Lamp for Android</b></a> · <sub>Simulated app · sample data</sub><p>Android 1.7.0 for phones and tablets, with saved English/Czech selection. Control lights, scenes, timers and automatic arrival over BLE. Source distribution; no public APK update feed.</p><a href="https://github.com/Jirkas-prog/z-lamp/tree/main/android">Client source</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/app-launcher-android"><img src="assets/rozcestnik-android.webp" width="460" alt="App Launcher · Demo screenshot with fictional apps"></a><br><a href="https://github.com/Jirkas-prog/app-launcher-android"><b>App Launcher</b></a> · <sub>Demo screenshot with fictional apps</sub><p>Find an app by name or icon color. Choose a honeycomb with a color wheel, an A–Z list or a grid. Open any view from a home screen widget.</p><a href="https://github.com/Jirkas-prog/app-launcher-android/releases/download/v0.3.6/Rozcestnik-0.3.6.apk">Download APK 0.3.6</a> · <a href="https://github.com/Jirkas-prog/app-launcher-android/releases/tag/v0.3.6">Release notes</a>
 </td>
 </tr>
 </table>
 
 ---
 
-[Home Assistant](home-assistant.cs.md) · [Počítače](desktop.cs.md) · [Android](android.cs.md) · [ESP32](esp32.cs.md) · [Grafika a CAD](creative.cs.md) · [Telemetrie](telemetry.cs.md)
+[Home Assistant](home-assistant.md) · [Desktop](desktop.md) · [Android](android.md) · [ESP32](esp32.md) · [Design & CAD](creative.md) · [Telemetry](telemetry.md)

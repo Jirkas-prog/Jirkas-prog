@@ -1,4 +1,4 @@
-[Profile](README.md) · [All projects](catalog.md) · [Česky](android.cs.md)
+[Profile](README.md) · [All projects](catalog.md)
 
 # Android
 
@@ -26,7 +26,7 @@
 <a href="https://github.com/Jirkas-prog/z-lamp/tree/main/android"><img src="assets/z-lamp-android-1.7.0.webp" width="460" alt="Z-Lamp for Android · Simulated app · sample data"></a><br><a href="https://github.com/Jirkas-prog/z-lamp/tree/main/android"><b>Z-Lamp for Android</b></a> · <sub>Simulated app · sample data</sub><p>Android 1.7.0 for phones and tablets, with saved English/Czech selection. Control lights, scenes, timers and automatic arrival over BLE. Source distribution; no public APK update feed.</p><a href="https://github.com/Jirkas-prog/z-lamp/tree/main/android">Client source</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/rozcestnik-android"><img src="assets/rozcestnik-android.webp" width="460" alt="Rozcestník · Demo screenshot with fictional apps"></a><br><a href="https://github.com/Jirkas-prog/rozcestnik-android"><b>Rozcestník</b></a> · <sub>Demo screenshot with fictional apps</sub><p>Find an app by name or icon color. Choose a honeycomb with a color wheel, an A–Z list or a grid. Open any view from a home screen widget.</p><a href="https://github.com/Jirkas-prog/rozcestnik-android/releases/download/v0.3.6/Rozcestnik-0.3.6.apk">Download APK 0.3.6</a> · <a href="https://github.com/Jirkas-prog/rozcestnik-android/releases/tag/v0.3.6">Release notes</a>
+<a href="https://github.com/Jirkas-prog/app-launcher-android"><img src="assets/rozcestnik-android.webp" width="460" alt="App Launcher · Demo screenshot with fictional apps"></a><br><a href="https://github.com/Jirkas-prog/app-launcher-android"><b>App Launcher</b></a> · <sub>Demo screenshot with fictional apps</sub><p>Find an app by name or icon color. Choose a honeycomb with a color wheel, an A–Z list or a grid. Open any view from a home screen widget.</p><a href="https://github.com/Jirkas-prog/app-launcher-android/releases/download/v0.3.6/Rozcestnik-0.3.6.apk">Download APK 0.3.6</a> · <a href="https://github.com/Jirkas-prog/app-launcher-android/releases/tag/v0.3.6">Release notes</a>
 </td>
 </tr>
 </table>

@@ -1,59 +1,59 @@
-[Profil](README.cs.md) · [Všechny projekty](catalog.cs.md) · [English](store.md)
+[Profile](README.md) · [All projects](catalog.md)
 
-# Nainstalovat Jirka Store
+# Install Jirka Store
 
-Vyber svoje zařízení. Pro Windows a Android začne stahování rovnou. U Linuxu a Macu si ještě vybereš procesor.
+Choose your device. Windows and Android downloads start right away. For Linux and Mac, choose your processor next.
 
 <p align="center">
-<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore.exe"><img src="assets/store-windows-button.webp" width="145" alt="Stáhnout EXE pro Windows 10 a 11 x64"></a>
-<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/JirkaStore-Android-1.0.6.apk"><img src="assets/store-android-button.webp" width="145" alt="Stáhnout APK pro telefon s Androidem 7.0+"></a>
-<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/JirkaStore-Android-1.0.6.apk"><img src="assets/store-tablet-button.webp" width="145" alt="Stáhnout APK pro tablet s Androidem 7.0+"></a>
-<a href="#linux"><img src="assets/store-linux-button.webp" width="145" alt="Linux · Vybrat procesor"></a>
-<a href="#mac"><img src="assets/store-mac-button.webp" width="145" alt="Mac · Vybrat procesor"></a>
+<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore.exe"><img src="assets/store-windows-button.webp" width="145" alt="Download the EXE for Windows 10 and 11 x64"></a>
+<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/JirkaStore-Android-1.0.6.apk"><img src="assets/store-android-button.webp" width="145" alt="Download the APK for an Android 7.0+ phone"></a>
+<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/JirkaStore-Android-1.0.6.apk"><img src="assets/store-tablet-button.webp" width="145" alt="Download the APK for an Android 7.0+ tablet"></a>
+<a href="#linux"><img src="assets/store-linux-button.webp" width="145" alt="Linux · Choose a processor"></a>
+<a href="#mac"><img src="assets/store-mac-button.webp" width="145" alt="Mac · Choose a processor"></a>
 </p>
 
-**Windows 10 a 11** · Stáhni [JirkaStore.exe](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore.exe) nebo [ZIP s návodem](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore-Windows-2.3.0.zip). Zavři starší verzi a spusť nový soubor. Potřebuješ 64bitový systém x64.
+**Windows 10 and 11** · Download [JirkaStore.exe](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore.exe) or the [ZIP with instructions](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore-Windows-2.3.0.zip). Close any older version and run the new file. Requires an x64 system.
 
-**Android 7.0 a novější** · Telefon i tablet používají [univerzální APK 1.0.6](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/JirkaStore-Android-1.0.6.apk). Otevři stažený soubor a potvrď instalaci v Androidu. Mobilní obchod zobrazuje jen aplikace pro Android.
+**Android 7.0 or later** · Phones and tablets use [one universal APK 1.0.6](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/JirkaStore-Android-1.0.6.apk). Open the file and confirm installation in Android. The mobile store only lists Android apps.
 
-## Aktualizace obchodu
+## Keeping the Store up to date
 
-Od verze **2.2.0** na počítači potvrď nabídku aktualizace. Store ověří stažený balíček a znovu se otevře. Po volbě **Později** se k nabídce vrátíš v části **Aktualizace**. Ze starší verze přejdi jednou ručně. Použij složku, kam můžeš zapisovat.
+Starting with **2.2.0** on desktop, confirm the update to let the Store verify the download and reopen. If you choose **Later**, return to **Updates** at any time. Upgrade from an earlier version manually once. Use a folder where you can write files.
 
-Android od verze **1.0.2** nabídne aktualizaci obchodu automaticky. Ve verzi 1.0.1 otevři kartu Jirka Store a zvol aktualizaci. Instalaci potvrď v systému. Po dokončení může být nutné klepnout na **Otevřít**.
+The Android app offers Store updates automatically from **1.0.2** onwards. On 1.0.1, update from the Jirka Store card. Confirm installation in Android. You may need to tap **Open** afterwards.
 
 ## Linux
 
-**[Stáhnout pro x64](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore-Linux-x64-2.3.0.tar.gz)** · **[Stáhnout pro ARM64](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore-Linux-arm64-2.3.0.tar.gz)**
+**[Download for x64](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore-Linux-x64-2.3.0.tar.gz)** · **[Download for ARM64](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore-Linux-arm64-2.3.0.tar.gz)**
 
-Příkaz `uname -m` vypíše typ procesoru. Pro `x86_64` zvol x64, pro `aarch64` zvol ARM64. Rozbal archiv a v rozbalené složce spusť `./bin/JirkaStore`.
+Run `uname -m` to check your processor. Choose x64 for `x86_64` or ARM64 for `aarch64`. Extract the archive and run `./bin/JirkaStore` from the extracted directory.
 
 ## Mac
 
-**[Stáhnout pro čip Apple](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore-macOS-arm64-2.3.0.zip)** · **[Stáhnout pro Intel](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore-macOS-x64-2.3.0.zip)**
+**[Download for Apple silicon](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore-macOS-arm64-2.3.0.zip)** · **[Download for Intel](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/JirkaStore-macOS-x64-2.3.0.zip)**
 
-V nabídce Apple otevři **O tomto Macu**. Pro čipy řady M zvol verzi pro čip Apple. Pro procesor Intel vyber verzi Intel. Rozbal ZIP a otevři `Jirka Store.app`.
+Choose **About This Mac** from the Apple menu. Pick Apple silicon for an M-series chip, or Intel for an Intel processor. Unzip the file and open `Jirka Store.app`.
 
-> Balíčky pro Mac mají místní podpis ad hoc a neprošly notarizací u Applu. macOS proto může spuštění zablokovat.
+> Both Mac builds use ad hoc signatures and have not been notarized by Apple. macOS may block them from opening.
 
-## Jazyk a vzhled
+## Language and layout
 
-Na počítači, telefonu i tabletu si nejdřív vyber **Čeština** nebo **English**. Potom zvol **Dok** s velkými ikonami nebo **Pracovní stůl** se seznamem aplikací. Po aktualizaci se tě obchod zeptá na jazyk, pokud ho ještě nemáš uložený. Obojí můžeš kdykoli změnit v **Nastavení**. Oblíbené položky zůstanou uložené.
+On desktop, phone or tablet, choose **English** or **Czech** first. Then pick **Dock** for large icons or **Workspace** for an app list. After an upgrade, the Store asks for a language if you haven’t saved one yet. Change either choice in **Settings** without losing favorites.
 
-### Na počítači
+### On desktop
 
-| [Dok](assets/jirka-store.webp) | [Pracovní stůl](assets/store-desk.webp) |
+| [Dock](assets/jirka-store.webp) | [Workspace](assets/store-desk.webp) |
 | --- | --- |
-| [![Dok s oblíbenými aplikacemi na spodní liště](assets/jirka-store.webp)](assets/jirka-store.webp) | [![Pracovní stůl s přehledem kategorií a podrobnostmi o aplikaci](assets/store-desk.webp)](assets/store-desk.webp) |
+| [![Dock with pinned apps along the bottom](assets/jirka-store.webp)](assets/jirka-store.webp) | [![Workspace showing the app list and details side by side](assets/store-desk.webp)](assets/store-desk.webp) |
 
-[Ukázat výběr vzhledu](assets/store-welcome.webp)
+[Preview the layout chooser](assets/store-welcome.webp)
 
-### Na Androidu
+### On Android
 
-V telefonu nebo tabletu hledej fialovou ikonu s bílou nákupní taškou.
+Look for the white shopping bag on a purple icon on your phone or tablet.
 
-[![Jirka Store pro Android ve vzhledech Dok a Pracovní stůl](assets/android-views.cs.jpg)](assets/android-views.cs.jpg)
+[![Jirka Store for Android in Dock and Workspace views](assets/android-views.jpg)](assets/android-views.jpg)
 
-### Kontrolní součty a odkazy
+### Checksums and links
 
-[Kontrolní součty SHA-256 pro počítače](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/SHA256SUMS.txt) · [Kontrolní součet APK](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/SHA256SUMS.txt) · [Katalog JSON](https://github.com/Jirkas-prog/jirka-store/blob/main/catalog/desktop.json) · [Zdrojový kód](https://github.com/Jirkas-prog/jirka-store) · [Všechna vydání](https://github.com/Jirkas-prog/jirka-store/releases)
+[Desktop SHA-256 checksums](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/SHA256SUMS.txt) · [Android APK checksum](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/SHA256SUMS.txt) · [Catalog JSON](https://github.com/Jirkas-prog/jirka-store/blob/main/catalog/desktop.json) · [Source code](https://github.com/Jirkas-prog/jirka-store) · [All releases](https://github.com/Jirkas-prog/jirka-store/releases)

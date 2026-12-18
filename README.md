@@ -1,8 +1,8 @@
-![Ještěd · Liberec](assets/jested.webp)
+![Mount Ještěd in Liberec](assets/jested.webp)
 
 # Hi, I’m Jirka!
 
-I build home automation tools, desktop and Android apps, and telemetry for a Formula Student car. · [Česky](README.cs.md)
+I build home automation tools, desktop and Android apps, and telemetry for a Formula Student car.
 
 <a href="store.md"><img src="assets/store-install-en.webp" width="100%" alt="Install Jirka Store"></a>
 
@@ -44,7 +44,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 
 ### Quick links
 
-[Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons) · [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) · [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) · [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) · [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) · [Formula Student](https://github.com/Jirkas-prog/formula-telemetrie)
+[Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons) · [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) · [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) · [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) · [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) · [Formula Student](https://github.com/Jirkas-prog/formula-telemetry)
 
 <a name="linux"></a>
 
