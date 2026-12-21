@@ -55,7 +55,7 @@ Choose a category for previews and installation guides, or open a project direct
 | [Jirka Store for Android](store.md) | Dock and Workspace on Android 7.0 and later. One APK for phones and tablets. |
 | [Z-Lamp for Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Android 1.7.0, English/Czech, lights and automations over BLE; source distribution. |
 | [App Launcher](https://github.com/Jirkas-prog/app-launcher-android) | Find an app by name or icon color. Choose a honeycomb with a color wheel, an A–Z list or a grid. Open any view from a home screen widget. |
-| [My Decimal Clock](https://github.com/Jirkas-prog/my-decimal-clock) | Switch between 10-hour and 100-hour days, compare both systems with standard time and add a decimal clock widget to your home screen. |
+| [My Decimal Clock](https://github.com/Jirkas-prog/my-decimal-clock) | Compare 10-hour or 100-hour days with local time. Choose full-day or half-day dials and three home screen widgets. |
 
 ## [ESP32 →](esp32.md)
 

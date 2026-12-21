@@ -31,7 +31,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/my-decimal-clock"><img src="assets/my-decimal-clock.png" width="460" alt="My Decimal Clock showing decimal and standard time side by side"></a><br><a href="https://github.com/Jirkas-prog/my-decimal-clock"><b>My Decimal Clock</b></a> · <sub>Android 6.0+</sub><p>Switch between 10-hour and 100-hour days. Compare decimal and standard time on analog or digital clocks, or add a live widget to your home screen.</p><a href="https://github.com/Jirkas-prog/my-decimal-clock/releases/download/v1.1.0/My-Decimal-Clock-1.1.0-universal.apk">Download APK 1.1.0</a> · <a href="https://github.com/Jirkas-prog/my-decimal-clock/releases/tag/v1.1.0">Release notes</a>
+<a href="https://github.com/Jirkas-prog/my-decimal-clock"><img src="assets/my-decimal-clock.png" width="460" alt="My Decimal Clock showing decimal and standard time side by side"></a><br><a href="https://github.com/Jirkas-prog/my-decimal-clock"><b>My Decimal Clock</b></a> · <sub>Android 6.0+</sub><p>Choose a 10-hour or 100-hour day and a full-day or half-day dial. Add a decimal dial, two clocks side by side or a digital widget.</p><a href="https://github.com/Jirkas-prog/my-decimal-clock/releases/download/v1.2.0/My-Decimal-Clock-1.2.0-universal.apk">Download APK 1.2.0</a> · <a href="https://github.com/Jirkas-prog/my-decimal-clock/releases/tag/v1.2.0">Release notes</a>
 </td>
 </tr>
 </table>
