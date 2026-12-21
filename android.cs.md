@@ -29,6 +29,11 @@
 <a href="https://github.com/Jirkas-prog/app-launcher-android"><img src="assets/rozcestnik-android.webp" width="460" alt="App Launcher · Demo screenshot with fictional apps"></a><br><a href="https://github.com/Jirkas-prog/app-launcher-android"><b>App Launcher</b></a> · <sub>Demo screenshot with fictional apps</sub><p>Find an app by name or icon color. Choose a honeycomb with a color wheel, an A–Z list or a grid. Open any view from a home screen widget.</p><a href="https://github.com/Jirkas-prog/app-launcher-android/releases/download/v0.3.6/Rozcestnik-0.3.6.apk">Download APK 0.3.6</a> · <a href="https://github.com/Jirkas-prog/app-launcher-android/releases/tag/v0.3.6">Release notes</a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/my-decimal-clock"><img src="assets/my-decimal-clock.png" width="460" alt="My Decimal Clock showing decimal and standard time side by side"></a><br><a href="https://github.com/Jirkas-prog/my-decimal-clock"><b>My Decimal Clock</b></a> · <sub>Android 6.0+</sub><p>Switch between 10-hour and 100-hour days. Compare decimal and standard time on analog or digital clocks, or add a live widget to your home screen.</p><a href="https://github.com/Jirkas-prog/my-decimal-clock/releases/download/v1.1.0/My-Decimal-Clock-1.1.0-universal.apk">Download APK 1.1.0</a> · <a href="https://github.com/Jirkas-prog/my-decimal-clock/releases/tag/v1.1.0">Release notes</a>
+</td>
+</tr>
 </table>
 
 ---
