@@ -58,7 +58,7 @@ Choose a category for previews and installation guides, or open a project direct
 | [Z-Lamp for Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Android 1.7.0, English/Czech, lights and automations over BLE; source distribution. |
 | [App Launcher](https://github.com/Jirkas-prog/app-launcher-android) | Find an app by name or icon color. Choose a honeycomb with a color wheel, an A–Z list or a grid. Open any view from a home screen widget. |
 | [My Decimal Clock](https://github.com/Jirkas-prog/my-decimal-clock) | Compare 10-hour or 100-hour days with local time. Choose full-day or half-day dials and three home screen widgets. |
-| [Install Knowledge the APP](https://github.com/Jirkas-prog/install-knowledge-android) | Pick a reading section or swipe through the full Feed. [Android 8+ APK 0.7.0](https://github.com/Jirkas-prog/install-knowledge-android/releases/download/v0.7.0/Install-Knowledge-the-APP-Android-0.7.0.apk) |
+| [Install Knowledge the APP](https://github.com/Jirkas-prog/install-knowledge-android) | Pick a reading section or swipe through the full Feed. [Android 8+ APK 0.7.1](https://github.com/Jirkas-prog/install-knowledge-android/releases/download/v0.7.1/Install-Knowledge-the-APP-Android-0.7.1.apk) |
 
 ## [ESP32 →](esp32.md)
 
