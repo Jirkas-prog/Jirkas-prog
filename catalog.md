@@ -21,7 +21,7 @@ Choose a category for previews and installation guides, or open a project direct
 | [FastShare Play](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/fastshare_play) | Queue FastShare downloads, browse a movie library and resume playback. |
 | [Immich Expander](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/video_tunnel) | Manage Immich video encoding jobs and pair computers to process them. |
 | [Czech This View Publisher](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/reality_twins) | Schedule Instagram posts from a photo queue and a Home Assistant calendar. |
-| [Install Knowledge the APP](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/install_knowledge) | Build personal learning paths from permitted folders and keep reading statistics on Home Assistant. |
+| [Install Knowledge the APP](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/install_knowledge) | Read recommended cards in Home Assistant and track progress across your permitted folders. |
 | [WorkFlow Timers](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/workflow_timers) | Schedule devices by day, date, sunrise or sunset. |
 | [Teach Your Home](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/uceni_domacnosti) | Teach Assist custom lighting commands for each room. |
 | [MyBrowser](https://github.com/Jirkas-prog/home-assistant-addons/tree/main/mybrowser) | Keep local dashboards, hosted pages and offline copies in the Home Assistant sidebar. |
@@ -58,7 +58,7 @@ Choose a category for previews and installation guides, or open a project direct
 | [Z-Lamp for Android](https://github.com/Jirkas-prog/z-lamp/tree/main/android) | Android 1.7.0, English/Czech, lights and automations over BLE; source distribution. |
 | [App Launcher](https://github.com/Jirkas-prog/app-launcher-android) | Find an app by name or icon color. Choose a honeycomb with a color wheel, an A–Z list or a grid. Open any view from a home screen widget. |
 | [My Decimal Clock](https://github.com/Jirkas-prog/my-decimal-clock) | Compare 10-hour or 100-hour days with local time. Choose full-day or half-day dials and three home screen widgets. |
-| [Install Knowledge the APP](https://github.com/Jirkas-prog/install-knowledge-android) | Swipe up through a vertical feed, switch back to classic cards and test yourself offline. [Android 8+ APK 0.6.0](https://github.com/Jirkas-prog/install-knowledge-android/releases/download/v0.6.0/Install-Knowledge-the-APP-Android-0.6.0.apk) |
+| [Install Knowledge the APP](https://github.com/Jirkas-prog/install-knowledge-android) | Pick a reading section or swipe through the full Feed. [Android 8+ APK 0.7.0](https://github.com/Jirkas-prog/install-knowledge-android/releases/download/v0.7.0/Install-Knowledge-the-APP-Android-0.7.0.apk) |
 
 ## [ESP32 →](esp32.md)
 
