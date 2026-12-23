@@ -8,9 +8,9 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 
 <table>
 <tr>
-<td width="290" align="center" valign="top"><a name="home-assistant"></a><a href="home-assistant.md"><img src="assets/ha.svg" width="40" height="40" alt=""><br><b>Home Assistant</b></a><br><sub>15 apps + legacy</sub></td>
+<td width="290" align="center" valign="top"><a name="home-assistant"></a><a href="home-assistant.md"><img src="assets/ha.svg" width="40" height="40" alt=""><br><b>Home Assistant</b></a><br><sub>17 apps + legacy</sub></td>
 <td width="290" align="center" valign="top"><a name="desktop-and-windows"></a><a href="desktop.md"><img src="assets/pc.svg" width="40" height="40" alt=""><br><b>Desktop</b></a><br><sub>Windows, Linux, macOS</sub></td>
-<td width="290" align="center" valign="top"><a name="android"></a><a href="android.md"><img src="assets/android.svg" width="40" height="40" alt=""><br><b>Android</b></a><br><sub>Phones and tablets</sub></td>
+<td width="290" align="center" valign="top"><a name="android"></a><a href="android.md"><img src="assets/android.svg" width="40" height="40" alt=""><br><b>Android</b></a><br><sub>8 apps · Phones and tablets</sub></td>
 </tr>
 <tr>
 <td width="290" align="center" valign="top"><a name="esp32"></a><a href="esp32.md"><img src="assets/esp.svg" width="40" height="40" alt=""><br><b>ESP32</b></a><br><sub>7 devices</sub></td>
@@ -44,7 +44,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 
 ### Quick links
 
-[Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons) · [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) · [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) · [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) · [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) · [Formula Student](https://github.com/Jirkas-prog/formula-telemetry)
+[Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons) · [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) · [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) · [Install Knowledge the APP](https://github.com/Jirkas-prog/install-knowledge-android) · [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) · [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) · [Formula Student](https://github.com/Jirkas-prog/formula-telemetry)
 
 <a name="linux"></a>
 
