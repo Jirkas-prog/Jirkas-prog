@@ -37,6 +37,7 @@ Choose a category for previews and installation guides, or open a project direct
 
 | Project | What it does |
 | --- | --- |
+| [WebDeck](https://github.com/Jirkas-prog/webdeck) | Preview local Vite and HTML sites, inspect Git changes and compare two designs with a slider. |
 | [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) | Save Windows desktop layouts, reserve space for new shortcuts and restore icons from the tray. |
 | [Laptop Power](https://github.com/Jirkas-prog/laptop-power) | Compare battery draw across two Windows workloads and export readings to CSV. |
 | [OrcaBridge](https://github.com/Jirkas-prog/orca-bridge) | Review sliced OrcaSlicer plates in Bambu Connect for a P1S with a 0.4 mm nozzle. |

@@ -25,6 +25,14 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/Jirkas-prog/webdeck"><img align="left" src="assets/webdeck.png" width="300" alt="WebDeck slider comparing two versions of a sample website"></a>
+<a href="https://github.com/Jirkas-prog/webdeck"><b>WebDeck</b></a> · <sub>Windows x64 · English / Čeština</sub>
+<p>Which commit changed the layout? Preview a local site, pick a revision and drag the divider to compare designs. Your working files and Git branch stay in place.</p>
+<a href="https://github.com/Jirkas-prog/webdeck/releases/download/v1.3.0/WebDeck-Setup.exe">Download setup</a> · <a href="https://github.com/Jirkas-prog/webdeck/releases/tag/v1.3.0">MSI, ZIP &amp; checksums</a> · <a href="https://github.com/Jirkas-prog/webdeck/blob/main/docs/USER-GUIDE.md">User guide</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/desktop-guardian"><img src="assets/desktop-guardian.png" width="460" alt="Desktop Guardian showing the saved layout and the area for new icons"></a><br>
 <a href="https://github.com/Jirkas-prog/desktop-guardian"><b>Desktop Guardian</b></a> · <sub>Windows x64</sub>
@@ -66,7 +74,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 
 ### Quick links
 
-[Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) · [Laptop Power](https://github.com/Jirkas-prog/laptop-power) · [OrcaBridge](https://github.com/Jirkas-prog/orca-bridge) · [Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons) · [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) · [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) · [Install Knowledge the APP](https://github.com/Jirkas-prog/install-knowledge-android) · [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) · [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) · [Formula Student](https://github.com/Jirkas-prog/formula-telemetry)
+[WebDeck](https://github.com/Jirkas-prog/webdeck) · [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) · [Laptop Power](https://github.com/Jirkas-prog/laptop-power) · [OrcaBridge](https://github.com/Jirkas-prog/orca-bridge) · [Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons) · [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) · [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) · [Install Knowledge the APP](https://github.com/Jirkas-prog/install-knowledge-android) · [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) · [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) · [Formula Student](https://github.com/Jirkas-prog/formula-telemetry)
 
 <a name="linux"></a>
 
