@@ -29,13 +29,21 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 <a href="https://github.com/Jirkas-prog/desktop-guardian"><img src="assets/desktop-guardian.png" width="460" alt="Desktop Guardian showing the saved layout and the area for new icons"></a><br>
 <a href="https://github.com/Jirkas-prog/desktop-guardian"><b>Desktop Guardian</b></a> · <sub>Windows x64</sub>
 <p>Keep your shortcuts in familiar places when you change displays. Reserve a corner for new icons and restore your layout from the tray.</p>
-<a href="https://github.com/Jirkas-prog/desktop-guardian/releases/download/v2.7.0/DesktopGuardian-2.7.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/desktop-guardian/releases/tag/v2.7.0">Release &amp; checksum</a>
+<a href="https://github.com/Jirkas-prog/desktop-guardian/releases/download/v2.7.1/DesktopGuardian-2.7.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/desktop-guardian/releases/tag/v2.7.1">Release &amp; checksum</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/laptop-power"><img src="assets/laptop-power.png" width="460" alt="Laptop Power showing battery draw, estimated runtime and drive activity"></a><br>
 <a href="https://github.com/Jirkas-prog/laptop-power"><b>Laptop Power</b></a> · <sub>Windows x64</sub>
 <p>How much battery life does a brighter screen cost? Compare two sessions, see the change in watts and save the results as CSV.</p>
-<a href="https://github.com/Jirkas-prog/laptop-power/releases/download/v2.3.0/LaptopPower-2.3.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/laptop-power/releases/tag/v2.3.0">Release &amp; checksum</a>
+<a href="https://github.com/Jirkas-prog/laptop-power/releases/download/v2.3.1/LaptopPower-2.3.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/laptop-power/releases/tag/v2.3.1">Release &amp; checksum</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/Jirkas-prog/orca-bridge"><img align="left" src="assets/orca-bridge.png" width="300" alt="OrcaBridge setup for OrcaSlicer and Bambu Connect"></a>
+<a href="https://github.com/Jirkas-prog/orca-bridge"><b>OrcaBridge</b></a> · <sub>Windows x64</sub>
+<p>Slice in OrcaSlicer, then check the plate and spools in Bambu Connect before printing. The English and Czech setup guide walks you through the plugin for a Bambu Lab P1S with a 0.4 mm nozzle.</p>
+<a href="https://github.com/Jirkas-prog/orca-bridge/releases/download/v1.0.0/OrcaBridge-Setup.exe">Download setup</a> · <a href="https://github.com/Jirkas-prog/orca-bridge/releases/tag/v1.0.0">Release &amp; checksums</a> · <a href="https://github.com/Jirkas-prog/orca-bridge/blob/main/docs/USER-GUIDE.md">User guide</a>
 </td>
 </tr>
 <tr>
@@ -58,7 +66,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 
 ### Quick links
 
-[Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) · [Laptop Power](https://github.com/Jirkas-prog/laptop-power) · [Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons) · [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) · [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) · [Install Knowledge the APP](https://github.com/Jirkas-prog/install-knowledge-android) · [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) · [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) · [Formula Student](https://github.com/Jirkas-prog/formula-telemetry)
+[Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) · [Laptop Power](https://github.com/Jirkas-prog/laptop-power) · [OrcaBridge](https://github.com/Jirkas-prog/orca-bridge) · [Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons) · [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) · [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) · [Install Knowledge the APP](https://github.com/Jirkas-prog/install-knowledge-android) · [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) · [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) · [Formula Student](https://github.com/Jirkas-prog/formula-telemetry)
 
 <a name="linux"></a>
 
