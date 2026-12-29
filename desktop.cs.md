@@ -9,6 +9,20 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/desktop-guardian"><img src="assets/desktop-guardian.png" width="460" alt="Desktop Guardian showing the saved layout and the area for new icons"></a><br>
+<a href="https://github.com/Jirkas-prog/desktop-guardian"><b>Desktop Guardian</b></a> · <sub>Windows x64</sub>
+<p>Keep your shortcuts in familiar places when you change displays. Reserve a corner for new icons and restore your layout from the tray.</p>
+<a href="https://github.com/Jirkas-prog/desktop-guardian/releases/download/v2.6.1/DesktopGuardian-2.6.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/desktop-guardian/releases/tag/v2.6.1">Release &amp; checksum</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/laptop-power"><img src="assets/laptop-power.png" width="460" alt="Laptop Power showing battery draw, estimated runtime and drive activity"></a><br>
+<a href="https://github.com/Jirkas-prog/laptop-power"><b>Laptop Power</b></a> · <sub>Windows x64</sub>
+<p>How much battery life does a brighter screen cost? Compare two sessions, see the change in watts and save the results as CSV.</p>
+<a href="https://github.com/Jirkas-prog/laptop-power/releases/download/v2.2.1/LaptopPower-2.2.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/laptop-power/releases/tag/v2.2.1">Release &amp; checksum</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/workflow-media"><img src="assets/workflow-media.webp" width="460" alt="WorkFlow Media · Illustration"></a><br><a href="https://github.com/Jirkas-prog/workflow-media"><b>WorkFlow Media</b></a> · <sub>Illustration</sub><p>Queue downloads and organize a local media library. Windows has a portable EXE. Linux builds from source.</p><a href="https://github.com/Jirkas-prog/workflow-media/releases/latest/download/WorkFlow-Media-Windows-x64.exe">Windows EXE</a> · <a href="https://github.com/Jirkas-prog/workflow-media/blob/main/BUILD-LINUX.md">Build on Linux</a> · <a href="https://github.com/Jirkas-prog/workflow-media/releases/latest">Releases</a>
 </td>
 <td width="50%" valign="top">

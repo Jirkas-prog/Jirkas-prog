@@ -37,6 +37,8 @@ Choose a category for previews and installation guides, or open a project direct
 
 | Project | What it does |
 | --- | --- |
+| [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) | Save Windows desktop layouts, reserve space for new shortcuts and restore icons from the tray. |
+| [Laptop Power](https://github.com/Jirkas-prog/laptop-power) | Compare battery draw across two Windows workloads and export readings to CSV. |
 | [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) | Queue downloads and organize a local media library. Windows has a portable EXE. Linux builds from source. |
 | [CoolTakt](https://github.com/Jirkas-prog/workflow-thermal-control) | Adjust laptop performance as CPU and battery temperatures change. Windows preview. |
 | [Jirka Store](store.md) | Browse apps on Windows, Linux and macOS. Dock and Workspace are available in English and Czech. |
