@@ -43,7 +43,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 <a href="https://github.com/Jirkas-prog/orca-bridge"><img align="left" src="assets/orca-bridge.png" width="300" alt="OrcaBridge setup for OrcaSlicer and Bambu Connect"></a>
 <a href="https://github.com/Jirkas-prog/orca-bridge"><b>OrcaBridge</b></a> · <sub>Windows x64</sub>
 <p>Slice in OrcaSlicer, then check the plate and spools in Bambu Connect before printing. The English and Czech setup guide walks you through the plugin for a Bambu Lab P1S with a 0.4 mm nozzle.</p>
-<a href="https://github.com/Jirkas-prog/orca-bridge/releases/download/v1.0.0/OrcaBridge-Setup.exe">Download setup</a> · <a href="https://github.com/Jirkas-prog/orca-bridge/releases/tag/v1.0.0">Release &amp; checksums</a> · <a href="https://github.com/Jirkas-prog/orca-bridge/blob/main/docs/USER-GUIDE.md">User guide</a>
+<a href="https://github.com/Jirkas-prog/orca-bridge/releases/download/v1.0.1/OrcaBridge-Setup.exe">Download setup</a> · <a href="https://github.com/Jirkas-prog/orca-bridge/releases/tag/v1.0.1">Release &amp; checksums</a> · <a href="https://github.com/Jirkas-prog/orca-bridge/blob/main/docs/USER-GUIDE.md">User guide</a>
 </td>
 </tr>
 <tr>
