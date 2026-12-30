@@ -11,30 +11,30 @@
 <td colspan="2" valign="top">
 <a href="https://github.com/Jirkas-prog/webdeck"><img align="left" src="assets/webdeck.png" width="300" alt="WebDeck project library in dark blue"></a>
 <a href="https://github.com/Jirkas-prog/webdeck"><b>WebDeck</b></a> · <sub>Windows x64 · English / Čeština</sub>
-<p>Run local Vite and HTML sites, then drag a slider to compare Git revisions. Dark mode keeps the original colors of your site and snapshots.</p>
-<a href="https://github.com/Jirkas-prog/webdeck/releases/download/v1.5.0/WebDeck-Setup.exe">Download setup</a> · <a href="https://github.com/Jirkas-prog/webdeck/releases/tag/v1.5.0">MSI, ZIP &amp; checksums</a> · <a href="https://github.com/Jirkas-prog/webdeck/blob/main/docs/USER-GUIDE.md">User guide</a>
+<p>Run local Vite and HTML sites, then drag a slider to compare Git revisions. Keep your project list, ports and favorite commits across updates.</p>
+<a href="https://github.com/Jirkas-prog/webdeck/releases/download/v1.6.0/WebDeck-Setup.exe">Download setup</a> · <a href="https://github.com/Jirkas-prog/webdeck/releases/tag/v1.6.0">MSI, ZIP &amp; checksums</a> · <a href="https://github.com/Jirkas-prog/webdeck/blob/main/docs/USER-GUIDE.md">User guide</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/desktop-guardian"><img src="assets/desktop-guardian.png" width="460" alt="Desktop Guardian display layouts in dark mode"></a><br>
 <a href="https://github.com/Jirkas-prog/desktop-guardian"><b>Desktop Guardian</b></a> · <sub>Windows x64</sub>
-<p>Save a layout for each monitor setup and rotation. Choose a wallpaper per screen and let the controls follow the Windows theme.</p>
-<a href="https://github.com/Jirkas-prog/desktop-guardian/releases/download/v2.9.0/DesktopGuardian-2.9.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/desktop-guardian/releases/tag/v2.9.0">Release &amp; checksum</a>
+<p>Save icon layouts for each monitor setup and rotation. Choose a wallpaper per display and recover profiles and undo history from a local database.</p>
+<a href="https://github.com/Jirkas-prog/desktop-guardian/releases/download/v2.10.0/DesktopGuardian-2.10.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/desktop-guardian/releases/tag/v2.10.0">Release &amp; checksum</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/laptop-power"><img src="assets/laptop-power.png" width="460" alt="Laptop Power battery dashboard in dark mode"></a><br>
 <a href="https://github.com/Jirkas-prog/laptop-power"><b>Laptop Power</b></a> · <sub>Windows x64</sub>
-<p>Compare the battery draw of two tasks in a light or dark dashboard. Check the difference in watts and export your readings to CSV.</p>
-<a href="https://github.com/Jirkas-prog/laptop-power/releases/download/v2.4.0/LaptopPower-2.4.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/laptop-power/releases/tag/v2.4.0">Release &amp; checksum</a>
+<p>Compare battery draw across two tasks. Reopen up to six hours of readings after a restart and export the chart data to CSV.</p>
+<a href="https://github.com/Jirkas-prog/laptop-power/releases/download/v2.5.0/LaptopPower-2.5.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/laptop-power/releases/tag/v2.5.0">Release &amp; checksum</a>
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 <a href="https://github.com/Jirkas-prog/orca-bridge"><img align="left" src="assets/orca-bridge.png" width="300" alt="OrcaBridge settings in dark blue"></a>
 <a href="https://github.com/Jirkas-prog/orca-bridge"><b>OrcaBridge</b></a> · <sub>Windows x64</sub>
-<p>Set up the OrcaSlicer plugin for a Bambu Lab P1S with a 0.4 mm nozzle in a light or dark wizard. Review the plate and confirm spools in Bambu Connect before printing.</p>
-<a href="https://github.com/Jirkas-prog/orca-bridge/releases/download/v1.1.0/OrcaBridge-Setup.exe">Download setup</a> · <a href="https://github.com/Jirkas-prog/orca-bridge/releases/tag/v1.1.0">Release &amp; checksums</a> · <a href="https://github.com/Jirkas-prog/orca-bridge/blob/main/docs/USER-GUIDE.md">User guide</a>
+<p>Set up the OrcaSlicer plugin for a Bambu Lab P1S with a 0.4 mm nozzle. Resume the wizard after an update and confirm spools and printing in Bambu Connect.</p>
+<a href="https://github.com/Jirkas-prog/orca-bridge/releases/download/v1.2.0/OrcaBridge-Setup.exe">Download setup</a> · <a href="https://github.com/Jirkas-prog/orca-bridge/releases/tag/v1.2.0">Release &amp; checksums</a> · <a href="https://github.com/Jirkas-prog/orca-bridge/blob/main/docs/USER-GUIDE.md">User guide</a>
 </td>
 </tr>
 <tr>

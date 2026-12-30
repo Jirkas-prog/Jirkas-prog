@@ -37,10 +37,10 @@ Choose a category for previews and installation guides, or open a project direct
 
 | Project | What it does |
 | --- | --- |
-| [WebDeck](https://github.com/Jirkas-prog/webdeck) | Run local Vite and HTML sites, then drag a slider to compare Git revisions. Dark mode keeps the original colors of your site and snapshots. |
-| [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) | Save a layout for each monitor setup and rotation. Choose a wallpaper per screen and let the controls follow the Windows theme. |
-| [Laptop Power](https://github.com/Jirkas-prog/laptop-power) | Compare the battery draw of two tasks in a light or dark dashboard. Check the difference in watts and export your readings to CSV. |
-| [OrcaBridge](https://github.com/Jirkas-prog/orca-bridge) | Set up the OrcaSlicer plugin for a Bambu Lab P1S with a 0.4 mm nozzle in a light or dark wizard. Review the plate and confirm spools in Bambu Connect before printing. |
+| [WebDeck](https://github.com/Jirkas-prog/webdeck) | Run local Vite and HTML sites, then drag a slider to compare Git revisions. Keep your project list, ports and favorite commits across updates. |
+| [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) | Save icon layouts for each monitor setup and rotation. Choose a wallpaper per display and recover profiles and undo history from a local database. |
+| [Laptop Power](https://github.com/Jirkas-prog/laptop-power) | Compare battery draw across two tasks. Reopen up to six hours of readings after a restart and export the chart data to CSV. |
+| [OrcaBridge](https://github.com/Jirkas-prog/orca-bridge) | Set up the OrcaSlicer plugin for a Bambu Lab P1S with a 0.4 mm nozzle. Resume the wizard after an update and confirm spools and printing in Bambu Connect. |
 | [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) | Queue downloads and organize a local media library. Windows has a portable EXE. Linux builds from source. |
 | [CoolTakt](https://github.com/Jirkas-prog/workflow-thermal-control) | Adjust laptop performance as CPU and battery temperatures change. Windows preview. |
 | [Jirka Store](store.md) | Browse apps on Windows, Linux and macOS. Dock and Workspace are available in English and Czech. |
