@@ -34,10 +34,10 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/desktop-guardian"><img src="assets/desktop-guardian.png" width="460" alt="Desktop Guardian showing the saved layout and the area for new icons"></a><br>
+<a href="https://github.com/Jirkas-prog/desktop-guardian"><img src="assets/desktop-guardian.png" width="460" alt="Desktop Guardian with a landscape laptop and a portrait monitor"></a><br>
 <a href="https://github.com/Jirkas-prog/desktop-guardian"><b>Desktop Guardian</b></a> · <sub>Windows x64</sub>
-<p>Keep your shortcuts in familiar places when you change displays. Reserve a corner for new icons and restore your layout from the tray.</p>
-<a href="https://github.com/Jirkas-prog/desktop-guardian/releases/download/v2.7.1/DesktopGuardian-2.7.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/desktop-guardian/releases/tag/v2.7.1">Release &amp; checksum</a>
+<p>Keep a separate icon layout for each display setup. Choose a picture or color waves for each monitor and highlight new shortcuts where they appear.</p>
+<a href="https://github.com/Jirkas-prog/desktop-guardian/releases/download/v2.8.1/DesktopGuardian-2.8.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/desktop-guardian/releases/tag/v2.8.1">Release &amp; checksum</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/laptop-power"><img src="assets/laptop-power.png" width="460" alt="Laptop Power showing battery draw, estimated runtime and drive activity"></a><br>
