@@ -11,8 +11,8 @@
 <td colspan="2" valign="top">
 <a href="https://github.com/Jirkas-prog/webdeck"><img align="left" src="assets/webdeck.png" width="300" alt="WebDeck slider comparing two versions of a sample website"></a>
 <a href="https://github.com/Jirkas-prog/webdeck"><b>WebDeck</b></a> · <sub>Windows x64 · English / Čeština</sub>
-<p>Which commit changed the layout? Preview a local site, pick a revision and drag the divider to compare designs. Your working files and Git branch stay in place.</p>
-<a href="https://github.com/Jirkas-prog/webdeck/releases/download/v1.3.0/WebDeck-Setup.exe">Download setup</a> · <a href="https://github.com/Jirkas-prog/webdeck/releases/tag/v1.3.0">MSI, ZIP &amp; checksums</a> · <a href="https://github.com/Jirkas-prog/webdeck/blob/main/docs/USER-GUIDE.md">User guide</a>
+<p>Preview a local site in full screen, zoom in on a detail and drag the divider to compare revisions. The newest commits appear on the left. Your Git branch stays in place.</p>
+<a href="https://github.com/Jirkas-prog/webdeck/releases/download/v1.4.0/WebDeck-Setup.exe">Download setup</a> · <a href="https://github.com/Jirkas-prog/webdeck/releases/tag/v1.4.0">MSI, ZIP &amp; checksums</a> · <a href="https://github.com/Jirkas-prog/webdeck/blob/main/docs/USER-GUIDE.md">User guide</a>
 </td>
 </tr>
 <tr>
