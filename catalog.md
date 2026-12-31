@@ -37,11 +37,11 @@ Choose a category for previews and installation guides, or open a project direct
 
 | Project | What it does |
 | --- | --- |
-| [WebDeck](https://github.com/Jirkas-prog/webdeck) | Run local Vite and HTML sites, then drag a slider to compare Git revisions. Keep your project list, ports and favorite commits across updates. |
-| [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) | Preview landscape and portrait together for each monitor. Drag icons into a separate grid for each orientation, even when the display is disconnected. |
-| [Laptop Power](https://github.com/Jirkas-prog/laptop-power) | Check battery draw, runtime, chip power and disk activity at a glance. Explore six hours of readings and export a chart to CSV. |
-| [Jirka Launcher](https://github.com/Jirkas-prog/jirka-launcher) | Launch apps in pairs, switch rules per app and exchange portable packs. |
-| [OrcaBridge](https://github.com/Jirkas-prog/orca-bridge) | Set up the OrcaSlicer plugin for a Bambu Lab P1S with a 0.4 mm nozzle. Resume the wizard after an update and confirm spools and printing in Bambu Connect. |
+| [WebDeck](https://github.com/Jirkas-prog/webdeck) | Start and pause sites on project cards, browse the Git timeline and compare revisions with the snapshot slider. |
+| [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) | Edit landscape and portrait grids on one display card. Drag icons into place or prepare a profile for a disconnected monitor. |
+| [Laptop Power](https://github.com/Jirkas-prog/laptop-power) | Compare two power tests with their recorded curves, explore six hours of readings and export measurements to CSV. |
+| [Jirka Launcher](https://github.com/Jirkas-prog/jirka-launcher) | Search for apps, pair them with a companion and switch rules on each card. Review and share portable rule packs. |
+| [OrcaBridge](https://github.com/Jirkas-prog/orca-bridge) | Check the OrcaSlicer connection, follow the P1S setup guide and configure virtual AMS slots. Review each plate in Bambu Connect. |
 | [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) | Queue downloads and organize a local media library. Windows has a portable EXE. Linux builds from source. |
 | [CoolTakt](https://github.com/Jirkas-prog/workflow-thermal-control) | Adjust laptop performance as CPU and battery temperatures change. Windows preview. |
 | [Jirka Store](store.md) | Browse apps on Windows, Linux and macOS. Dock and Workspace are available in English and Czech. |

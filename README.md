@@ -26,40 +26,40 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 <table>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://github.com/Jirkas-prog/webdeck"><img align="left" src="assets/webdeck.png" width="300" alt="WebDeck project library in dark blue"></a>
+<a href="https://github.com/Jirkas-prog/webdeck"><img align="left" src="assets/webdeck.png" width="300" alt="WebDeck project library with illustrated site cards"></a>
 <a href="https://github.com/Jirkas-prog/webdeck"><b>WebDeck</b></a> · <sub>Windows x64 · English / Čeština</sub>
-<p>Run local Vite and HTML sites, then drag a slider to compare Git revisions. Keep your project list, ports and favorite commits across updates.</p>
-<a href="https://github.com/Jirkas-prog/webdeck/releases/download/v1.6.0/WebDeck-Setup.exe">Download setup</a> · <a href="https://github.com/Jirkas-prog/webdeck/releases/tag/v1.6.0">MSI, ZIP &amp; checksums</a> · <a href="https://github.com/Jirkas-prog/webdeck/blob/main/docs/USER-GUIDE.md">User guide</a>
+<p>Start and pause sites on project cards, browse the Git timeline and compare revisions with the snapshot slider.</p>
+<a href="https://github.com/Jirkas-prog/webdeck/releases/download/v1.7.0/WebDeck-Setup.exe">Download setup</a> · <a href="https://github.com/Jirkas-prog/webdeck/releases/tag/v1.7.0">MSI, ZIP &amp; checksums</a> · <a href="https://github.com/Jirkas-prog/webdeck/blob/main/docs/USER-GUIDE.md">User guide</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/desktop-guardian"><img src="assets/desktop-guardian.png" width="460" alt="Desktop Guardian display layouts in dark mode"></a><br>
 <a href="https://github.com/Jirkas-prog/desktop-guardian"><b>Desktop Guardian</b></a> · <sub>Windows x64</sub>
-<p>Preview landscape and portrait together for each monitor. Drag icons into a separate grid for each orientation, even when the display is disconnected.</p>
-<a href="https://github.com/Jirkas-prog/desktop-guardian/releases/download/v2.11.0/DesktopGuardian-2.11.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/desktop-guardian/releases/tag/v2.11.0">Release &amp; checksum</a>
+<p>Edit landscape and portrait grids on one display card. Drag icons into place or prepare a profile for a disconnected monitor.</p>
+<a href="https://github.com/Jirkas-prog/desktop-guardian/releases/download/v2.12.0/DesktopGuardian-2.12.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/desktop-guardian/releases/tag/v2.12.0">Release &amp; checksum</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Jirkas-prog/laptop-power"><img src="assets/laptop-power.png" width="460" alt="Laptop Power battery dashboard in dark mode"></a><br>
+<a href="https://github.com/Jirkas-prog/laptop-power"><img src="assets/laptop-power.png" width="460" alt="Laptop Power with four interactive measurement cards"></a><br>
 <a href="https://github.com/Jirkas-prog/laptop-power"><b>Laptop Power</b></a> · <sub>Windows x64</sub>
-<p>Check battery draw, runtime, chip power and disk activity at a glance. Explore six hours of readings and export a chart to CSV.</p>
-<a href="https://github.com/Jirkas-prog/laptop-power/releases/download/v2.6.0/LaptopPower-2.6.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/laptop-power/releases/tag/v2.6.0">Release &amp; checksum</a>
+<p>Compare two power tests with their recorded curves, explore six hours of readings and export measurements to CSV.</p>
+<a href="https://github.com/Jirkas-prog/laptop-power/releases/download/v2.7.0/LaptopPower-2.7.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/laptop-power/releases/tag/v2.7.0">Release &amp; checksum</a>
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 <a href="https://github.com/Jirkas-prog/jirka-launcher"><img align="left" src="assets/jirka-launcher.png" width="300" alt="Jirka Launcher app cards"></a>
 <a href="https://github.com/Jirkas-prog/jirka-launcher"><b>Jirka Launcher</b></a> · <sub>Windows x64</sub>
-<p>Launch apps on their own or in pairs. Toggle rules on each card, review a pack before importing it and share your setup.</p>
-<a href="https://github.com/Jirkas-prog/jirka-launcher/releases/download/v1.5.0/JirkaLauncher-1.5.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/releases/tag/v1.5.0">Release &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/blob/main/docs/PACKS.md">Pack guide</a>
+<p>Search for apps, pair them with a companion and switch rules on each card. Review and share portable rule packs.</p>
+<a href="https://github.com/Jirkas-prog/jirka-launcher/releases/download/v1.6.0/JirkaLauncher-1.6.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/releases/tag/v1.6.0">Release &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/blob/main/docs/PACKS.md">Pack guide</a>
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://github.com/Jirkas-prog/orca-bridge"><img align="left" src="assets/orca-bridge.png" width="300" alt="OrcaBridge settings in dark blue"></a>
+<a href="https://github.com/Jirkas-prog/orca-bridge"><img align="left" src="assets/orca-bridge.png" width="300" alt="OrcaBridge setup and virtual AMS overview"></a>
 <a href="https://github.com/Jirkas-prog/orca-bridge"><b>OrcaBridge</b></a> · <sub>Windows x64</sub>
-<p>Set up the OrcaSlicer plugin for a Bambu Lab P1S with a 0.4 mm nozzle. Resume the wizard after an update and confirm spools and printing in Bambu Connect.</p>
-<a href="https://github.com/Jirkas-prog/orca-bridge/releases/download/v1.2.0/OrcaBridge-Setup.exe">Download setup</a> · <a href="https://github.com/Jirkas-prog/orca-bridge/releases/tag/v1.2.0">Release &amp; checksums</a> · <a href="https://github.com/Jirkas-prog/orca-bridge/blob/main/docs/USER-GUIDE.md">User guide</a>
+<p>Check the OrcaSlicer connection, follow the P1S setup guide and configure virtual AMS slots. Review each plate in Bambu Connect.</p>
+<a href="https://github.com/Jirkas-prog/orca-bridge/releases/download/v1.3.0/OrcaBridge-Setup.exe">Download setup</a> · <a href="https://github.com/Jirkas-prog/orca-bridge/releases/tag/v1.3.0">Release &amp; checksums</a> · <a href="https://github.com/Jirkas-prog/orca-bridge/blob/main/docs/USER-GUIDE.md">User guide</a>
 </td>
 </tr>
 <tr>
