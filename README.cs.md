@@ -36,14 +36,22 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/desktop-guardian"><img src="assets/desktop-guardian.png" width="460" alt="Desktop Guardian display layouts in dark mode"></a><br>
 <a href="https://github.com/Jirkas-prog/desktop-guardian"><b>Desktop Guardian</b></a> · <sub>Windows x64</sub>
-<p>Save icon layouts for each monitor setup and rotation. Choose a wallpaper per display and recover profiles and undo history from a local database.</p>
-<a href="https://github.com/Jirkas-prog/desktop-guardian/releases/download/v2.10.0/DesktopGuardian-2.10.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/desktop-guardian/releases/tag/v2.10.0">Release &amp; checksum</a>
+<p>Preview landscape and portrait together for each monitor. Drag icons into a separate grid for each orientation, even when the display is disconnected.</p>
+<a href="https://github.com/Jirkas-prog/desktop-guardian/releases/download/v2.11.0/DesktopGuardian-2.11.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/desktop-guardian/releases/tag/v2.11.0">Release &amp; checksum</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/laptop-power"><img src="assets/laptop-power.png" width="460" alt="Laptop Power battery dashboard in dark mode"></a><br>
 <a href="https://github.com/Jirkas-prog/laptop-power"><b>Laptop Power</b></a> · <sub>Windows x64</sub>
-<p>Compare battery draw across two tasks. Reopen up to six hours of readings after a restart and export the chart data to CSV.</p>
-<a href="https://github.com/Jirkas-prog/laptop-power/releases/download/v2.5.0/LaptopPower-2.5.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/laptop-power/releases/tag/v2.5.0">Release &amp; checksum</a>
+<p>Check battery draw, runtime, chip power and disk activity at a glance. Explore six hours of readings and export a chart to CSV.</p>
+<a href="https://github.com/Jirkas-prog/laptop-power/releases/download/v2.6.0/LaptopPower-2.6.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/laptop-power/releases/tag/v2.6.0">Release &amp; checksum</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/Jirkas-prog/jirka-launcher"><img align="left" src="assets/jirka-launcher.png" width="300" alt="Jirka Launcher app cards"></a>
+<a href="https://github.com/Jirkas-prog/jirka-launcher"><b>Jirka Launcher</b></a> · <sub>Windows x64</sub>
+<p>Launch apps on their own or in pairs. Toggle rules on each card, review a pack before importing it and share your setup.</p>
+<a href="https://github.com/Jirkas-prog/jirka-launcher/releases/download/v1.5.0/JirkaLauncher-1.5.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/releases/tag/v1.5.0">Release &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/blob/main/docs/PACKS.md">Pack guide</a>
 </td>
 </tr>
 <tr>
@@ -74,7 +82,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 
 ### Quick links
 
-[WebDeck](https://github.com/Jirkas-prog/webdeck) · [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) · [Laptop Power](https://github.com/Jirkas-prog/laptop-power) · [OrcaBridge](https://github.com/Jirkas-prog/orca-bridge) · [Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons) · [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) · [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) · [Install Knowledge the APP](https://github.com/Jirkas-prog/install-knowledge-android) · [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) · [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) · [Formula Student](https://github.com/Jirkas-prog/formula-telemetry)
+[WebDeck](https://github.com/Jirkas-prog/webdeck) · [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) · [Laptop Power](https://github.com/Jirkas-prog/laptop-power) · [Jirka Launcher](https://github.com/Jirkas-prog/jirka-launcher) · [OrcaBridge](https://github.com/Jirkas-prog/orca-bridge) · [Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons) · [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) · [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) · [Install Knowledge the APP](https://github.com/Jirkas-prog/install-knowledge-android) · [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) · [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) · [Formula Student](https://github.com/Jirkas-prog/formula-telemetry)
 
 <a name="linux"></a>
 

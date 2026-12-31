@@ -38,8 +38,9 @@ Choose a category for previews and installation guides, or open a project direct
 | Project | What it does |
 | --- | --- |
 | [WebDeck](https://github.com/Jirkas-prog/webdeck) | Run local Vite and HTML sites, then drag a slider to compare Git revisions. Keep your project list, ports and favorite commits across updates. |
-| [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) | Save icon layouts for each monitor setup and rotation. Choose a wallpaper per display and recover profiles and undo history from a local database. |
-| [Laptop Power](https://github.com/Jirkas-prog/laptop-power) | Compare battery draw across two tasks. Reopen up to six hours of readings after a restart and export the chart data to CSV. |
+| [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) | Preview landscape and portrait together for each monitor. Drag icons into a separate grid for each orientation, even when the display is disconnected. |
+| [Laptop Power](https://github.com/Jirkas-prog/laptop-power) | Check battery draw, runtime, chip power and disk activity at a glance. Explore six hours of readings and export a chart to CSV. |
+| [Jirka Launcher](https://github.com/Jirkas-prog/jirka-launcher) | Launch apps in pairs, switch rules per app and exchange portable packs. |
 | [OrcaBridge](https://github.com/Jirkas-prog/orca-bridge) | Set up the OrcaSlicer plugin for a Bambu Lab P1S with a 0.4 mm nozzle. Resume the wizard after an update and confirm spools and printing in Bambu Connect. |
 | [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) | Queue downloads and organize a local media library. Windows has a portable EXE. Linux builds from source. |
 | [CoolTakt](https://github.com/Jirkas-prog/workflow-thermal-control) | Adjust laptop performance as CPU and battery temperatures change. Windows preview. |
