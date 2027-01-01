@@ -60,8 +60,8 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 <td colspan="2" valign="top">
 <a href="https://github.com/Jirkas-prog/jirka-launcher"><img align="left" src="assets/jirka-launcher.png" width="300" alt="Jirka Launcher app cards"></a>
 <a href="https://github.com/Jirkas-prog/jirka-launcher"><b>Jirka Launcher</b></a> · <sub>Windows x64</sub>
-<p>Set the order in which apps start and close, review local scripts and manage 3DEXPERIENCE R2027x sessions.</p>
-<a href="https://github.com/Jirkas-prog/jirka-launcher/releases/download/v1.7.1/JirkaLauncher-1.7.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/releases/tag/v1.7.1">Release &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/blob/main/docs/AUTOMATION.md">Setup guide</a>
+<p>Pick desktop and Microsoft Store apps from one list, launch them together and choose what closes with the last window.</p>
+<a href="https://github.com/Jirkas-prog/jirka-launcher/releases/download/v1.8.0/JirkaLauncher-1.8.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/releases/tag/v1.8.0">Release &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher#first-launch">Setup guide</a>
 </td>
 </tr>
 <tr>
