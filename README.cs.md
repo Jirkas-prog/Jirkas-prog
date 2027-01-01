@@ -47,7 +47,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 <a href="https://github.com/Jirkas-prog/desktop-guardian"><img src="assets/desktop-guardian.png" width="460" alt="Desktop Guardian display layouts in dark mode"></a><br>
 <a href="https://github.com/Jirkas-prog/desktop-guardian"><b>Desktop Guardian</b></a> · <sub>Windows x64</sub>
 <p>Edit landscape and portrait grids on one display card. Drag icons into place or prepare a profile for a disconnected monitor.</p>
-<a href="https://github.com/Jirkas-prog/desktop-guardian/releases/download/v2.12.1/DesktopGuardian-2.12.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/desktop-guardian/releases/tag/v2.12.1">Release &amp; checksum</a>
+<a href="https://github.com/Jirkas-prog/desktop-guardian/releases/download/v2.12.3/DesktopGuardian-2.12.3-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/desktop-guardian/releases/tag/v2.12.3">Release &amp; checksum</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/laptop-power"><img src="assets/laptop-power.png" width="460" alt="Laptop Power with four interactive measurement cards"></a><br>
