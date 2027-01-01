@@ -40,11 +40,11 @@ Choose a category for previews and installation guides, or open a project direct
 | [WebDeck](https://github.com/Jirkas-prog/webdeck) | Start and pause sites on project cards, browse the Git timeline and compare revisions with the snapshot slider. |
 | [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) | Edit landscape and portrait grids on one display card. Drag icons into place or prepare a profile for a disconnected monitor. |
 | [Laptop Power](https://github.com/Jirkas-prog/laptop-power) | Compare two power tests with their recorded curves, explore six hours of readings and export measurements to CSV. |
-| [Jirka Launcher](https://github.com/Jirkas-prog/jirka-launcher) | Search for apps, pair them with a companion and switch rules on each card. Review and share portable rule packs. |
+| [Jirka Launcher](https://github.com/Jirkas-prog/jirka-launcher) | Set the order in which apps start and close, review local scripts and manage 3DEXPERIENCE R2027x sessions. |
 | [OrcaBridge](https://github.com/Jirkas-prog/orca-bridge) | Check the OrcaSlicer connection, follow the P1S setup guide and configure virtual AMS slots. Review each plate in Bambu Connect. |
 | [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) | Queue downloads and organize a local media library. Windows has a portable EXE. Linux builds from source. |
 | [CoolTakt](https://github.com/Jirkas-prog/workflow-thermal-control) | Adjust laptop performance as CPU and battery temperatures change. Windows preview. |
-| [Jirka Store](store.md) | Browse apps on Windows, Linux and macOS. Dock and Workspace are available in English and Czech. |
+| [Jirka Hub](store.md) | Install, update and remove Windows apps. Add shortcuts from the card menu. Downloads for Linux and macOS are also available. |
 | [Immich Expander · Windows](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/windows) | Encode Immich videos on Windows 10 or 11 x64 using the GPU or CPU. |
 | [Immich Expander · Linux](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/linux) | Terminal encoder for x86-64 or ARM64 with NVENC, VA-API and software x264. |
 | [Immich Expander · macOS](https://github.com/Jirkas-prog/immich-expander-clients/tree/main/macos) | Terminal encoder for Apple silicon and Intel Macs using libx264. |

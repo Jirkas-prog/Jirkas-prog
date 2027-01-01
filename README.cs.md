@@ -6,6 +6,8 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 
 <a href="store.md"><img src="assets/store-install-en.webp" width="100%" alt="Install Jirka Store"></a>
 
+**[Jirka Hub 2.8.6 for Windows](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.6/JirkaHub-Setup.exe)** · [Other devices](store.md) · [Release notes](https://github.com/Jirkas-prog/jirka-store/releases/tag/v2.8.6)
+
 <table>
 <tr>
 <td width="290" align="center" valign="top"><a name="home-assistant"></a><a href="home-assistant.md"><img src="assets/ha.svg" width="40" height="40" alt=""><br><b>Home Assistant</b></a><br><sub>17 apps + legacy</sub></td>
@@ -50,8 +52,8 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 <td colspan="2" valign="top">
 <a href="https://github.com/Jirkas-prog/jirka-launcher"><img align="left" src="assets/jirka-launcher.png" width="300" alt="Jirka Launcher app cards"></a>
 <a href="https://github.com/Jirkas-prog/jirka-launcher"><b>Jirka Launcher</b></a> · <sub>Windows x64</sub>
-<p>Search for apps, pair them with a companion and switch rules on each card. Review and share portable rule packs.</p>
-<a href="https://github.com/Jirkas-prog/jirka-launcher/releases/download/v1.6.0/JirkaLauncher-1.6.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/releases/tag/v1.6.0">Release &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/blob/main/docs/PACKS.md">Pack guide</a>
+<p>Set the order in which apps start and close, review local scripts and manage 3DEXPERIENCE R2027x sessions.</p>
+<a href="https://github.com/Jirkas-prog/jirka-launcher/releases/download/v1.7.1/JirkaLauncher-1.7.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/releases/tag/v1.7.1">Release &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/blob/main/docs/AUTOMATION.md">Setup guide</a>
 </td>
 </tr>
 <tr>

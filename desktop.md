@@ -33,8 +33,8 @@
 <td colspan="2" valign="top">
 <a href="https://github.com/Jirkas-prog/jirka-launcher"><img align="left" src="assets/jirka-launcher.png" width="300" alt="Jirka Launcher app cards"></a>
 <a href="https://github.com/Jirkas-prog/jirka-launcher"><b>Jirka Launcher</b></a> · <sub>Windows x64</sub>
-<p>Search for apps, pair them with a companion and switch rules on each card. Review and share portable rule packs.</p>
-<a href="https://github.com/Jirkas-prog/jirka-launcher/releases/download/v1.6.0/JirkaLauncher-1.6.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/releases/tag/v1.6.0">Release &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/blob/main/docs/PACKS.md">Pack guide</a>
+<p>Set the order in which apps start and close, review local scripts and manage 3DEXPERIENCE R2027x sessions.</p>
+<a href="https://github.com/Jirkas-prog/jirka-launcher/releases/download/v1.7.1/JirkaLauncher-1.7.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/releases/tag/v1.7.1">Release &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/jirka-launcher/blob/main/docs/AUTOMATION.md">Setup guide</a>
 </td>
 </tr>
 <tr>
@@ -55,7 +55,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="store.md"><img src="assets/jirka-store.webp" width="460" alt="Jirka Store 2.3.0 on Windows, Dock view"></a><br><a href="store.md"><b>Jirka Store 2.3.0</b></a> · <sub>Windows, Linux, macOS</sub><p>Browse in English or Czech. Switch between Dock icons and a Workspace list with previews. Both layouts share your favorites.</p><a href="store.md">Choose your device</a> · <a href="https://github.com/Jirkas-prog/jirka-store/blob/main/catalog/desktop.json">Catalog JSON</a>
+<a href="store.md"><img src="assets/jirka-hub-windows.png" width="460" alt="Jirka Hub shortcuts menu"></a><br><a href="store.md"><b>Jirka Hub 2.8.6</b></a> · <sub>Windows x64</sub><p>Install or update apps, follow downloads and add a desktop shortcut from the card menu.</p><a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.6/JirkaHub-Setup.exe">Install for Windows</a> · <a href="store.md">Other devices</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/freecad-fusion"><img src="assets/freecad-fusion.webp" width="460" alt="FreeCAD Fusion · Screenshot"></a><br><a href="https://github.com/Jirkas-prog/freecad-fusion"><b>FreeCAD Fusion</b></a> · <sub>Screenshot</sub><p>Add the FusionFlow ribbon, model tree and timeline to desktop FreeCAD.</p><a href="https://github.com/Jirkas-prog/freecad-fusion/releases/latest/download/FusionFlow-addon.zip">ZIP</a> · <a href="https://github.com/Jirkas-prog/freecad-fusion/releases">Releases</a>
