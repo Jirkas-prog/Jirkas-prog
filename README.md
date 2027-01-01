@@ -30,8 +30,8 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 <td colspan="2" valign="top">
 <a href="https://github.com/Jirkas-prog/diskrest"><img align="left" src="assets/diskrest.png" width="300" alt="DiskRest drive cards showing online and offline disks"></a>
 <a href="https://github.com/Jirkas-prog/diskrest"><b>DiskRest</b></a> · <sub>Windows x64 · English / Čeština</sub>
-<p>Take a secondary drive offline without unplugging it. Reconnect it when you need your files, or request a spindle stop on supported USB hard drives.</p>
-<a href="https://github.com/Jirkas-prog/diskrest/releases/download/v0.1.1/DiskRest-0.1.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/diskrest/releases/tag/v0.1.1">Demo &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/diskrest/blob/main/docs/User%20Guide.txt">User guide</a>
+<p>Compare live transfers, check drive health and take data disks offline or reconnect them from the Windows tray.</p>
+<a href="https://github.com/Jirkas-prog/diskrest/releases/download/v0.2.0/DiskRest-0.2.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/diskrest/releases/tag/v0.2.0">Demo &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/diskrest/blob/main/docs/User%20Guide.txt">User guide</a>
 </td>
 </tr>
 <tr>
