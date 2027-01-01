@@ -31,7 +31,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 <a href="https://github.com/Jirkas-prog/diskrest"><img align="left" src="assets/diskrest.png" width="300" alt="DiskRest drive cards showing online and offline disks"></a>
 <a href="https://github.com/Jirkas-prog/diskrest"><b>DiskRest</b></a> · <sub>Windows x64 · English / Čeština</sub>
 <p>Compare live transfers, check drive health and take data disks offline or reconnect them from the Windows tray.</p>
-<a href="https://github.com/Jirkas-prog/diskrest/releases/download/v0.3.0/DiskRest-0.3.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/diskrest/releases/tag/v0.3.0">Demo &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/diskrest/blob/main/docs/User%20Guide.txt">User guide</a>
+<a href="https://github.com/Jirkas-prog/diskrest/releases/download/v0.3.1/DiskRest-0.3.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/diskrest/releases/tag/v0.3.1">Demo &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/diskrest/blob/main/docs/User%20Guide.txt">User guide</a>
 </td>
 </tr>
 <tr>
