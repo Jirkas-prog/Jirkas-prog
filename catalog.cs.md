@@ -37,6 +37,7 @@ Choose a category for previews and installation guides, or open a project direct
 
 | Project | What it does |
 | --- | --- |
+| [DiskRest](https://github.com/Jirkas-prog/diskrest) | Disconnect and reconnect secondary drives in Windows and request spindle stop on supported USB hard drives. |
 | [WebDeck](https://github.com/Jirkas-prog/webdeck) | Start and pause sites on project cards, browse the Git timeline and compare revisions with the snapshot slider. |
 | [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) | Edit landscape and portrait grids on one display card. Drag icons into place or prepare a profile for a disconnected monitor. |
 | [Laptop Power](https://github.com/Jirkas-prog/laptop-power) | Compare two power tests with their recorded curves, explore six hours of readings and export measurements to CSV. |

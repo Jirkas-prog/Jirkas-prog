@@ -28,6 +28,14 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 <table>
 <tr>
 <td colspan="2" valign="top">
+<a href="https://github.com/Jirkas-prog/diskrest"><img align="left" src="assets/diskrest.png" width="300" alt="DiskRest drive cards showing online and offline disks"></a>
+<a href="https://github.com/Jirkas-prog/diskrest"><b>DiskRest</b></a> · <sub>Windows x64 · English / Čeština</sub>
+<p>Take a secondary drive offline without unplugging it. Reconnect it when you need your files, or request a spindle stop on supported USB hard drives.</p>
+<a href="https://github.com/Jirkas-prog/diskrest/releases/download/v0.1.0/DiskRest-0.1.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/diskrest/releases/tag/v0.1.0">Demo &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/diskrest/blob/main/docs/User%20Guide.txt">User guide</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <a href="https://github.com/Jirkas-prog/webdeck"><img align="left" src="assets/webdeck.png" width="300" alt="WebDeck project library with illustrated site cards"></a>
 <a href="https://github.com/Jirkas-prog/webdeck"><b>WebDeck</b></a> · <sub>Windows x64 · English / Čeština</sub>
 <p>Start and pause sites on project cards, browse the Git timeline and compare revisions with the snapshot slider.</p>
@@ -84,7 +92,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 
 ### Quick links
 
-[WebDeck](https://github.com/Jirkas-prog/webdeck) · [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) · [Laptop Power](https://github.com/Jirkas-prog/laptop-power) · [Jirka Launcher](https://github.com/Jirkas-prog/jirka-launcher) · [OrcaBridge](https://github.com/Jirkas-prog/orca-bridge) · [Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons) · [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) · [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) · [Install Knowledge the APP](https://github.com/Jirkas-prog/install-knowledge-android) · [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) · [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) · [Formula Student](https://github.com/Jirkas-prog/formula-telemetry)
+[DiskRest](https://github.com/Jirkas-prog/diskrest) · [WebDeck](https://github.com/Jirkas-prog/webdeck) · [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) · [Laptop Power](https://github.com/Jirkas-prog/laptop-power) · [Jirka Launcher](https://github.com/Jirkas-prog/jirka-launcher) · [OrcaBridge](https://github.com/Jirkas-prog/orca-bridge) · [Home Assistant](https://github.com/Jirkas-prog/home-assistant-addons) · [WorkFlow Media](https://github.com/Jirkas-prog/workflow-media) · [Craft Hub](https://github.com/Jirkas-prog/artcraft_android) · [Install Knowledge the APP](https://github.com/Jirkas-prog/install-knowledge-android) · [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) · [FreeCAD Fusion](https://github.com/Jirkas-prog/freecad-fusion) · [Formula Student](https://github.com/Jirkas-prog/formula-telemetry)
 
 <a name="linux"></a>
 
