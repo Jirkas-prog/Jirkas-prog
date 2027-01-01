@@ -31,7 +31,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 <a href="https://github.com/Jirkas-prog/diskrest"><img align="left" src="assets/diskrest.png" width="300" alt="DiskRest drive cards showing online and offline disks"></a>
 <a href="https://github.com/Jirkas-prog/diskrest"><b>DiskRest</b></a> · <sub>Windows x64 · English / Čeština</sub>
 <p>Compare live transfers, check drive health and take data disks offline or reconnect them from the Windows tray.</p>
-<a href="https://github.com/Jirkas-prog/diskrest/releases/download/v0.3.1/DiskRest-0.3.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/diskrest/releases/tag/v0.3.1">Demo &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/diskrest/blob/main/docs/User%20Guide.txt">User guide</a>
+<a href="https://github.com/Jirkas-prog/diskrest/releases/download/v0.4.0/DiskRest-0.4.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/diskrest/releases/tag/v0.4.0">Demo &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/diskrest/blob/main/docs/User%20Guide.txt">User guide</a>
 </td>
 </tr>
 <tr>
@@ -53,7 +53,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 <a href="https://github.com/Jirkas-prog/laptop-power"><img src="assets/laptop-power.png" width="460" alt="Laptop Power with four interactive measurement cards"></a><br>
 <a href="https://github.com/Jirkas-prog/laptop-power"><b>Laptop Power</b></a> · <sub>Windows x64</sub>
 <p>Compare two power tests with their recorded curves, explore six hours of readings and export measurements to CSV.</p>
-<a href="https://github.com/Jirkas-prog/laptop-power/releases/download/v2.8.0/LaptopPower-2.8.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/laptop-power/releases/tag/v2.8.0">Release &amp; checksum</a>
+<a href="https://github.com/Jirkas-prog/laptop-power/releases/download/v2.8.1/LaptopPower-2.8.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/laptop-power/releases/tag/v2.8.1">Release &amp; checksum</a>
 </td>
 </tr>
 <tr>
