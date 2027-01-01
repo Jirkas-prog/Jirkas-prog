@@ -45,7 +45,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 <a href="https://github.com/Jirkas-prog/laptop-power"><img src="assets/laptop-power.png" width="460" alt="Laptop Power with four interactive measurement cards"></a><br>
 <a href="https://github.com/Jirkas-prog/laptop-power"><b>Laptop Power</b></a> · <sub>Windows x64</sub>
 <p>Compare two power tests with their recorded curves, explore six hours of readings and export measurements to CSV.</p>
-<a href="https://github.com/Jirkas-prog/laptop-power/releases/download/v2.7.1/LaptopPower-2.7.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/laptop-power/releases/tag/v2.7.1">Release &amp; checksum</a>
+<a href="https://github.com/Jirkas-prog/laptop-power/releases/download/v2.8.0/LaptopPower-2.8.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/laptop-power/releases/tag/v2.8.0">Release &amp; checksum</a>
 </td>
 </tr>
 <tr>
