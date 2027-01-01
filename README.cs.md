@@ -6,7 +6,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 
 <a href="store.md"><img src="assets/store-install-en.webp" width="100%" alt="Install Jirka Store"></a>
 
-**[Jirka Hub 2.8.6 for Windows](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.6/JirkaHub-Setup.exe)** · [Other devices](store.md) · [Release notes](https://github.com/Jirkas-prog/jirka-store/releases/tag/v2.8.6)
+**[Jirka Hub 2.8.7 for Windows](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.7/JirkaHub-Setup.exe)** · [Other devices](store.md) · [Release notes](https://github.com/Jirkas-prog/jirka-store/releases/tag/v2.8.7)
 
 <table>
 <tr>
@@ -31,7 +31,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 <a href="https://github.com/Jirkas-prog/diskrest"><img align="left" src="assets/diskrest.png" width="300" alt="DiskRest drive cards showing online and offline disks"></a>
 <a href="https://github.com/Jirkas-prog/diskrest"><b>DiskRest</b></a> · <sub>Windows x64 · English / Čeština</sub>
 <p>Take a secondary drive offline without unplugging it. Reconnect it when you need your files, or request a spindle stop on supported USB hard drives.</p>
-<a href="https://github.com/Jirkas-prog/diskrest/releases/download/v0.1.0/DiskRest-0.1.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/diskrest/releases/tag/v0.1.0">Demo &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/diskrest/blob/main/docs/User%20Guide.txt">User guide</a>
+<a href="https://github.com/Jirkas-prog/diskrest/releases/download/v0.1.1/DiskRest-0.1.1-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/diskrest/releases/tag/v0.1.1">Demo &amp; checksum</a> · <a href="https://github.com/Jirkas-prog/diskrest/blob/main/docs/User%20Guide.txt">User guide</a>
 </td>
 </tr>
 <tr>

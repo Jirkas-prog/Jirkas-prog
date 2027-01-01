@@ -5,14 +5,14 @@
 Choose your device. Windows and Android downloads start right away. For Linux and Mac, choose your processor next.
 
 <p align="center">
-<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.6/JirkaHub-Setup.exe"><img src="assets/store-windows-button.webp" width="145" alt="Download the EXE for Windows 10 and 11 x64"></a>
+<a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.7/JirkaHub-Setup.exe"><img src="assets/store-windows-button.webp" width="145" alt="Download the EXE for Windows 10 and 11 x64"></a>
 <a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/JirkaStore-Android-1.0.6.apk"><img src="assets/store-android-button.webp" width="145" alt="Download the APK for an Android 7.0+ phone"></a>
 <a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/JirkaStore-Android-1.0.6.apk"><img src="assets/store-tablet-button.webp" width="145" alt="Download the APK for an Android 7.0+ tablet"></a>
 <a href="#linux"><img src="assets/store-linux-button.webp" width="145" alt="Linux · Choose a processor"></a>
 <a href="#mac"><img src="assets/store-mac-button.webp" width="145" alt="Mac · Choose a processor"></a>
 </p>
 
-**Windows 10 and 11 x64** · [Install Jirka Hub 2.8.6](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.6/JirkaHub-Setup.exe) and open it from Start. To run without installing, download the [portable EXE](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.6/JirkaStore.exe) or [ZIP](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.6/JirkaStore-Windows-2.8.6.zip). Other platforms still use the Jirka Store name.
+**Windows 10 and 11 x64** · [Install Jirka Hub 2.8.7](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.7/JirkaHub-Setup.exe) and open it from Start. To run without installing, download the [portable EXE](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.7/JirkaStore.exe) or [ZIP](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.7/JirkaStore-Windows-2.8.7.zip). Other platforms still use the Jirka Store name.
 
 **Android 7.0 or later** · Phones and tablets use [one universal APK 1.0.6](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/JirkaStore-Android-1.0.6.apk). Open the file and confirm installation in Android. The mobile store only lists Android apps.
 
@@ -64,4 +64,4 @@ Look for the white shopping bag on a purple icon on your phone or tablet.
 
 ### Checksums and links
 
-[Windows checksums](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.6/SHA256SUMS.txt) · [Linux and macOS checksums](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/SHA256SUMS.txt) · [Android APK checksum](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/SHA256SUMS.txt) · [Catalog JSON](https://github.com/Jirkas-prog/jirka-store/blob/main/catalog/desktop.json) · [Source code](https://github.com/Jirkas-prog/jirka-store) · [All releases](https://github.com/Jirkas-prog/jirka-store/releases)
+[Windows checksums](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.7/SHA256SUMS.txt) · [Linux and macOS checksums](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.3.0/SHA256SUMS.txt) · [Android APK checksum](https://github.com/Jirkas-prog/jirka-store/releases/download/v1.0.6/SHA256SUMS.txt) · [Catalog JSON](https://github.com/Jirkas-prog/jirka-store/blob/main/catalog/desktop.json) · [Source code](https://github.com/Jirkas-prog/jirka-store) · [All releases](https://github.com/Jirkas-prog/jirka-store/releases)
