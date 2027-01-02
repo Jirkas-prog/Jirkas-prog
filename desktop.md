@@ -9,10 +9,10 @@
 <table>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://github.com/Jirkas-prog/deskimo"><img align="left" src="assets/deskimo.jpg" width="300" alt="Deskimo display editor with sample readings"></a>
+<a href="https://github.com/Jirkas-prog/deskimo"><img align="left" src="assets/deskimo.jpg" width="300" alt="Deskimo screen gallery and sample readings"></a>
 <a href="https://github.com/Jirkas-prog/deskimo"><b>Deskimo</b></a> · <sub>Windows x64 · English / Čeština</sub>
-<p>Design a USB display for the MIMO ESP32-S3. Show PC readings and switch the screen off when the computer disconnects.</p>
-<a href="https://github.com/Jirkas-prog/deskimo/releases/download/v0.1.0/Deskimo-0.1.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/deskimo/releases/tag/v0.1.0">Checksum</a> · <a href="https://github.com/Jirkas-prog/deskimo/blob/main/docs/GUIDE.md">Setup and recovery</a>
+<p>Switch between live PC readings, clocks, focus timers, photos and eyes on a round MIMO. Set a weekly sleep schedule for use without a PC.</p>
+<a href="https://github.com/Jirkas-prog/deskimo/releases/download/v0.2.0/Deskimo-0.2.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/deskimo/releases/tag/v0.2.0">Checksum</a> · <a href="https://github.com/Jirkas-prog/deskimo/blob/main/docs/GUIDE.md">Setup and recovery</a>
 </td>
 </tr>
 <tr>
