@@ -15,7 +15,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 <td width="290" align="center" valign="top"><a name="android"></a><a href="android.md"><img src="assets/android.svg" width="40" height="40" alt=""><br><b>Android</b></a><br><sub>8 apps · Phones and tablets</sub></td>
 </tr>
 <tr>
-<td width="290" align="center" valign="top"><a name="esp32"></a><a href="esp32.md"><img src="assets/esp.svg" width="40" height="40" alt=""><br><b>ESP32</b></a><br><sub>7 devices</sub></td>
+<td width="290" align="center" valign="top"><a name="esp32"></a><a href="esp32.md"><img src="assets/esp.svg" width="40" height="40" alt=""><br><b>ESP32</b></a><br><sub>8 devices</sub></td>
 <td width="290" align="center" valign="top"><a name="design-and-cad"></a><a href="creative.md"><img src="assets/create.svg" width="40" height="40" alt=""><br><b>Design &amp; CAD</b></a><br><sub>Craft and FreeCAD</sub></td>
 <td width="290" align="center" valign="top"><a name="telemetry"></a><a href="telemetry.md"><img src="assets/lab.svg" width="40" height="40" alt=""><br><b>Telemetry</b></a><br><sub>GNSS and Formula Student</sub></td>
 </tr>

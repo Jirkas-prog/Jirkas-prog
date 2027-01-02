@@ -33,6 +33,9 @@ Each device has its own source, setup and validation notes. Check the board revi
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/esp-lora-chat"><img src="assets/esp-lora-chat.webp" width="460" alt="ESP LoRa Chat · App with sample data"></a><br><a href="https://github.com/Jirkas-prog/esp-lora-chat"><b>ESP LoRa Chat</b></a> · <sub>App with sample data</sub><p>Send files and messages between two LoRa nodes without an internet connection.</p><a href="https://github.com/Jirkas-prog/esp-lora-chat/blob/main/VALIDATION.md">Validation</a>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jirkas-prog/deskimo"><img src="assets/deskimo.jpg" width="460" alt="Deskimo with sample data"></a><br><a href="https://github.com/Jirkas-prog/deskimo"><b>Deskimo</b></a> · <sub>MIMO 1.75-inch CO5300</sub><p>Send custom faces to a round ESP32-S3 over USB. Publish computer connectivity to Home Assistant through MQTT.</p><a href="https://github.com/Jirkas-prog/deskimo/releases/download/v0.1.0/Deskimo-0.1.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/deskimo/releases/tag/v0.1.0">Checksum</a> · <a href="https://github.com/Jirkas-prog/deskimo/blob/main/docs/GUIDE.md">Setup and recovery</a>
+</td>
 </tr>
 </table>
 

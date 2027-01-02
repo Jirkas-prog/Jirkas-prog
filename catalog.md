@@ -37,6 +37,7 @@ Choose a category for previews and installation guides, or open a project direct
 
 | Project | What it does |
 | --- | --- |
+| [Deskimo](https://github.com/Jirkas-prog/deskimo) | Design a USB display for the MIMO ESP32-S3. Show PC readings and switch the screen off when the computer disconnects. |
 | [DiskRest](https://github.com/Jirkas-prog/diskrest) | Disconnect and reconnect secondary drives in Windows and request spindle stop on supported USB hard drives. |
 | [WebDeck](https://github.com/Jirkas-prog/webdeck) | Start and pause sites on project cards, browse the Git timeline and compare revisions with the snapshot slider. |
 | [Desktop Guardian](https://github.com/Jirkas-prog/desktop-guardian) | Edit landscape and portrait grids on one display card. Drag icons into place or prepare a profile for a disconnected monitor. |
@@ -70,6 +71,7 @@ Choose a category for previews and installation guides, or open a project direct
 
 | Project | What it does |
 | --- | --- |
+| [Deskimo](https://github.com/Jirkas-prog/deskimo) | Round AMOLED companion with USB firmware updates and optional MQTT connectivity. |
 | [Z-Lamp](https://github.com/Jirkas-prog/z-lamp) | Zigbee coordinator 2.7.1, Wi-Fi/BLE gateway 2.11.0 and Android client. Web/display in English and Czech. |
 | [ESP Desk Buddy](https://github.com/Jirkas-prog/esp-desk-buddy) | A round AMOLED desk companion with animated eyes, a clock, touch controls and Home Assistant Assist. |
 | [IRrem](https://github.com/Jirkas-prog/irrem) | Infrared remote with virtual buttons, Wi-Fi and MQTT. |

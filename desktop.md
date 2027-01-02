@@ -9,6 +9,14 @@
 <table>
 <tr>
 <td colspan="2" valign="top">
+<a href="https://github.com/Jirkas-prog/deskimo"><img align="left" src="assets/deskimo.jpg" width="300" alt="Deskimo display editor with sample readings"></a>
+<a href="https://github.com/Jirkas-prog/deskimo"><b>Deskimo</b></a> · <sub>Windows x64 · English / Čeština</sub>
+<p>Design a USB display for the MIMO ESP32-S3. Show PC readings and switch the screen off when the computer disconnects.</p>
+<a href="https://github.com/Jirkas-prog/deskimo/releases/download/v0.1.0/Deskimo-0.1.0-x64.msi">Download MSI</a> · <a href="https://github.com/Jirkas-prog/deskimo/releases/tag/v0.1.0">Checksum</a> · <a href="https://github.com/Jirkas-prog/deskimo/blob/main/docs/GUIDE.md">Setup and recovery</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <a href="https://github.com/Jirkas-prog/diskrest"><img align="left" src="assets/diskrest.png" width="300" alt="DiskRest drive cards showing online and offline disks"></a>
 <a href="https://github.com/Jirkas-prog/diskrest"><b>DiskRest</b></a> · <sub>Windows x64 · English / Čeština</sub>
 <p>Compare live transfers, check drive health and take data disks offline or reconnect them from the Windows tray.</p>
