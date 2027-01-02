@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="store.md"><img src="assets/jirka-hub-windows.png" width="460" alt="Jirka Hub shortcuts menu"></a><br><a href="store.md"><b>Jirka Hub 2.8.7</b></a> · <sub>Windows x64</sub><p>Install or update apps, follow downloads and add a desktop shortcut from the card menu.</p><a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.7/JirkaHub-Setup.exe">Install for Windows</a> · <a href="store.md">Other devices</a>
+<a href="store.md"><img src="assets/jirka-hub-windows.png" width="460" alt="Jirka Hub shortcuts menu"></a><br><a href="store.md"><b>Jirka Hub 2.8.8</b></a> · <sub>Windows x64</sub><p>Install or update apps, follow downloads and add a desktop shortcut from the card menu.</p><a href="https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.8/JirkaHub-Setup.exe">Install for Windows</a> · <a href="store.md">Other devices</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Jirkas-prog/freecad-fusion"><img src="assets/freecad-fusion.webp" width="460" alt="FreeCAD Fusion · Screenshot"></a><br><a href="https://github.com/Jirkas-prog/freecad-fusion"><b>FreeCAD Fusion</b></a> · <sub>Screenshot</sub><p>Add the FusionFlow ribbon, model tree and timeline to desktop FreeCAD.</p><a href="https://github.com/Jirkas-prog/freecad-fusion/releases/latest/download/FusionFlow-addon.zip">ZIP</a> · <a href="https://github.com/Jirkas-prog/freecad-fusion/releases">Releases</a>

@@ -6,7 +6,7 @@ I build home automation tools, desktop and Android apps, and telemetry for a For
 
 <a href="store.md"><img src="assets/store-install-en.webp" width="100%" alt="Install Jirka Store"></a>
 
-**[Jirka Hub 2.8.7 for Windows](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.7/JirkaHub-Setup.exe)** · [Other devices](store.md) · [Release notes](https://github.com/Jirkas-prog/jirka-store/releases/tag/v2.8.7)
+**[Jirka Hub 2.8.8 for Windows](https://github.com/Jirkas-prog/jirka-store/releases/download/v2.8.8/JirkaHub-Setup.exe)** · [Other devices](store.md) · [Release notes](https://github.com/Jirkas-prog/jirka-store/releases/tag/v2.8.8)
 
 <table>
 <tr>
